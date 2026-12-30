@@ -238,6 +238,8 @@ const next=()=>{const q=asks(),m=me();if(!q.done)return;
 const ensure=cats=>Promise.all(cats.filter(c=>!LIST[c]).map(c=>script('data/'+c+'.js?'+VER)));
 // Jedes Lied kommt pro Spiel nur einmal vor: gleiche Aufnahme, gleicher Titel vom selben Interpreten oder aus demselben Werk zählt als dasselbe Lied
 const unique=L=>{const seen=new Set;return L.filter(k=>{const c=DECK[k],n=norm(c.t)||c.t,ks=[c.id,n+'|'+norm(c.a.split(',')[0]),...c.f?[n+'||'+norm(c.f)]:[]];if(ks.some(x=>seen.has(x)))return false;ks.forEach(x=>seen.add(x));return true})};
+// Werk eines Liedes, unabhängig von Schreibweise, Staffel und Kategorie. Lieder ohne Werk stehen für sich
+const work=k=>{const f=DECK[k].f;return f?'w:'+(norm(f.replace(/^the /i,'').replace(/,? (season|staffel) .*$/i,'').replace(/ \((serie|film|\d{4})\)$/i,'').replace(/ II$/,' 2').replace(/ III$/,' 3'))||f):k};
 let busy=false;
 const begin=async()=>{if(busy)return;S.msg='';
  const home=m=>{disband();S.msg=m;S.view='home';draw()},units=S.teams?S.tn:folk().length;
@@ -246,9 +248,11 @@ const begin=async()=>{if(busy)return;S.msg='';
  try{await ensure(S.cats)}catch{return home('loaderr')}finally{busy=false}
  S.msg='';const lv=LEVELS[S.level],bad=new Set(REP.map(r=>r.k)),d=unique(shuffle(S.cats.flatMap(c=>LIST[c]).filter(k=>lv.includes(DECK[k].l)&&(!k.startsWith('screen:')||S.subs.includes(DECK[k].c))&&inDec(DECK[k].y)&&!bad.has(k))));
  if(d.length<units*4)return home('few');
- // Zuletzt gehörte Lieder nach hinten, danach die Kategorien gleichmäßig mischen
- const old=new Map((S.heard||[]).map((k,i)=>[k,i+1]));d.sort((a,b)=>(old.get(b)||0)-(old.get(a)||0));
- const piles=S.cats.map(c=>d.filter(k=>k.startsWith(c+':'))),deck=[];while(deck.length<d.length){const L=piles.filter(p=>p.length);deck.unshift(L[Math.random()*L.length|0].pop())}
+ // Zuletzt gehörte Werke und Lieder nach hinten, Kategorien gleichmäßig mischen. Jeder Film, jede Serie und jedes Spiel kommt erst wieder dran, wenn alle anderen durch sind
+ const old=new Map;(S.heard||[]).forEach((k,i)=>{old.set(k,i+1);if(DECK[k])old.set(work(k),i+1)});const at=k=>old.get(k)||0;
+ d.sort((a,b)=>at(work(b))-at(work(a))||at(b)-at(a));
+ const nth=new Map,rounds=[];[...d].reverse().forEach(k=>{const w=work(k),n=nth.get(w)||0;nth.set(w,n+1);(rounds[n]=rounds[n]||[]).unshift(k)});
+ const deck=[];for(const r of rounds){let P=S.cats.map(c=>r.filter(k=>k.startsWith(c+':')));while((P=P.filter(p=>p.length)).length)deck.unshift(P[Math.random()*P.length|0].pop())}
  disband();if(S.teams){spread();S.people=S.players;S.players=Array.from({length:S.tn},(_,i)=>({name:teamName(i)}))}
  S.players.forEach(fresh);clip={id:null,state:'load'};S.deck=deck;S.cur=0;deal()};
 const add=n=>S.players.push({name:n,cards:[],...S.teams?{tm:smallest()}:{}});

@@ -28,7 +28,7 @@ Ezio's Family|Jesper Kyd|2009|Assassin's Creed II|4602681|2009|games|1
 Five Nights at Freddy's|The Living Tombstone|2014|Five Nights at Freddy's|936965532|2014|games|1
 The Wanderer|Dion|2015|Fallout 4|3121437|2015|games|1
 Rip & Tear|Mick Gordon|2016|Doom|3905421491|2016|games|1
-BFG Division|Mick Gordon|2016|DOOM|3905421581|2016|games|1
+BFG Division|Mick Gordon|2016|DOOM (2016)|3905421581|2016|games|1
 Techno Syndrome (Mortal Kombat)|The Immortals|1992|Mortal Kombat|441426162|1992|games|1
 Dragonborn|Jeremy Soule|2011|Skyrim|3627500332|2011|games|1
 Ain't That A Kick In The Head|Dean Martin|2010|Fallout: New Vegas|13796353|2010|games|1
@@ -64,6 +64,35 @@ Halo|Halo|2001|Halo: Combat Evolved|2239367457|2001|games|1
 Medal Of Honor (Main Theme)|Michael Giacchino|1999|Medal of Honor|862106292|1999|games|1
 Assassins Creed Theme|Lorne Balfe|2011|Assassin's Creed: Revelations|16580174|2011|games|1
 God of War Ragnarök|Bear McCreary|2022|God of War Ragnarök|1981127347|2022|games|1
+Tetris Theme|Video Game Players|1989|Tetris (Game Boy)|4339413752||games|1
+Super Mario Bros. Theme|Geek Music|1985|Super Mario Bros.|135338590||games|1
+Super Mario World|8-Bit Arcade|1990|Super Mario World|84992929||games|1
+Super Mario 64 Main Theme|The Greatest Bits|1996|Super Mario 64|439335112||games|1
+Jump Up, Super Star!|The Living Tombstone|2017|Super Mario Odyssey|425332572||games|1
+Super Mario Kart Theme|The Pixels|1992|Super Mario Kart|85228108||games|1
+Rainbow Road|Super Guitar Bros|1996|Mario Kart 64|4171414742||games|1
+Coconut Mall|Sheet Music Boss|2008|Mario Kart Wii|1505231822||games|1
+The Legend of Zelda Theme|Modern Day Troubadour|1986|The Legend of Zelda|2470192965||games|1
+Song of Storms|Jonas Lefvert|1998|The Legend of Zelda: Ocarina of Time|912841992||games|1
+Breath of the Wild Main Theme|Masters of Sound|2017|The Legend of Zelda: Breath of the Wild|1449273812||games|1
+Pokémon Red & Blue|MipSick|1996|Pokémon Red and Blue|1525799912||games|1
+Pac-Man Theme|Video Game Players|1980|Pac-Man|4339413782||games|1
+Guile's Theme|Daniel Tidwell|1991|Street Fighter II|106675140||games|1
+Green Hill Zone|The OneUps|1991|Sonic the Hedgehog|73963940||games|1
+At Doom's Gate|Daniel Tidwell|1993|Doom|3903834621||games|1
+Monkey Island Theme|Michael Z. Land|1990|The Secret of Monkey Island|2444515405||games|1
+Crash Bandicoot Theme|Video Game Players|1996|Crash Bandicoot|4339414032||games|1
+Tomb Raider Theme|The Royal Philharmonic Orche|1996|Tomb Raider|2022461957||games|1
+Wii Sports Theme|The Greatest Bits|2006|Wii Sports|1239007402||games|1
+Animal Crossing: New Horizons|Vgr|2020|Animal Crossing: New Horizons|912841712||games|1
+Vice City Theme|Luke Pickman|2002|Grand Theft Auto: Vice City|3199067361||games|1
+Clash of Clans|Music Legends|2012|Clash of Clans|125703606||games|1
+Everybody Falls|Jukio Kallio|2020|Fall Guys|1038150622||games|1
+All I Want|The Offspring|1999|Crazy Taxi|137234166||games|1
+It's Been So Long|The Living Tombstone|2014|Five Nights at Freddy's 2|100461058||games|1
+Fortnite|Geek Music|2017|Fortnite|492551752||games|1
+Terraria|Metal Fortress|2011|Terraria|2278580217||games|1
+Genshin Impact Main Theme|Yu-Peng Chen|2020|Genshin Impact|995694672||games|1
 Warriors|Imagine Dragons|2009|League of Legends|109701582|2014|games|2
 RISE|League Of Legends|2009|League of Legends|3495977711|2009|games|2
 MORE|K/DA|2009|League of Legends|3495495001|2009|games|2
@@ -108,7 +137,7 @@ Field of Hopes and Dreams|Toby Fox|2018|Deltarune|1402803252|2018|games|2
 Cara Mia Addio|Aperture Science Psychoacoustic Laboratories|2011|Portal 2|3947009891|2011|games|2
 Crash of Worlds|Rocco DeLuca|2018|Red Dead Redemption 2|688442522|2018|games|2
 Unbroken|Gustavo Santaolalla|2020|The Last of Us Part II|988981232|2020|games|2
-City Ruins - Rays of Light|Keiichi Okabe|2017|Nier: Automata|2192597787|2017|games|2
+City Ruins - Rays of Light|Keiichi Okabe|2017|NieR: Automata|2192597787|2017|games|2
 Mass Destruction -Reload|Lotus Juice|2006|Persona 3|2669657662|2006|games|2
 In the Blood|Darren Korb|2020|Hades|1078756452|2020|games|2
 First Steps|Lena Raine|2018|Celeste|1177977542|2018|games|2
@@ -127,7 +156,6 @@ Drink Up, There's More!|Percival Schuttenbach|2015|The Witcher 3: Wild Hunt|4
 Mountain Hymn|Rhiannon Giddens|2018|Red Dead Redemption 2|688442552|2018|games|2
 Vigil|Jack Wall|2007|Mass Effect|740380592|2007|games|2
 Hydrogen|M/O/O/N|2012|Hotline Miami|3904277521|2012|games|2
-At Doom's Gate|Mick Gordon|2016|Doom|3905421501|2016|games|2
 Your Reality|Dan Salvato|2017|Doki Doki Literature Club!|420863402|2017|games|2
 Nascence|Austin Wintory|2012|Journey|1240919852|2012|games|2
 Open Your Heart|Crush 40|1998|Sonic Adventure|1243877402|1998|games|2
@@ -137,6 +165,33 @@ Main Theme|Stephen Barton|2019|Apex Legends|633998652|2019|games|2
 Bad Piggies Theme|Ilmari Hakkola|2012|Bad Piggies|1899468227|2012|games|2
 Professor Layton's Theme|Tomohito Nishiura|2007|Professor Layton and the Curious Village|1488131402|2007|games|2
 Main Theme|LouisF|2024|Balatro|3208189441|2024|games|2
+Dire, Dire Docks|Qumu|1996|Super Mario 64|986466532||games|2
+Gusty Garden Galaxy|Arcade Player|2007|Super Mario Galaxy|715649652||games|2
+Gerudo Valley|Taylor Davis|1998|The Legend of Zelda: Ocarina of Time|139394183||games|2
+Dragon Roost Island|Mariachi Entertainment Syste|2002|The Legend of Zelda: The Wind Waker|137095138||games|2
+DK Island Swing|Good Knight Productions|1994|Donkey Kong Country|1508213832||games|2
+Dr. Wily's Castle|Manami Matsumae|1988|Mega Man 2|639180532||games|2
+Vampire Killer|GaMetal|1986|Castlevania|4231200792||games|2
+Green Greens|Tee Lopes|1992|Kirby's Dream Land|1444725272||games|2
+Chrono Trigger|The 8-Bit Big Band|1995|Chrono Trigger|4452008371||games|2
+Final Fantasy Prelude|Tee Lopes|1987|Final Fantasy|1516479282||games|2
+Eyes On Me|Nobuo Uematsu|1999|Final Fantasy VIII|1279190832||games|2
+Banjo-Kazooie|Walking Dog|1998|Banjo-Kazooie|4049387011||games|2
+Bubblegum K.K.|MAATS|2001|Animal Crossing|3644821452||games|2
+Tristram|Matt Uelmen|1996|Diablo|3345010901||games|2
+Hell March|ToxicxEternity|1996|Command & Conquer: Red Alert|842970462||games|2
+Grabbag|FamilyJules|1996|Duke Nukem 3D|986340542||games|2
+Super Smash Bros. Brawl|JacobPierce Music|2008|Super Smash Bros. Brawl|2358897695||games|2
+Calamari Inkantation|Man on the Internet|2015|Splatoon|978332392||games|2
+Butterfly|Smile.dk|1998|Dance Dance Revolution|3267608||games|2
+Build Our Machine|Dagames|2017|Bendy and the Ink Machine|2844643512||games|2
+Sea Shanty 2|High Tide Lofi|2001|RuneScape|1190786462||games|2
+Die For You|VALORANT|2020|Valorant|3504208471||games|2
+Katamari on the Rocks|Masayuki Tanaka,Katamari Dam|2004|Katamari Damacy|2692989602||games|2
+Half-Life|Valve|1998|Half-Life|3947007971||games|2
+Rocket League|Gaming World|2015|Rocket League|814054122||games|2
+Objection!|Arcade Player|2001|Phoenix Wright: Ace Attorney|1365811572||games|2
+Metroid|Jonas Lefvert|1986|Metroid|887139752||games|2
 You|Bad Religion|2000|Tony Hawk's Pro Skater 2|378294631|2000|games|3
 Dirtmouth|Christopher Larkin|2017|Hollow Knight|3495446561|2017|games|3
 Good Riddance|Darren Korb|2020|Hades|834821172|2020|games|3

@@ -187,6 +187,22 @@ Er gehört zu mir|Marianne Rosenberg|1975||1048291|1975|deutsch|1
 Der Kommissar|Falco|1981||122363984|1981|deutsch|1
 Ich lebe|Christina Stürmer|2003||2309569|2003|deutsch|1
 Baller|Abor & Tynna|2025||3205475511|2025|deutsch|1
+Wackelkontakt|Oimara|2024||3200185401||deutsch|1
+Akon|Jazeek|2025||3244582061||deutsch|1
+Verwandtschaftstreffen|Rian|2024||2852570462||deutsch|1
+Vielleicht Vielleicht|MilleniumKid|2023||2450097285||deutsch|1
+Sehnsucht|Miksu / Macloud|2022||1755813747||deutsch|1
+Beautiful Girl|Luciano|2022||1934687767||deutsch|1
+Blaues Licht|RAF Camora|2021||1753961777||deutsch|1
+2x|Mathea|2018||561131762||deutsch|1
+Tilidin|Capital Bra|2020||696967382||deutsch|1
+Wieder Lila|Samra|2019||678689412||deutsch|1
+Casanova|Summer Cem|2018||531941451||deutsch|1
+In meinem Benz|AK Ausserkontrolle|2020||971446692||deutsch|1
+Nachts wach|Miksu / Macloud|2020||1813626537||deutsch|1
+Wunder|AYLIVA|2023||2752094561||deutsch|1
+Reif für die Insel|Peter Cornelius|1981||2348896855||deutsch|1
+Zeit, dass sich was dreht|Herbert Grönemeyer|2006||3159907||deutsch|1
 Neymar|Capital Bra|2018||836374702|2018|deutsch|2
 Schüsse in die Luft|Kraftklub|2014||705597762|2014|deutsch|2
 Bad Chick|CRO|2014||3782898132|2014|deutsch|2
@@ -327,6 +343,12 @@ Die Hände zum Himmel|Die Kolibris|1999||6579907|1999|deutsch|2
 Engel fliegen einsam|Christina Stürmer|2004||2309565|2004|deutsch|2
 brenna tuats guat|Hubert von Goisern|2011||2835574782||deutsch|2
 Ding Dong|EAV (Erste Allgemeine Verunsicherung)|1990||4178543032|1990|deutsch|2
+Gianna|Pietro Basile|2025||3297951141||deutsch|2
+Tabu|Yung Yury|2025||2189726457||deutsch|2
+9 bis 9|SIRA|2023||2251899577||deutsch|2
+All Night|RAF Camora|2022||2201384867||deutsch|2
+Bamba|Luciano|2022||1924251547||deutsch|2
+Ein weißes Blatt'l Papier|Relax|1983||4107024131||deutsch|2
 Die Gitarre und das Meer|Freddy Quinn|1959||16476740|1959|deutsch|3
 Füchse|Beginner|1998||2176669|1998|deutsch|3
 Rauch-Haus-Song|Ton Steine Scherben|1972||115878038|1972|deutsch|3
@@ -357,7 +379,6 @@ Gabi und Klaus|Die Prinzen|1991||3783350002|1991|deutsch|3
 Der blaue Planet|Karat|1981||484947182|1981|deutsch|3
 Sommergewitter|Pashanim|2021||1408516272|2021|deutsch|3
 Na und?!|Ben Zucker|2017||505512932|2017|deutsch|3
-Wunder|AYLIVA|2024||2752094561|2024|deutsch|3
 Warum hast du nicht nein gesagt|Roland Kaiser|2014||84206951|2014|deutsch|3
 Alt wie ein Baum|Puhdys|1976||130411386|1976|deutsch|3
 Welt der Wunder|Marteria|2014||2344531535|2014|deutsch|3

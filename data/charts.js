@@ -475,6 +475,369 @@ Scatman|Scatman John|1994||99360002|1994|radio|1
 It's Raining Men|The Weather Girls|1982||831211|1982|radio|1
 The Ketchup Song|Las Ketchup|2002||476739462|2002|radio|1
 I Will Always Love You|Dolly Parton|1974||567771|1974|radio|1
+Love Me Do|The Beatles|1962||116348592||radio|1
+Day Tripper|The Beatles|1965||116348614||radio|1
+Paperback Writer|The Beatles|1966||116348618||radio|1
+Monday, Monday|The Mamas & The Papas|1966||2321272||radio|1
+Reach Out I'll Be There|Four Tops|1966||90265961||radio|1
+Black Is Black|Los Bravos|1966||2796144||radio|1
+Massachusetts|Bee Gees|1967||139138803||radio|1
+Daydream Believer|The Monkees|1967||5093933||radio|1
+The Letter|The Box Tops|1967||1093255||radio|1
+Somethin' Stupid|Frank Sinatra|1967||71483071||radio|1
+Hello, Goodbye|The Beatles|1967||116348628||radio|1
+Penny Lane|The Beatles|1967||116348624||radio|1
+Jumpin' Jack Flash|The Rolling Stones|1968||16702522||radio|1
+Lady Madonna|The Beatles|1968||116348630||radio|1
+Sugar, Sugar|The Archies|1969||1382508||radio|1
+Get Back|The Beatles|1969||116348668||radio|1
+Honky Tonk Women|The Rolling Stones|1969||16702525||radio|1
+In the Year 2525|Zager & Evans|1969||392461892||radio|1
+Something|The Beatles|1969||116348454||radio|1
+In the Ghetto|Elvis Presley|1969||7675110||radio|1
+Spirit in the Sky|Norman Greenbaum|1970||673832662||radio|1
+Yellow River|Christie|1970||70751434||radio|1
+El Cóndor Pasa|Simon & Garfunkel|1970||13174765||radio|1
+A Song of Joy|Miguel Ríos|1970||694244882||radio|1
+Maggie May|Rod Stewart|1971||538641872||radio|1
+Rose Garden|Lynn Anderson|1971||531859||radio|1
+Joy to the World|Three Dog Night|1971||391360542||radio|1
+She's a Lady|Tom Jones|1971||549298332||radio|1
+Me and Bobby McGee|Janis Joplin|1971||1040945||radio|1
+It's Too Late|Carole King|1971||119819702||radio|1
+American Pie|Don McLean|1972||3156285||radio|1
+Without You|Harry Nilsson|1972||717104332||radio|1
+Popcorn|Hot Butter|1972||108312306||radio|1
+The First Time Ever I Saw Your Face|Roberta Flack|1972||14615239||radio|1
+Alone Again (Naturally)|Gilbert O'Sullivan|1972||3782948092||radio|1
+Killing Me Softly With His Song|Roberta Flack|1973||14615242||radio|1
+You're So Vain|Carly Simon|1973||766109||radio|1
+I'd Love You to Want Me|Lobo|1973||726391||radio|1
+Top of the World|Carpenters|1973||529915831||radio|1
+Goodbye, My Love, Goodbye|Demis Roussos|1973||2249954||radio|1
+Kung Fu Fighting|Carl Douglas|1974||3803084342||radio|1
+Seasons in the Sun|Terry Jacks|1974||1353054752||radio|1
+Rock Your Baby|George McCrae|1974||124563036||radio|1
+You Ain't Seen Nothing Yet|Bachman-Turner Overdrive|1974||2447245||radio|1
+The Joker|Steve Miller Band|1974||82159934||radio|1
+The Air That I Breathe|The Hollies|1974||3358791||radio|1
+Band on the Run|Paul McCartney|1974||7340163||radio|1
+Sugar Baby Love|The Rubettes|1974||413908902||radio|1
+I Can Help|Billy Swan|1975||15273580||radio|1
+Love Will Keep Us Together|Captain & Tennille|1975||75163472||radio|1
+Fly, Robin, Fly|Silver Convention|1975||11787290||radio|1
+Rhinestone Cowboy|Glen Campbell|1975||3476217||radio|1
+Sailing|Rod Stewart|1975||2550755||radio|1
+Tonight's the Night|Rod Stewart|1976||723771||radio|1
+Kiss and Say Goodbye|The Manhattans|1976||608701||radio|1
+Let Your Love Flow|Bellamy Brothers|1976||75765949||radio|1
+I Feel Love|Donna Summer|1977||1560033||radio|1
+Mull of Kintyre|Wings|1977||5664767||radio|1
+Don't Let Me Be Misunderstood|Santa Esmeralda|1977||11567131||radio|1
+Knowing Me, Knowing You|ABBA|1977||884026||radio|1
+It's a Heartache|Bonnie Tyler|1978||417415642||radio|1
+Miss You|The Rolling Stones|1978||14458087||radio|1
+Lay Down Sally|Eric Clapton|1978||62497877||radio|1
+Born to Be Alive|Patrick Hernandez|1979||4077573||radio|1
+Tragedy|Bee Gees|1979||350027801||radio|1
+My Sharona|The Knack|1979||3248376||radio|1
+Too Much Heaven|Bee Gees|1979||139138787||radio|1
+Pop Muzik|M|1979||3788259232||radio|1
+Da Ya Think I'm Sexy?|Rod Stewart|1979||2550736||radio|1
+Ring My Bell|Anita Ward|1979||404691712||radio|1
+Video Killed the Radio Star|The Buggles|1979||4255660||radio|1
+(Just Like) Starting Over|John Lennon|1980||122210000||radio|1
+Upside Down|Diana Ross|1980||4677572||radio|1
+Crazy Little Thing Called Love|Queen|1980||4091936691||radio|1
+The Tide Is High|Blondie|1980||3167194||radio|1
+Fade to Grey|Visage|1980||2285082||radio|1
+Bette Davis Eyes|Kim Carnes|1981||3153065||radio|1
+Stars on 45|Stars On 45|1981||1013176262||radio|1
+Physical|Olivia Newton-John|1981||3872261161||radio|1
+Endless Love|Diana Ross|1981||906584||radio|1
+Morning Train (Nine to Five)|Sheena Easton|1981||4832669||radio|1
+Arthur's Theme|Christopher Cross|1981||3872734||radio|1
+I Love Rock 'n' Roll|Joan Jett|1982||3795205892||radio|1
+Do You Really Want to Hurt Me|Culture Club|1982||3152785||radio|1
+Abracadabra|Steve Miller Band|1982||404237102||radio|1
+Centerfold|The J. Geils Band|1982||3168236||radio|1
+Come On Eileen|Dexys Midnight Runners|1982||4255658||radio|1
+Pass the Dutchie|Musical Youth|1982||605723362||radio|1
+Hard to Say I'm Sorry|Chicago|1982||3667365||radio|1
+Red Red Wine|UB40|1983||3125744||radio|1
+All Night Long (All Night)|Lionel Richie|1983||906588||radio|1
+Vamos a la playa|Righeira|1983||383445301||radio|1
+Major Tom (Coming Home)|Peter Schilling|1983||14683660||radio|1
+Maniac|Michael Sembello|1983||540168502||radio|1
+Do They Know It's Christmas?|Band Aid|1984||2261797||radio|1
+Hello|Lionel Richie|1984||918048||radio|1
+Big in Japan|Alphaville|1984||698260||radio|1
+Forever Young|Alphaville|1984||698274||radio|1
+Smalltown Boy|Bronski Beat|1984||428735732||radio|1
+Say You, Say Me|Lionel Richie|1985||905697||radio|1
+Nikita|Elton John|1985||1146286||radio|1
+Maria Magdalena|Sandra|1985||3092548||radio|1
+You're a Woman|Bad Boys Blue|1985||3717822162||radio|1
+The Power of Love|Huey Lewis|1985||3116046||radio|1
+Tarzan Boy|Baltimora|1985||3389903||radio|1
+Part-Time Lover|Stevie Wonder|1985||24967291||radio|1
+The Lady in Red|Chris de Burgh|1986||522720742||radio|1
+When the Going Gets Tough|Billy Ocean|1986||6071028||radio|1
+Touch Me (I Want Your Body)|Samantha Fox|1986||601886||radio|1
+In the Army Now|Status Quo|1986||4497375161||radio|1
+Never Gonna Give You Up|Rick Astley|1987||3786363472||radio|1
+Who's That Girl|Madonna|1987||4094775||radio|1
+I Just Can't Stop Loving You|Michael Jackson|1987||59509601||radio|1
+Nothing's Gonna Stop Us Now|Starship|1987||602137932||radio|1
+China in Your Hand|T'Pau|1987||3166614||radio|1
+I Think We're Alone Now|Tiffany|1987||65121042||radio|1
+A Groovy Kind of Love|Phil Collins|1988||134036244||radio|1
+Desire|U2|1988||2963248||radio|1
+Get Outta My Dreams, Get Into My Car|Billy Ocean|1988||6071034||radio|1
+Girl You Know It's True|Milli Vanilli|1988||69070731||radio|1
+Gimme Hope Jo'anna|Eddy Grant|1988||3878886741||radio|1
+She Drives Me Crazy|Fine Young Cannibals|1989||1178372072||radio|1
+The Look|Roxette|1989||3092167||radio|1
+Love Shack|The B-52's|1989||3929350||radio|1
+The Living Years|Mike + The Mechanics|1989||90122309||radio|1
+Girl I'm Gonna Miss You|Milli Vanilli|1989||2463954555||radio|1
+If I Could Turn Back Time|Cher|1989||2307289||radio|1
+Blaze of Glory|Jon Bon Jovi|1990||1104054||radio|1
+The Power|Snap!|1990||3802703102||radio|1
+All Around the World|Lisa Stansfield|1990||140858031||radio|1
+Hold On|Wilson Phillips|1990||3090950||radio|1
+Joyride|Roxette|1991||1523248472||radio|1
+More Than Words|Extreme|1991||1579730||radio|1
+I'm Too Sexy|Right Said Fred|1991||2625962812||radio|1
+Gonna Make You Sweat (Everybody Dance Now)|C+C Music Factory|1991||1065728||radio|1
+Unbelievable|EMF|1991||367782641||radio|1
+Gypsy Woman|Crystal Waters|1991||1926865677||radio|1
+End of the Road|Boyz II Men|1992||2426056||radio|1
+To Be with You|Mr. Big|1992||394503992||radio|1
+Jump|Kris Kross|1992||1056838||radio|1
+Don't Let the Sun Go Down on Me|George Michael|1992||10392073||radio|1
+It's My Life|Dr. Alban|1992||3801448032||radio|1
+Sweat (A La La La La Long)|Inner Circle|1992||2557399742||radio|1
+Baker Street|Undercover|1992||78304409||radio|1
+(I Can't Help) Falling in Love with You|UB40|1993||5304394||radio|1
+Informer|Snow|1993||3884974||radio|1
+The River of Dreams|Billy Joel|1993||831291||radio|1
+Runaway Train|Soul Asylum|1993||1057312||radio|1
+Life|Haddaway|1993||3782976022||radio|1
+Mr. Jones|Counting Crows|1993||925653||radio|1
+I Swear|All-4-One|1994||4086654||radio|1
+Without You|Mariah Carey|1994||2442239035||radio|1
+I'll Make Love to You|Boyz II Men|1994||7314701||radio|1
+Love Is All Around|Wet Wet Wet|1994||2963317||radio|1
+All I Wanna Do|Sheryl Crow|1994||922014||radio|1
+7 Seconds|Youssou N'Dour|1994||1015065||radio|1
+Eins, Zwei, Polizei|Mo-Do|1994||2953000121||radio|1
+Baby, I Love Your Way|Big Mountain|1994||846215||radio|1
+Back for Good|Take That|1995||848836952||radio|1
+Have You Ever Really Loved a Woman?|Bryan Adams|1995||1582154||radio|1
+You Are Not Alone|Michael Jackson|1995||8164649||radio|1
+Boombastic|Shaggy|1995||73323486||radio|1
+Take a Bow|Madonna|1995||776930||radio|1
+Conquest of Paradise|Vangelis|1995||726810||radio|1
+Be My Lover|La Bouche|1995||4096754||radio|1
+Killing Me Softly With His Song|Fugees|1996||15528008||radio|1
+Un-Break My Heart|Toni Braxton|1996||67163992||radio|1
+Missing|Everything But the Girl|1996||1787737867||radio|1
+Ironic|Alanis Morissette|1996||789250||radio|1
+One of Us|Joan Osborne|1996||2463249||radio|1
+Lemon Tree|Fools Garden|1996||3750996632||radio|1
+Spaceman|Babylon Zoo|1996||3389663||radio|1
+Insomnia|Faithless|1996||560269||radio|1
+Something About the Way You Look Tonight|Elton John|1997||1999271067||radio|1
+I'll Be Missing You|Puff Daddy|1997||2794603||radio|1
+Tubthumping|Chumbawamba|1997||3154917||radio|1
+Bitter Sweet Symphony|The Verve|1997||398570642||radio|1
+Men in Black|Will Smith|1997||626417||radio|1
+Lovefool|The Cardigans|1997||910474||radio|1
+Samba de Janeiro|Bellini|1997||1822997377||radio|1
+Truly Madly Deeply|Savage Garden|1998||15177682||radio|1
+Together Again|Janet Jackson|1998||1939641407||radio|1
+Never Ever|All Saints|1998||706847||radio|1
+Ghetto Supastar|Pras|1998||626546||radio|1
+If You Had My Love|Jennifer Lopez|1999||15475926||radio|1
+Kiss Me|Sixpence None the Richer|1999||134116940||radio|1
+When You Say Nothing at All|Ronan Keating|1999||2461244||radio|1
+9 PM (Till I Come)|ATB|1999||61639579||radio|1
+Bailamos|Enrique Iglesias|1999||2279352||radio|1
+Why Don't You Get a Job?|The Offspring|1999||137234014||radio|1
+Maria Maria|Santana|2000||82241406||radio|1
+Shape of My Heart|Backstreet Boys|2000||71179778||radio|1
+I Try|Macy Gray|2000||15175385||radio|1
+Rock DJ|Robbie Williams|2000||3155157||radio|1
+It Wasn't Me|Shaggy|2000||620264642||radio|1
+Who Let the Dogs Out|Baha Men|2000||3389258||radio|1
+Can't Get You Out of My Head|Kylie Minogue|2001||3138703||radio|1
+Lady Marmalade|Christina Aguilera|2001||1750207697||radio|1
+Angel|Shaggy|2001||620264672||radio|1
+Follow Me|Uncle Kracker|2001||3819653||radio|1
+Because I Got High|Afroman|2001||139102115||radio|1
+Hey Baby (Uhh, Ahh)|DJ Ötzi|2001||15319250||radio|1
+How You Remind Me|Nickelback|2001||71828723||radio|1
+Dilemma|Nelly|2002||2447443||radio|1
+Get the Party Started|P!nk|2002||655356162||radio|1
+Underneath Your Clothes|Shakira|2002||15210161||radio|1
+Jenny from the Block|Jennifer Lopez|2002||42187651||radio|1
+Daylight in Your Eyes|No Angels|2002||3786083372||radio|1
+Shut Up|The Black Eyed Peas|2003||1697351887||radio|1
+Ignition (Remix)|R. Kelly|2003||576455||radio|1
+Get Busy|Sean Paul|2003||364292561||radio|1
+Me Against the Music|Britney Spears|2003||15392959||radio|1
+Chihuahua|DJ Bobo|2003||918244542||radio|1
+Mad World|Gary Jules|2003||9581200||radio|1
+Lose My Breath|Destiny's Child|2004||15376488||radio|1
+Just Lose It|Eminem|2004||1109743||radio|1
+My Band|D12|2004||1102401||radio|1
+Lonely|Akon|2004||78869181||radio|1
+Behind Blue Eyes|Limp Bizkit|2004||1143499||radio|1
+We Belong Together|Mariah Carey|2005||1217611482||radio|1
+Let Me Love You|Mario|2005||597166||radio|1
+Hollaback Girl|Gwen Stefani|2005||2426753||radio|1
+Axel F|Crazy Frog|2005||387670601||radio|1
+Hips Don't Lie|Shakira|2005||3663852612||radio|1
+SexyBack|Justin Timberlake|2006||15489383||radio|1
+I Don't Feel Like Dancin'|Scissor Sisters|2006||3168145421||radio|1
+Smack That|Akon|2006||979041||radio|1
+My Love|Justin Timberlake|2006||15489385||radio|1
+Beautiful Girls|Sean Kingston|2007||13705276||radio|1
+Beautiful Liar|Beyoncé|2007||13131047||radio|1
+The Way I Are|Timbaland|2007||4685514||radio|1
+Relax, Take It Easy|MIKA|2007||2333803305||radio|1
+Grace Kelly|MIKA|2007||646870592||radio|1
+So What|P!nk|2008||15597825||radio|1
+All Summer Long|Kid Rock|2008||4087608||radio|1
+Take a Bow|Rihanna|2008||925119||radio|1
+Mercy|Duffy|2008||2606173||radio|1
+Love Song|Sara Bareilles|2008||13132590||radio|1
+Right Round|Flo Rida|2009||4162078||radio|1
+Meet Me Halfway|The Black Eyed Peas|2009||4284028||radio|1
+I Know You Want Me (Calle Ocho)|Pitbull|2009||4216277||radio|1
+TiK ToK|Ke$ha|2009||4764905||radio|1
+Dynamite|Taio Cruz|2010||7063920||radio|1
+The Time (Dirty Bit)|The Black Eyed Peas|2010||7705885||radio|1
+Forget You|CeeLo Green|2010||7303270||radio|1
+Satellite|Lena|2010||6447685||radio|1
+We No Speak Americano|Yolanda Be Cool|2010||1147324742||radio|1
+Somewhere Over the Rainbow|Israel Kamakawiwo'ole|2010||418130622||radio|1
+Somebody That I Used to Know|Gotye|2011||2645821532||radio|1
+Give Me Everything|Pitbull|2011||12270340||radio|1
+Good Feeling|Flo Rida|2011||65232772||radio|1
+We Are Never Ever Getting Back Together|Taylor Swift|2012||1550966382||radio|1
+Let Her Go|Passenger|2012||724841252||radio|1
+Just Give Me a Reason|P!nk|2012||60200391||radio|1
+I Follow Rivers|Lykke Li|2012||9909711||radio|1
+Beauty and a Beat|Justin Bieber|2012||37030571||radio|1
+Euphoria|Loreen|2012||67466760||radio|1
+One Day (Reckoning Song)|Asaf Avidan|2012||705022722||radio|1
+Skinny Love|Birdy|2012||14340428||radio|1
+Mirrors|Justin Timberlake|2013||65356224||radio|1
+Happy|Pharrell Williams|2013||701326562||radio|1
+Timber|Pitbull|2013||71403230||radio|1
+Shake It Off|Taylor Swift|2014||2512293231||radio|1
+Prayer in C|Lilly Wood & The Prick|2014||2079363677||radio|1
+Am I Wrong|Nico & Vinz|2014||74126483||radio|1
+Blank Space|Taylor Swift|2014||2512293191||radio|1
+Rise Like a Phoenix|Conchita Wurst|2014||76214374||radio|1
+Cheerleader|OMI|2014||96529786||radio|1
+See You Again|Wiz Khalifa|2015||95813354||radio|1
+Love Me Like You Do|Ellie Goulding|2015||111780476||radio|1
+FourFiveSeconds|Rihanna|2015||95965912||radio|1
+Lush Life|Zara Larsson|2015||144389048||radio|1
+The Sound of Silence|Disturbed|2015||105765234||radio|1
+Are You With Me|Lost Frequencies|2015||81300218||radio|1
+Can't Stop the Feeling!|Justin Timberlake|2016||132635830||radio|1
+This Girl|Kungs|2016||121593956||radio|1
+Don't Be So Shy|Imany|2016||133642180||radio|1
+Light It Up|Major Lazer|2016||2362275915||radio|1
+Me, Myself & I|G-Eazy|2016||114395812||radio|1
+Human|Rag'n'Bone Man|2016||140869461||radio|1
+Too Good at Goodbyes|Sam Smith|2017||422202502||radio|1
+I Don't Wanna Live Forever|ZAYN|2017||141827605||radio|1
+Nevermind|Dennis Lloyd|2017||367550531||radio|1
+Échame la culpa|Luis Fonsi|2017||427935102||radio|1
+In My Mind|Dynoro|2018||505204262||radio|1
+These Days|Rudimental|2018||447942232||radio|1
+Girls Like You|Maroon 5|2018||498130042||radio|1
+FRIENDS|Marshmello|2018||3238336151||radio|1
+Solo|Clean Bandit|2018||497415082||radio|1
+Rise|Jonas Blue|2018||502746922||radio|1
+Body|Loud Luxury|2018||417131852||radio|1
+Shallow|Lady Gaga|2018||561856742||radio|1
+High Hopes|Panic! At The Disco|2018||516351532||radio|1
+I Don't Care|Ed Sheeran|2019||678017492||radio|1
+Con Calma|Daddy Yankee|2019||619949882||radio|1
+Beautiful People|Ed Sheeran|2019||703496412||radio|1
+Don't Call Me Up|Mabel|2019||616963582||radio|1
+Piece of Your Heart|Meduza|2019||623723282||radio|1
+Sucker|Jonas Brothers|2019||692002952||radio|1
+Ride It|Regard|2019||708907602||radio|1
+Roses|SAINt JHN|2020||2498072661||radio|1
+Breaking Me|Topic|2020||831917182||radio|1
+ROCKSTAR|DaBaby|2020||932661672||radio|1
+Some Say|Nea|2020||727604702||radio|1
+In Your Eyes|Robin Schulz|2020||847840412||radio|1
+Kings & Queens|Ava Max|2020||899198132||radio|1
+ily (i love you baby)|Surf Mesa|2020||886766742||radio|1
+The Business|Tiësto|2020||1087667882||radio|1
+Mood|24kGoldn|2020||1283264632||radio|1
+Head & Heart|Joel Corry|2020||1006845912||radio|1
+Wellerman|Nathan Evans|2021||1217037082||radio|1
+Friday|Riton|2021||1178599842||radio|1
+Your Love (9PM)|ATB|2021||1200359872||radio|1
+I WANNA BE YOUR SLAVE|Måneskin|2021||1279728532||radio|1
+Cover Me in Sunshine|P!nk|2021||1236886172||radio|1
+Astronaut in the Ocean|Masked Wolf|2021||1197901592||radio|1
+Love Tonight|SHOUSE|2021||4005760701||radio|1
+Cold Heart|Elton John|2021||1999270787||radio|1
+Beggin'|Måneskin|2021||437046332||radio|1
+Love Nwantiti|CKay|2021||752155092||radio|1
+Lay Low|Tiësto|2022||2048795977||radio|1
+Where Are You Now|Lost Frequencies|2022||1432930542||radio|1
+End of Beginning|Djo|2022||1899060227||radio|1
+Made You Look|Meghan Trainor|2022||1965249667||radio|1
+Daylight|David Kushner|2023||3231101771||radio|1
+Bad Memories|MEDUZA|2023||1826426337||radio|1
+Prada|cassö|2023||2403785095||radio|1
+Stumblin' In|CYRIL|2023||2537448451||radio|1
+Austin|Dasha|2023||2716396982||radio|1
+Belong Together|Mark Ambor|2023||2676462772||radio|1
+What It Is|Doechii|2023||2195473427||radio|1
+Padam Padam|Kylie Minogue|2023||3788156152||radio|1
+Popular|The Weeknd|2023||2321977215||radio|1
+I Like the Way You Kiss Me|Artemas|2024||2706736172||radio|1
+A Bar Song (Tipsy)|Shaboozey|2024||2729273551||radio|1
+That's So True|Gracie Abrams|2024||3047560351||radio|1
+I Adore You|HUGEL|2024||2887264442||radio|1
+Love Me Not|Ravyn Lenae|2024||2755315691||radio|1
+Vois sur ton chemin|BENNETT|2024||2387406055||radio|1
+Show Me Love|WizTheMc|2024||3187953971||radio|1
+I Don't Wanna Wait|David Guetta|2024||2715243342||radio|1
+Undressed|sombr|2025||3278008371||radio|1
+back to friends|sombr|2025||3151351511||radio|1
+Dracula|Tame Impala|2025||3818963601||radio|1
+Man I Need|Olivia Dean|2025||3503857201||radio|1
+Babydoll|Dominic Fike|2025||564326662||radio|1
+No Broke Boys|Disco Lines|2025||3410229851||radio|1
+Fever Dream|Alex Warren|2025||3869647201||radio|1
+Golden|HUNTR/X|2025||3412534581||radio|1
+Jump|BLACKPINK|2025||3454677991||radio|1
+Self Aware|Temper City|2026||3848530521||radio|1
+Trippin|BUNT.|2026||2843943542||radio|1
+No Batidão|ZXKAI|2026||3537531961||radio|1
+Aperture|Harry Styles|2026||3791401032||radio|1
+American Girls|Harry Styles|2026||3881984641||radio|1
+I Just Might|Bruno Mars|2026||3763842212||radio|1
+Risk It All|Bruno Mars|2026||3867905081||radio|1
+SWIM|BTS|2026||3907717261||radio|1
+drop dead|Olivia Rodrigo|2026||3965376601||radio|1
+hate that i made you love me|Ariana Grande|2026||4045817471||radio|1
+Dai Dai|Shakira, Burna Boy|2026||4015341011||radio|1
+Bangaranga|DARA|2026||3891981571||radio|1
+Patient Zero|Taylor Swift|2026||4304169612||radio|1
 I Say a Little Prayer|Aretha Franklin|1968||2133626|1968|radio|2
 WHERE IS MY HUSBAND!|RAYE|2025||3548216281|2025|radio|2
 DtMF|Bad Bunny|2025||3171003131|2025|radio|2
@@ -861,6 +1224,128 @@ Perfect Day|Lou Reed|1972||97081740|1972|radio|2
 Papaoutai|Stromae|2013||67234288|2013|radio|2
 I Took a Pill in Ibiza|Mike Posner|2015||124550818|2015|radio|2
 About Damn Time|Lizzo|2022||1714545037|2022|radio|2
+Sixteen Tons|Tennessee Ernie Ford|1955||438849982||radio|2
+Only You (And You Alone)|The Platters|1955||108306082||radio|2
+Mambo Italiano|Rosemary Clooney|1955||586356||radio|2
+Que Sera, Sera|Doris Day|1956||10317163||radio|2
+Blueberry Hill|Fats Domino|1956||3152265||radio|2
+Memories Are Made of This|Dean Martin|1956||1763060287||radio|2
+Long Tall Sally|Little Richard|1956||2203628||radio|2
+Great Balls of Fire|Jerry Lee Lewis|1957||2298330||radio|2
+Diana|Paul Anka|1957||964938||radio|2
+Banana Boat Song|Harry Belafonte|1957||1075589||radio|2
+Whole Lotta Shakin' Goin' On|Jerry Lee Lewis|1957||514451952||radio|2
+Teddy Bear|Elvis Presley|1957||69070947||radio|2
+Wake Up Little Susie|The Everly Brothers|1957||691215||radio|2
+All I Have to Do Is Dream|The Everly Brothers|1958||691219||radio|2
+Tequila|The Champs|1958||10677778||radio|2
+Twilight Time|The Platters|1958||2911431491||radio|2
+Who's Sorry Now|Connie Francis|1958||548732502||radio|2
+Mack the Knife|Bobby Darin|1959||691342||radio|2
+Dream Lover|Bobby Darin|1959||3613861||radio|2
+Living Doll|Cliff Richard|1959||3124101||radio|2
+Oh! Carol|Neil Sedaka|1959||604891||radio|2
+Put Your Head on My Shoulder|Paul Anka|1959||967077||radio|2
+Are You Lonesome Tonight?|Elvis Presley|1960||462975322||radio|2
+It's Now or Never|Elvis Presley|1960||1055390||radio|2
+The Twist|Chubby Checker|1960||2800144||radio|2
+Marina|Rocco Granata|1960||372120221||radio|2
+Cathy's Clown|The Everly Brothers|1960||846293||radio|2
+Save the Last Dance for Me|The Drifters|1960||7045523||radio|2
+Wonderful World|Sam Cooke|1960||71190906||radio|2
+Only the Lonely|Roy Orbison|1960||7675271||radio|2
+Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini|Brian Hyland|1960||129661986||radio|2
+Let's Twist Again|Chubby Checker|1961||2800163||radio|2
+Surrender|Elvis Presley|1961||7675102||radio|2
+Runaway|Del Shannon|1961||6800394||radio|2
+Hello Mary Lou|Ricky Nelson|1961||3291537||radio|2
+Wooden Heart|Elvis Presley|1961||7675101||radio|2
+Crying|Roy Orbison|1961||7675276||radio|2
+Hit the Road Jack|Ray Charles|1961||4194411372||radio|2
+Runaround Sue|Dion|1961||3121420||radio|2
+I Can't Stop Loving You|Ray Charles|1962||3877701501||radio|2
+Speedy Gonzales|Pat Boone|1962||538698262||radio|2
+Telstar|The Tornados|1962||10395798||radio|2
+Return to Sender|Elvis Presley|1962||7675107||radio|2
+Good Luck Charm|Elvis Presley|1962||7675105||radio|2
+Big Girls Don't Cry|The Four Seasons|1962||725620||radio|2
+Green Onions|Booker T. & The M.G.'s|1962||358680521||radio|2
+If I Had a Hammer|Trini Lopez|1963||117068052||radio|2
+(You're the) Devil in Disguise|Elvis Presley|1963||7675108||radio|2
+Hey Paula|Paul & Paula|1963||2043265657||radio|2
+Louie Louie|The Kingsmen|1963||1601661||radio|2
+Sukiyaki|Kyu Sakamoto|1963||688445922||radio|2
+Summer Holiday|Cliff Richard|1963||3124116||radio|2
+It's My Party|Lesley Gore|1963||24161411||radio|2
+She Loves You|The Beatles|1963||116348596||radio|2
+I Feel Fine|The Beatles|1964||116348604||radio|2
+You've Lost That Lovin' Feelin'|The Righteous Brothers|1964||2521399||radio|2
+Can't Buy Me Love|The Beatles|1964||116348438||radio|2
+Where Did Our Love Go|The Supremes|1964||1182495||radio|2
+Hello, Dolly!|Louis Armstrong|1964||942213762||radio|2
+Do Wah Diddy Diddy|Manfred Mann|1964||1861004137||radio|2
+Unchained Melody|The Righteous Brothers|1965||468253402||radio|2
+Wooly Bully|Sam the Sham|1965||1844097487||radio|2
+Mr. Tambourine Man|The Byrds|1965||1015090||radio|2
+Ticket to Ride|The Beatles|1965||116348608||radio|2
+I Got You Babe|Sonny & Cher|1965||735788||radio|2
+The Sound of Silence|Simon & Garfunkel|1965||15275788||radio|2
+Those Were the Days|Mary Hopkin|1968||105299160||radio|2
+Eloise|Barry Ryan|1968||2649748652||radio|2
+Judy in Disguise|John Fred|1968||423660392||radio|2
+Crimson and Clover|Tommy James|1969||14619486||radio|2
+In the Summertime|Mungo Jerry|1970||92700248||radio|2
+(They Long to Be) Close to You|Carpenters|1970||539193232||radio|2
+Black Night|Deep Purple|1970||17211543||radio|2
+Mamy Blue|Pop Tops|1971||540398392||radio|2
+Chirpy Chirpy Cheep Cheep|Middle of the Road|1971||5404437||radio|2
+Beautiful Sunday|Daniel Boone|1972||3079891651||radio|2
+Fox on the Run|Sweet|1975||1702028887||radio|2
+Paloma Blanca|George Baker Selection|1975||490413392||radio|2
+Lady Bump|Penny McLean|1975||11941210||radio|2
+December, 1963 (Oh, What a Night)|Four Seasons|1976||1169789162||radio|2
+Mississippi|Pussycat|1976||753383382||radio|2
+Wuthering Heights|Kate Bush|1978||2173947547||radio|2
+Three Times a Lady|Commodores|1978||918065||radio|2
+Substitute|Clout|1978||3654316652||radio|2
+Shaddap You Face|Joe Dolce|1981||26661891||radio|2
+Making Your Mind Up|Bucks Fizz|1981||599530||radio|2
+Maid of Orleans|Orchestral Manoeuvres in the Dark|1982||1516376052||radio|2
+19|Paul Hardcastle|1985||1787615147||radio|2
+Nightshift|Commodores|1985||24203771||radio|2
+That's What Friends Are For|Dionne Warwick|1986||604703||radio|2
+Sledgehammer|Peter Gabriel|1986||538707842||radio|2
+Heaven Is a Place on Earth|Belinda Carlisle|1987||24968371||radio|2
+Need You Tonight|INXS|1987||428612492||radio|2
+Hand in Hand|Koreana|1988||2621713122||radio|2
+First Time|Robin Beck|1988||11959267||radio|2
+One Moment in Time|Whitney Houston|1988||61752310||radio|2
+Looking for Freedom|David Hasselhoff|1989||3783367602||radio|2
+I've Been Thinking About You|Londonbeat|1990||3785420292||radio|2
+Black Velvet|Alannah Myles|1990||4118808||radio|2
+The Shoop Shoop Song|Cher|1991||540169472||radio|2
+Dreamlover|Mariah Carey|1993||2442224765||radio|2
+Wish You Were Here|Rednex|1995||630705||radio|2
+Time to Say Goodbye|Andrea Bocelli|1997||2693742812||radio|2
+Crush|Jennifer Paige|1998||67576433||radio|2
+Bailando|Loona|1998||1102129952||radio|2
+It's Like That|Run-DMC|1998||994697||radio|2
+Music|Madonna|2000||3824997311||radio|2
+American Pie|Madonna|2000||1682757157||radio|2
+Freestyler|Bomfunk MC's|2000||534964||radio|2
+Love Don't Cost a Thing|Jennifer Lopez|2001||831175||radio|2
+F**k It (I Don't Want You Back)|Eamon|2004||597919||radio|2
+Sexy Bitch|David Guetta|2009||41594361||radio|2
+Jungle Drum|Emiliana Torrini|2009||2802894||radio|2
+Helele|Velile|2010||6769385||radio|2
+The Edge of Glory|Lady Gaga|2011||1414907422||radio|2
+Jubel|Klingande|2013||75859597||radio|2
+Sonnentanz|Klangkarussell|2013||70248274||radio|2
+I'm the One|DJ Khaled|2017||375660351||radio|2
+Wild Thoughts|DJ Khaled|2017||469977472||radio|2
+stupid song|Olivia Rodrigo|2026||4078104881||radio|2
+Homewrecker|sombr|2026||3794985752||radio|2
+Janice STFU|Drake|2026||4022917771||radio|2
 Woman|Doja Cat|2021||1410738042|2021|radio|3
 Invisible Touch|Genesis|1986||14637100|1986|radio|3
 Sapphire|Ed Sheeran|2025||3395410481|2025|radio|3
@@ -1090,4 +1575,17 @@ Little Things|One Direction|2012||61644197|2012|radio|3
 Tie a Yellow Ribbon Round the Ole Oak Tree|Dawn|1973||861018|1973|radio|3
 Europapa|Joost|2024||2668763592|2024|radio|3
 Queen of Kings|Alessandra|2023||2094147047|2023|radio|3
+Love Is a Many-Splendored Thing|The Four Aces|1955||63712751||radio|3
+Blue Suede Shoes|Carl Perkins|1956||1689742097||radio|3
+Tom Dooley|The Kingston Trio|1958||347378851||radio|3
+Smoke Gets in Your Eyes|The Platters|1959||24229451||radio|3
+Theme from A Summer Place|Percy Faith|1960||358576421||radio|3
+Blue Moon|The Marcels|1961||572561022||radio|3
+Let's Dance|Chris Montez|1962||997535572||radio|3
+Dominique|Soeur Sourire|1963||8558453||radio|3
+Winchester Cathedral|The New Vaudeville Band|1966||62875529||radio|3
+Puppy Love|Donny Osmond|1972||465643332||radio|3
+The Ballroom Blitz|Sweet|1973||2269589547||radio|3
+When I Need You|Leo Sayer|1977||3579639||radio|3
+Xanadu|Olivia Newton-John|1980||3838468021||radio|3
 `);
