@@ -7,54 +7,68 @@
 <style>
 :root{--red:#e5402b;--pink:#ffc4d8;--ink:#2b0713;--white:#fff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--red);color:var(--ink);color-scheme:light;font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
-#app{min-height:100vh;min-height:100dvh;max-width:560px;margin:auto;background:var(--pink);display:flex;flex-direction:column}
-h1,h2,.big{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;overflow-wrap:anywhere}
-h1{font-size:42px}h2{font-size:21px;margin:26px 0 10px}p{margin:8px 0}
-header{background:var(--red);color:#fff;padding:14px 18px 22px;overflow:hidden;position:relative}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:1}
-main{padding:0 18px 20px;flex:1}
-button,.btn{font:800 17px Figtree,system-ui,sans-serif;min-height:48px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
-.main{background:var(--ink);color:#fff;width:100%;min-height:58px;font-size:19px}
-.main:disabled{opacity:.4;cursor:default}
-.small{min-height:44px;font-size:15px;padding:6px 12px}
-.quiet{background:transparent;border-color:transparent;text-decoration:underline;width:100%}
-:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
-input{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;width:100%;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;background:#fff;color:var(--ink)}
-.disc{display:block;width:min(74vw,300px);margin:8px auto -90px}
-.disc.full{margin:4px auto;width:min(68vw,270px)}
+body{margin:0;background:var(--red);color:var(--ink);color-scheme:light;font:17px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+#app{min-height:100vh;min-height:100dvh;max-width:520px;margin:auto;background:var(--pink);display:flex;flex-direction:column}
+h1,h2,.big{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.1;margin:0;overflow-wrap:anywhere}
+h1{font-size:34px}h2{font-size:20px;margin:28px 0 12px}p{margin:6px 0}
+header{background:var(--red);color:#fff;padding:12px 20px 24px;overflow:hidden;position:relative}
+header.good{background:#ffd23f;color:var(--ink)}header.bad{background:var(--ink)}
+header.mid{text-align:center}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 -8px 10px;position:relative;z-index:1}
+main{padding:0 20px 24px;flex:1}
+button{font:800 17px/1.25 Figtree,system-ui,sans-serif;min-height:48px;border-radius:14px;border:0;background:#fff;color:var(--ink);padding:10px 18px;cursor:pointer}
+button:active{transform:scale(.98)}
+.main{background:var(--ink);color:#fff;width:100%;min-height:56px;font-size:18px}
+button:disabled{opacity:.35;cursor:default;transform:none}
+.wide{width:100%}
+.ghost{min-height:44px;background:transparent;color:inherit;padding:8px 10px;font-size:15px}
+.x{min-width:44px;padding:0;display:grid;place-items:center}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 2px #fff}
+input{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;width:100%;border:0;border-radius:14px;padding:8px 16px;background:#fff;color:var(--ink)}
+input::placeholder{color:#85606c}
+.hero{min-height:196px;display:flex;flex-direction:column;justify-content:flex-end}.hero h1{font-size:clamp(36px,11.5vw,44px)}.hero p,.hero h1{position:relative}
+.hero .disc{position:absolute;width:210px;right:-104px;top:62px;margin:0}
+.disc{display:block;width:min(56vw,220px);margin:14px auto 0}
 .disc g{transform-origin:100px 100px}
 .spin g{animation:s 5s linear infinite}@keyframes s{to{transform:rotate(1turn)}}
-@media(prefers-reduced-motion:reduce){.spin g{animation:none}}
-.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.cat{height:84px;justify-content:space-between;align-items:flex-end;text-align:left;border-radius:6px;opacity:.55;position:relative;overflow:hidden}
-.cat span{position:relative}
-.cat::after{content:"";position:absolute;right:-26px;top:-26px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff 0 6px,var(--red) 7px 18px,var(--ink) 19px)}
-.cat[aria-pressed=true]{opacity:1;box-shadow:4px 4px 0 var(--ink)}
-.cat[aria-pressed=true] b::before{content:"✓ "}
-#qr{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:16px;text-align:center}#qr svg{display:block;width:min(100%,250px);height:auto;margin:auto}#qr a{color:inherit;overflow-wrap:anywhere}
-.cards>*{margin:6px 0}
-.cat small{font-weight:600;position:relative}
-.row{display:flex;gap:10px;margin:8px 0}.row>input{flex:1}
-.seg button{flex:1}.seg [aria-pressed=true]{background:var(--ink);color:#fff}
-.src{display:grid;gap:10px}.src button{flex-direction:column;align-items:flex-start;text-align:left}.src small{font-weight:600}.src [aria-pressed=true]{background:var(--ink);color:#fff}.src :disabled{opacity:.6;cursor:default}
-.names{list-style:none;padding:0;margin:0}.names li,.score li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid var(--ink);padding:6px 0;font-weight:600}
-.score{padding:0;list-style:none;margin:0}
-.foot{position:sticky;bottom:0;background:var(--pink);padding:12px 18px 18px;border-top:2px solid var(--ink)}
-.card{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 12px;line-height:1.25}
-.card .big{font-size:23px}.card small{font-size:14px;display:block}
-.slot{width:100%;border-style:dashed;background:transparent;margin:6px 0;font-size:15px}
-.slot[aria-pressed=true]{background:var(--red);color:#fff;border-style:solid}
-.verdict{text-align:center;font-size:32px;color:#fff}
-.center{text-align:center}
-#msg{font-weight:800}
+.pop{animation:p .35s ease-out}@keyframes p{from{transform:scale(.8);opacity:0}}
+.row{display:flex;gap:10px}.row>*{flex:1}.row>.fit{flex:none}
+.names{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.names li{display:flex;align-items:center;background:var(--ink);color:#fff;border-radius:22px;padding-left:16px;font-weight:600}.names small{opacity:.8;margin-left:6px}
+.names+*{margin-top:12px}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cat{display:flex;justify-content:space-between;align-items:center;text-align:left;min-height:54px;padding:8px 14px;background:rgb(255 255 255/.45)}
+.cat small{font-weight:600;font-size:14px}
+.cat[aria-pressed=true]{background:var(--c)}.cat[aria-pressed=true] small{font-size:0}.cat[aria-pressed=true] small::after{content:"✓";font-size:18px;font-weight:800}
+.src{display:grid;gap:8px}.src button{text-align:left;padding:12px 16px;background:rgb(255 255 255/.45)}.src b,.src small{display:block}.src small{font-weight:400;font-size:15px;margin-top:2px}
+.seg button{background:rgb(255 255 255/.45)}.src [aria-pressed=true],.seg [aria-pressed=true]{background:var(--ink);color:#fff}
+#qr{background:#fff;border-radius:18px;padding:20px;text-align:center}#qr svg{display:block;width:min(100%,220px);height:auto;margin:0 auto 12px}#qr a{color:inherit;overflow-wrap:anywhere;font-size:15px}
+.foot{position:sticky;bottom:0;background:linear-gradient(transparent,var(--pink) 18px);padding:22px 20px 18px;z-index:2}
+#msg:empty{display:none}#msg{font-weight:800}
+#play{display:block;margin:0 auto;width:178px;height:178px;padding:0;border-radius:50%;background:none;position:relative;color:var(--ink);opacity:1}
+#play .disc{width:178px;margin:0}#play b{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;font-size:14px;gap:2px}#play:disabled b{opacity:.6}
+.hint{font-weight:600;margin:14px 0 0}
+.line{position:relative;margin-top:8px;padding-left:22px}.line::before{content:"";position:absolute;left:6px;top:20px;bottom:20px;width:4px;border-radius:2px;background:var(--red)}
+.card{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;background:#fff;border-radius:14px;padding:10px 16px;line-height:1.25;margin:4px 0;min-height:52px}
+.card::before{content:"";position:absolute;left:-22px;width:16px;height:16px;border-radius:50%;background:var(--ink)}
+.card .big{font-size:24px}.card small{font-size:14px;display:block}
+.slot{display:block;width:100%;min-height:44px;margin:4px 0;padding:6px 16px;text-align:left;background:transparent;border:2px dashed rgb(43 7 19/.4);font-size:15px;font-weight:600}
+.slot[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff;font-weight:800}
+.verdict{font-size:30px}
+.song{text-align:center;padding-top:20px}.song h2{font-size:26px;margin:0 0 6px}
+.score{padding:0;list-style:none;margin:0;display:grid;gap:10px}
+.score li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-weight:600}.score small{font-weight:600}
+.score i{grid-column:1/-1;height:8px;border-radius:4px;background:linear-gradient(var(--ink) 0 0) 0/var(--w) 100% no-repeat rgb(255 255 255/.7)}
+@media(prefers-reduced-motion:reduce){.spin g,.pop{animation:none}}
 </style></head><body>
 <div id="app"></div>
 <script>
 {
-// Jahr = erste Veröffentlichung des Liedes (nicht der Neuauflage). Format: Titel|Interpret|Jahr|Herkunft|Titel bei Deezer, falls abweichend
+// Jahr = erste Veröffentlichung des Liedes (nicht der Neuauflage). Gehört das Lied zu einem Werk, zählt WORK. Format: Titel|Interpret|Jahr|Herkunft|Titel bei Deezer, falls abweichend
 const RAW={
-film:`My Heart Will Go On|Céline Dion|1997|Titanic
+film:`You're the One That I Want|John Travolta, Olivia Newton-John|1978|Grease
+Do-Re-Mi|Julie Andrews|1965|The Sound of Music
+My Heart Will Go On|Céline Dion|1997|Titanic
 Eye of the Tiger|Survivor|1982|Rocky III
 Ghostbusters|Ray Parker Jr.|1984|Ghostbusters
 The Power of Love|Huey Lewis & The News|1985|Back to the Future
@@ -135,10 +149,7 @@ Pac-Man Fever|Buckner & Garcia|1981|Pac-Man`,
 musical:`Memory|Elaine Paige|1981|Cats
 Defying Gravity|Idina Menzel, Kristin Chenoweth|2003|Wicked
 My Shot|Lin-Manuel Miranda|2015|Hamilton
-You're the One That I Want|John Travolta, Olivia Newton-John|1978|Grease
 I Could Have Danced All Night|Julie Andrews|1956|My Fair Lady
-Do-Re-Mi|Julie Andrews|1965|The Sound of Music
-Superstar|Murray Head|1969|Jesus Christ Superstar
 One Night in Bangkok|Murray Head|1984|Chess
 You Will Be Found|Ben Platt|2017|Dear Evan Hansen
 All That Jazz|Chita Rivera|1975|Chicago
@@ -197,42 +208,54 @@ Westerland|Die Ärzte|1988|
 Schrei nach Liebe|Die Ärzte|1993|
 Engel|Rammstein|1997|
 Marmor, Stein und Eisen bricht|Drafi Deutscher|1965|
-Dickes B|Seeed|2000|
 Roller|Apache 207|2019|
 Wildberry Lillet|Nina Chuba|2022|
 Komet|Udo Lindenberg, Apache 207|2023|`};
-const DECK={};for(const c in RAW)RAW[c].split('\n').forEach((l,i)=>{const [t,a,y,f,q]=l.split('|');DECK[c+i]={t,a,y:+y,f,q:q||t,c}});
+// Erscheinungsjahr des Werks: Kinostart, Serienstart, Veröffentlichung oder Uraufführung. Abgeglichen mit Wikidata.
+const WORK={'Titanic':1997,'Rocky III':1982,'Ghostbusters':1984,'Back to the Future':1985,'Saturday Night Fever':1977,'Dirty Dancing':1987,'8 Mile':2002,'Skyfall':2012,'Goldfinger':1964,'Live and Let Die':1973,'Flashdance':1983,'A Star Is Born':2018,'Frozen':2013,'Top Gun':1986,'Robin Hood: Prince of Thieves':1991,'Dangerous Minds':1995,"Breakfast at Tiffany's":1961,'Furious 7':2015,'La La Land':2016,'Barbie':2023,'The Lion King':1994,'Armageddon':1998,'Grease':1978,'The Sound of Music':1965,
+'Game of Thrones':2011,'Stranger Things':2016,'The Sopranos':1999,'True Detective':2014,'The Wire':2002,'House':2004,'The O.C.':2003,'Wednesday':2022,'La casa de papel':2017,'Smallville':2001,'Peaky Blinders':2013,'Married... with Children':1987,'CSI':2000,'CSI: NY':2004,'True Blood':2008,'Twin Peaks':1990,'Mad Men':2007,'Arcane':2021,
+'Neon Genesis Evangelion':1995,'Cowboy Bebop':1998,'Demon Slayer':2019,'Tokyo Ghoul':2014,'Attack on Titan':2013,'Naruto Shippuden':2007,'Naruto':2002,'One Piece':1999,'Oshi no Ko':2023,'Chainsaw Man':2022,'Jujutsu Kaisen':2020,'Fullmetal Alchemist: Brotherhood':2009,'Sword Art Online':2012,'Your Name.':2016,'Serial Experiments Lain':1998,'One Punch Man':2015,'Mashle':2023,
+'Portal':2007,'Portal 2':2011,'Civilization IV':2005,'Minecraft':2011,'Undertale':2015,'Skyrim':2011,'Metal Gear Solid 3':2004,'The Last of Us':2013,'League of Legends':2009,"Assassin's Creed II":2009,'DOOM':2016,'Cyberpunk 2077':2020,'Sonic Adventure 2':2001,'Devil May Cry 5':2019,'Red Dead Redemption':2010,'Pac-Man':1980,
+'Cats':1981,'Wicked':2003,'Hamilton':2015,'West Side Story':1957,'My Fair Lady':1956,'Chess':1984,'Dear Evan Hansen':2015,'Chicago':1975,'Cabaret':1966,'Annie':1977,'Six':2017,'Hairspray':2002,'Billy Elliot':2005,'Little Shop of Horrors':1982,'Elisabeth':1992};
+const DECK={};for(const c in RAW)RAW[c].split('\n').forEach((l,i)=>{const [t,a,y,f,q]=l.split('|');DECK[c+i]={t,a,y:WORK[f]||+y,sy:+y,f,q:q||t,c}});
 const COL={film:'#ffd23f',serie:'#7fd6e8',anime:'#ff8f5a',games:'#b7a1ff',musical:'#ffffff',radio:'#ff9fbf',deutsch:'#ffe3a8'};
 const T={
 de:{cats:{film:'Film',serie:'Serie',anime:'Anime',games:'Games',musical:'Musicals',radio:'Radio',deutsch:'Deutsch'},
 kind:{film:'Film',serie:'Serie',anime:'Anime',games:'Spiel',musical:'Musical'},
-sub:'Wann ist das Lied erschienen?',pick:'Kategorien',songs:'Lieder',who:'Wer spielt mit?',name:'Name',add:'Hinzufügen',del:'Entfernen',goal:'Punkte zum Sieg',start:'Spiel starten',
-mode:'Modus',classic:'Klassisch',classic2:'Das Lied richtig in den Zeitstrahl einordnen bringt den Punkt.',origin:'Film und Serie',origin2:'Der Punkt zählt nur, wenn Zeitspanne und Film, Serie, Anime, Spiel oder Musical stimmen. Wer auch den Interpreten weiß, bekommt eine Swapkarte.',
-need:'Wähle mindestens eine Kategorie und einen Spieler.',few:'Zu wenige Lieder für diese Runde. Wähle mehr Kategorien.',dup:'Diesen Namen gibt es schon.',mute:'Auf dieser Seite ist kein Ton möglich. Öffne die Datei jahrgang.html, um mit Musik zu spielen.',
-turn:'{p} ist dran',place:'Gib {p} das Handy. Wohin gehört das Lied?',placesolo:'Wohin gehört das Lied?',say:'Sag vor dem Auflösen laut, aus welchem Werk das Lied stammt und wer es singt.',sayartist:'Sag vor dem Auflösen laut, wer das Lied singt.',load:'Lied wird geladen',play:'Abspielen',pause:'Pause',fail:'Dieses Lied lässt sich nicht laden. Prüfe die Internetverbindung.',skip:'Anderes Lied nehmen',swap:'Swapkarte einsetzen',
-here:'Hier einordnen',chosen:'Hierhin',ok:'Auflösen',yes:'Zeitspanne richtig!',no:'Leider falsch',keep:'{p} bekommt den Punkt.',lose:'Die Karte ist weg.',askf:'{p} richtig genannt?',aska:'Interpret richtig genannt?',jy:'Ja',jn:'Nein',gotswap:'{p} bekommt eine Swapkarte.',next:'Weiter',score:'Spielstand',swaps:'Swapkarten',from:'aus',
-invite:'Mit QR-Code einladen',scan:'Scannt den Code mit der Handykamera. Jeder spielt dann auf dem eigenen Handy, die Musik kommt von diesem hier.',opening:'Einladung wird vorbereitet',neterr:'Die Einladung klappt gerade nicht. Prüfe die Internetverbindung und versuche es noch einmal.',online:'eigenes Handy',remote:'{p} ordnet auf dem eigenen Handy ein.',here2:'Auf diesem Handy einordnen',join:'Mitspielen',joinas:'Wie heißt du?',conn:'Verbindung wird aufgebaut',lost:'Keine Verbindung zum Spiel. Ich versuche es weiter.',lobby:'Du bist dabei. Gleich geht es los.',yourturn:'Du bist dran',yourline:'Dein Zeitstrahl',listen:'Hör zu und ordne das Lied ein.',wait:'Warte, bis du dran bist.',win:'{p} gewinnt!',tie:'Gleichstand: {p}',empty:'Alle Lieder sind gespielt.',again:'Noch eine Runde',quit:'Spiel beenden',sure:'Wirklich beenden?',stay:'Weiterspielen'},
+sub:'Hören, raten, einordnen',pick:'Kategorien',songs:'Lieder',who:'Wer spielt mit?',name:'Name',add:'Hinzufügen',del:'Entfernen',goal:'Punkte zum Sieg',start:'Spiel starten',
+mode:'Modus',classic:'Klassisch',classic2:'Richtig einordnen bringt den Punkt.',origin:'Film und Serie',origin2:'Ihr müsst auch das Werk nennen. Wer dazu den Interpreten weiß, bekommt eine Swapkarte für einen neuen Song.',
+need:'Wähle mindestens eine Kategorie und einen Spieler.',few:'Zu wenige Lieder für diese Runde. Wähle mehr Kategorien.',dup:'Diesen Namen gibt es schon.',mute:'Auf dieser Seite ist kein Ton möglich. Spiele mit Musik unter element-fox.github.io/element_fox.',
+turn:'{p} ist dran',place:'Gib {p} das Handy.',year:{film:'In welchem Jahr kam der Film heraus?',serie:'In welchem Jahr startete die Serie?',anime:'In welchem Jahr kam der Anime heraus?',games:'In welchem Jahr kam das Spiel heraus?',musical:'In welchem Jahr kam das Musical heraus?',song:'In welchem Jahr kam das Lied heraus?'},before:'Vor {p}',between:'Zwischen {p}',same:'Auch {p}',and:'und',after:'Nach {p}',songyear:'Das Lied selbst ist von {p}.',say:'Sag vor dem Auflösen laut, aus welchem Werk das Lied stammt und wer es singt.',sayartist:'Sag vor dem Auflösen laut, wer das Lied singt.',load:'Lädt',play:'Abspielen',pause:'Pause',fail:'Dieses Lied lässt sich nicht laden. Prüfe die Internetverbindung.',skip:'Anderes Lied nehmen',swap:'Neuer Song mit Swapkarte',
+ok:'Auflösen',yes:'Zeitspanne richtig!',no:'Leider falsch',keep:'{p} bekommt den Punkt.',lose:'Die Karte ist weg.',askf:'{p} richtig genannt?',aska:'Interpret richtig genannt?',jy:'Ja',jn:'Nein',gotswap:'{p} bekommt eine Swapkarte.',next:'Weiter',score:'Spielstand',swaps:'Swapkarten',swap1:'Swapkarte',from:'aus',
+invite:'Mit QR-Code einladen',scan:'Scannt den Code mit der Handykamera. Jeder spielt dann auf dem eigenen Handy, die Musik kommt von diesem hier.',opening:'Einladung wird vorbereitet',neterr:'Die Einladung klappt gerade nicht. Prüfe die Internetverbindung und versuche es noch einmal.',online:'eigenes Handy',remote:'{p} ordnet auf dem eigenen Handy ein.',here2:'Auf diesem Handy einordnen',join:'Mitspielen',joinas:'Wie heißt du?',conn:'Verbindung wird aufgebaut',lost:'Keine Verbindung zum Spiel. Ich versuche es weiter.',lobby:'Du bist dabei. Gleich geht es los.',yourturn:'Du bist dran',yourline:'Dein Zeitstrahl',wait:'Warte, bis du dran bist.',win:'{p} gewinnt!',tie:'Gleichstand: {p}',empty:'Alle Lieder sind gespielt.',again:'Noch eine Runde',quit:'Spiel beenden',sure:'Wirklich beenden?',stay:'Weiterspielen'},
 en:{cats:{film:'Film',serie:'TV series',anime:'Anime',games:'Games',musical:'Musicals',radio:'Radio',deutsch:'German'},
 kind:{film:'Film',serie:'Series',anime:'Anime',games:'Game',musical:'Musical'},
-sub:'When did the song come out?',pick:'Categories',songs:'songs',who:'Who is playing?',name:'Name',add:'Add',del:'Remove',goal:'Points to win',start:'Start game',
-mode:'Mode',classic:'Classic',classic2:'Placing the song correctly on your timeline scores the point.',origin:'Film and series',origin2:'The point only counts if both the time span and the film, series, anime, game or musical are right. Naming the artist too earns a swap card.',
-need:'Choose at least one category and one player.',few:'Not enough songs for this game. Choose more categories.',dup:'That name is already taken.',mute:'This page cannot play sound. Open the file jahrgang.html to play with music.',
-turn:"{p}'s turn",place:'Hand {p} the phone. Where does the song belong?',placesolo:'Where does the song belong?',say:'Before you reveal, say out loud where the song is from and who performs it.',sayartist:'Before you reveal, say out loud who performs the song.',load:'Loading song',play:'Play',pause:'Pause',fail:'This song cannot be loaded. Check your internet connection.',skip:'Use another song',swap:'Use a swap card',
-here:'Place here',chosen:'Right here',ok:'Reveal',yes:'Right time span!',no:'Not quite',keep:'{p} gets the point.',lose:'The card is gone.',askf:'Named the {p} correctly?',aska:'Named the artist correctly?',jy:'Yes',jn:'No',gotswap:'{p} gets a swap card.',next:'Continue',score:'Score',swaps:'swap cards',from:'from',
-invite:'Invite with QR code',scan:'Scan the code with your phone camera. Everyone then plays on their own phone while the music comes from this one.',opening:'Preparing the invitation',neterr:'The invitation is not working right now. Check your internet connection and try again.',online:'own phone',remote:'{p} is placing the song on their own phone.',here2:'Place on this phone',join:'Join game',joinas:'What is your name?',conn:'Connecting',lost:'No connection to the game. Still trying.',lobby:'You are in. The game starts soon.',yourturn:'Your turn',yourline:'Your timeline',listen:'Listen and place the song.',wait:'Wait for your turn.',win:'{p} wins!',tie:'Tie: {p}',empty:'All songs have been played.',again:'Play again',quit:'End game',sure:'Really end the game?',stay:'Keep playing'}};
-const KEY='jahrgang2',app=document.getElementById('app');
+sub:'Listen, guess, place it',pick:'Categories',songs:'songs',who:'Who is playing?',name:'Name',add:'Add',del:'Remove',goal:'Points to win',start:'Start game',
+mode:'Mode',classic:'Classic',classic2:'Placing the song correctly on your timeline scores the point.',origin:'Film and series',origin2:'You also have to name the title it comes from. Naming the artist too earns a swap card for a new song.',
+need:'Choose at least one category and one player.',few:'Not enough songs for this game. Choose more categories.',dup:'That name is already taken.',mute:'This page cannot play sound. Play with music at element-fox.github.io/element_fox.',
+turn:"{p}'s turn",place:'Hand {p} the phone.',year:{film:'What year did the film come out?',serie:'What year did the series start?',anime:'What year did the anime come out?',games:'What year did the game come out?',musical:'What year did the musical come out?',song:'What year did the song come out?'},before:'Before {p}',between:'Between {p}',same:'Also {p}',and:'and',after:'After {p}',songyear:'The song itself is from {p}.',say:'Before you reveal, say out loud where the song is from and who performs it.',sayartist:'Before you reveal, say out loud who performs the song.',load:'Loading',play:'Play',pause:'Pause',fail:'This song cannot be loaded. Check your internet connection.',skip:'Use another song',swap:'New song with a swap card',
+ok:'Reveal',yes:'Right time span!',no:'Not quite',keep:'{p} gets the point.',lose:'The card is gone.',askf:'Named the {p} correctly?',aska:'Named the artist correctly?',jy:'Yes',jn:'No',gotswap:'{p} gets a swap card.',next:'Continue',score:'Score',swaps:'swap cards',swap1:'swap card',from:'from',
+invite:'Invite with QR code',scan:'Scan the code with your phone camera. Everyone then plays on their own phone while the music comes from this one.',opening:'Preparing the invitation',neterr:'The invitation is not working right now. Check your internet connection and try again.',online:'own phone',remote:'{p} is placing the song on their own phone.',here2:'Place on this phone',join:'Join game',joinas:'What is your name?',conn:'Connecting',lost:'No connection to the game. Still trying.',lobby:'You are in. The game starts soon.',yourturn:'Your turn',yourline:'Your timeline',wait:'Wait for your turn.',win:'{p} wins!',tie:'Tie: {p}',empty:'All songs have been played.',again:'Play again',quit:'End game',sure:'Really end the game?',stay:'Keep playing'}};
+const KEY='jahrgang3',app=document.getElementById('app');
 const E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let S={lang:(navigator.language||'de').startsWith('de')?'de':'en',view:'home',cats:['film','radio'],players:[],goal:7,mode:'classic'};
 const t=(k,p)=>E(T[S.lang][k]).replaceAll('{p}',E(p??''));
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const disc=(label,cls)=>`<svg class="disc ${cls}" viewBox="0 0 200 200" aria-hidden="true"><g><circle cx="100" cy="100" r="98" fill="#2b0713"/>${[88,80,72,64,56].map(r=>`<circle cx="100" cy="100" r="${r}" fill="none" stroke="#6b3040"/>`).join('')}<path d="M100 100 60 12A98 98 0 0 1 100 2ZM100 100l40 88a98 98 0 0 1-40 10Z" fill="#fff" opacity=".13"/><circle cx="100" cy="100" r="46" fill="#ffc4d8"/><text x="100" y="${label==='?'?117:110}" text-anchor="middle" font-family="Bowlby One,Impact,sans-serif" font-size="${label==='?'?48:27}" fill="#2b0713">${label}</text>${label==='?'?'':'<circle cx="100" cy="126" r="4" fill="#e5402b"/>'}</g></svg>`;
+const disc=(label,cls='')=>`<svg class="disc ${cls}" viewBox="0 0 200 200" aria-hidden="true"><g><circle cx="100" cy="100" r="98" fill="#2b0713" stroke="#fff" stroke-opacity=".25"/>${[88,80,72,64].map(r=>`<circle cx="100" cy="100" r="${r}" fill="none" stroke="#6b3040"/>`).join('')}<path d="M100 100 60 12A98 98 0 0 1 100 2ZM100 100l40 88a98 98 0 0 1-40 10Z" fill="#fff" opacity=".13"/><circle cx="100" cy="100" r="50" fill="#ffc4d8"/>${label===''?'':`<text x="100" y="${label==='?'?117:111}" text-anchor="middle" font-family="Bowlby One,Impact,sans-serif" font-size="${label==='?'?48:30}" fill="#2b0713">${label}</text>`}</g></svg>`;
 // Eintrag im Zeitstrahl: Zahl = Startjahr, sonst Lied-Id
 const year=e=>typeof e==='number'?e:DECK[e].y;
-const card=e=>typeof e==='number'?`<div class="card"><span class="big">${e}</span><span></span></div>`:`<div class="card"><span class="big">${DECK[e].y}</span><span><b>${E(DECK[e].t)}</b><small>${E(DECK[e].a)}</small></span></div>`;
-const lang=()=>`<button class="small" id="lang" lang="${S.lang==='de'?'en':'de'}">${S.lang==='de'?'English':'Deutsch'}</button>`;
-const top=(h,extra='')=>`<header><div class="bar">${S.view==='home'?'<span></span>':`<button class="small" id="quit">${t('quit')}</button>`}${lang()}</div>${S.ask?`<p><b>${t('sure')}</b></p><div class="row"><button class="small" id="really">${t('quit')}</button><button class="small" id="stay">${t('stay')}</button></div>`:''}${h}${extra}</header>`;
+const card=e=>{if(typeof e==='number')return `<div class="card"><span class="big">${e}</span></div>`;const c=DECK[e];return `<div class="card"><span class="big">${c.y}</span><span><b>${E(c.f||c.t)}</b><small>${E(c.f?c.t+', '+c.a:c.a)}</small></span></div>`};
+const gap=(cs,i)=>{const a=cs[i-1],b=cs[i];if(a==null)return t('before',year(b));if(b==null)return t('after',year(a));return year(a)===year(b)?t('same',year(a)):t('between',year(a)+' '+T[S.lang].and+' '+year(b))};
+// attr = Name des Datenfelds für die Auswahl, leer = nur ansehen
+const line=(cs,sel,attr)=>{const g=i=>attr?`<button class="slot" ${attr}="${i}" aria-pressed="${sel===i}">${gap(cs,i)}</button>`:'';return `<div class="line">${g(0)}${cs.map((e,i)=>card(e)+g(i+1)).join('')}</div>`};
+const ask=k=>E(T[S.lang].year[k||'song']);
+const songInfo=c=>`<div class="song"><h2>${E(c.t)}</h2><p><b>${E(c.a)}</b>${c.f?`<br>${t('from')} ${E(c.f)}`:''}</p>${c.f&&c.sy!==c.y?`<p>${t('songyear',c.sy)}</p>`:''}</div>`;
+const board=(L,goal,mode)=>`<h2>${t('score')}</h2><ul class="score">${[...L].sort((a,b)=>b.pts-a.pts).map(p=>`<li><span>${E(p.name)}${mode==='origin'&&p.swaps?` <small>(${E(p.swaps)} ${t(p.swaps===1?'swap1':'swaps')})</small>`:''}</span><b>${E(p.pts)} / ${E(goal)}</b><i style="--w:${Math.min(100,100*Number(p.pts)/Number(goal))||0}%"></i></li>`).join('')}</ul>`;
+const lang=()=>`<button class="ghost" id="lang" lang="${S.lang==='de'?'en':'de'}">${S.lang==='de'?'English':'Deutsch'}</button>`;
+const cross='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2 2 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>';
+const top=(h,cls='')=>`<header class="${cls}"><div class="bar">${S.view==='home'?'<span></span>':`<button class="ghost x" id="quit" aria-label="${t('quit')}">${cross}</button>`}${lang()}</div>${S.ask?`<p><b>${t('sure')}</b></p><div class="row" style="margin-bottom:18px"><button id="really">${t('quit')}</button><button id="stay">${t('stay')}</button></div>`:''}${h}</header>`;
 const me=()=>S.players[S.cur],pts=p=>p.cards.filter(e=>typeof e!=='number').length;
-const scores=()=>`<h2>${t('score')}</h2><ul class="score">${[...S.players].sort((a,b)=>pts(b)-pts(a)).map(p=>`<li><span>${E(p.name)}</span><b>${S.mode==='origin'?`<small>${p.swaps||0} ${t('swaps')}, </small>`:''}${pts(p)} / ${S.goal}</b></li>`).join('')}</ul>`;
+const scores=()=>board(S.players.map(p=>({name:p.name,pts:pts(p),swaps:p.swaps||0})),S.goal,S.mode);
 // Wiedergabe: loadClip, player und audio sind die einzige Stelle, die die Musikquelle kennt.
 // Deezer: Ausschnitt per JSONP suchen. Die Adressen laufen ab, deshalb immer frisch laden.
 const HOSTED=!window.claude,audio=new Audio();audio.loop=true;let clip={id:null,state:'load'};
@@ -247,8 +270,9 @@ const loadClip=async()=>{let id=S.song;audio.pause();clip={id,state:'load'};
   if(net||!S.deck.length)break;
   id=S.song=S.deck.pop();clip={id,state:'load'};save()}
  clip.state='fail';paint()};
-const player=()=>`<div id="player">${clip.state==='fail'?`<p role="alert"><b>${t('fail')}</b></p><button class="main" id="skip">${t('skip')}</button>`:`<button class="main" id="play" ${clip.state==='load'?'disabled':''}>${t(clip.state==='load'?'load':audio.paused?'play':'pause')}</button>`}</div>`;
-const paint=()=>{const p=document.getElementById('player');if(p)p.outerHTML=player();if(!S.deck?.length)document.getElementById('swap')?.remove();const r=document.getElementById('reveal');if(r)r.disabled=S.slot==null||clip.state!=='ready';cast()};
+const icon=on=>`<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path fill="currentColor" d="${on?'M7 5h7v24H7zM20 5h7v24h-7z':'M9 4l20 13L9 30z'}"/></svg>`;
+const player=()=>`<div id="player">${clip.state==='fail'?`<p role="alert"><b>${t('fail')}</b></p><button class="wide" id="skip">${t('skip')}</button>`:`<button id="play" ${clip.state==='load'?'disabled':''}>${disc('',audio.paused?'':'spin')}<b>${clip.state==='load'?'':icon(!audio.paused)}<span>${t(clip.state==='load'?'load':audio.paused?'play':'pause')}</span></b></button>`}</div>`;
+const paint=()=>{const p=document.getElementById('player');if(p)p.outerHTML=player();if(!S.deck?.length)document.getElementById('swap')?.remove();const qe=document.getElementById('q'),cc=DECK[S.song];if(qe&&S.view==='place'){qe.textContent=T[S.lang].year[cc.f?cc.c:'song'];const se=document.getElementById('say');if(se)se.textContent=T[S.lang][cc.f?'say':'sayartist']}const r=document.getElementById('reveal');if(r)r.disabled=S.slot==null||clip.state!=='ready';cast()};
 for(const e of['play','pause','ended'])audio.addEventListener(e,paint);
 audio.addEventListener('error',()=>{if(audio.getAttribute('src')){clip.state='fail';paint()}});
 const needClip=()=>{if(HOSTED&&S.view==='place'&&clip.id!==S.song)loadClip()};
@@ -260,14 +284,14 @@ const script=u=>new Promise((ok,no)=>{const e=document.createElement('script');e
 const libs=async()=>{if(!window.Peer)await script('vendor/peerjs.min.js');if(!window.qrcode)await script('vendor/qrcode.js')};
 const rnd=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>'abcdefghjkmnpqrstuvwxyz23456789'[b%31]).join('');
 const joinUrl=()=>(location.protocol.startsWith('http')?location.href.split('#')[0]:HOME)+'#j-'+S.room;
-const invite=()=>{if(!S.room)return `<p><button id="invite" style="width:100%">${t('invite')}</button></p>`;
- if(net==='err')return `<p role="alert"><b>${t('neterr')}</b></p><button id="invite" style="width:100%">${t('invite')}</button>`;
+const invite=()=>{if(!S.room)return `<button class="wide" id="invite">${t('invite')}</button>`;
+ if(net==='err')return `<p role="alert"><b>${t('neterr')}</b></p><button class="wide" id="invite">${t('invite')}</button>`;
  if(net!=='ok'||!window.qrcode)return `<p><b>${t('opening')}</b></p>`;
  const q=qrcode(0,'M');q.addData(joinUrl());q.make();return `<div id="qr">${q.createSvgTag({cellSize:4,margin:0,scalable:true})}<p>${t('scan')}</p><a href="${E(joinUrl())}" target="_blank" rel="noopener">${E(joinUrl().replace('https://',''))}</a></div>`};
 const lobby=()=>{if(S.view==='home'){const e=document.getElementById('pname'),v=e?.value,f=document.activeElement===e;draw();const n=document.getElementById('pname');n.value=v||'';if(f)n.focus({preventScroll:true})}else draw()};
 const newCards=()=>{const a=1960+(Math.random()*60|0);let b;do b=1960+(Math.random()*60|0);while(Math.abs(a-b)<5);return [a,b].sort()};
 const viewFor=p=>{const c=DECK[S.song],res=S.view==='result',m=S.view==='home'?null:me();
- return {k:'v',view:S.view,mode:S.mode,goal:S.goal,cur:m?m.name:'',you:{name:p.name,cards:p.cards,swaps:p.swaps||0,swap:!!(p.swaps&&S.deck.length),turn:m===p},ready:clip.state==='ready'&&!S.local,src:!!(m&&c.f),
+ return {k:'v',view:S.view,mode:S.mode,goal:S.goal,cur:m?m.name:'',you:{name:p.name,cards:p.cards,swaps:p.swaps||0,swap:!!(p.swaps&&S.deck.length),turn:m===p},ready:clip.state==='ready'&&!S.local,src:m&&c.f?c.c:'',
   song:res?{id:S.song,right:S.right}:null,scores:S.view==='home'?[]:S.players.map(x=>({name:x.name,pts:pts(x),swaps:x.swaps||0}))}};
 const cast=()=>{for(const [tok,c] of conns){const p=S.players.find(x=>x.tok===tok);try{c.send(p?viewFor(p):{k:'out'})}catch{}}};
 const onGuest=c=>{let tok=null;
@@ -305,12 +329,13 @@ const connect=async()=>{const run=++G.run;clearTimeout(G.timer);const again=()=>
    else if(d?.k==='v'){if(d.cur!==G.v?.cur||d.view!==G.v?.view||d.you.cards.length!==G.v?.you.cards.length)G.slot=null;G.sent=G.sent&&d.view==='place'&&d.you.turn&&G.v?.view==='place';G.v=d;gdraw()}})})};
 const hello=()=>G.link.send({k:'join',name:G.name,tok:G.tok});
 const gsave=()=>{try{localStorage.setItem('jahrgangG',JSON.stringify({tok:G.tok,name:G.name,room:G.room,lang:S.lang}))}catch{}};
-const gdraw=()=>{const keep=document.getElementById('gname')?.value;document.documentElement.lang=S.lang;const v=G.v,head=(h,x='')=>`<header><div class="bar"><span></span>${lang()}</div>${G.lost?`<p role="alert"><b>${t('lost')}</b></p>`:''}${h}${x}</header>`;let h;
- if(!v)h=head('<h1>Jahrgang</h1>',disc('?','full spin'))+`<main>${G.name||!G.up?`<h2>${t('conn')}</h2>`:`<form id="gjoin"><h2><label for="gname">${t('joinas')}</label></h2><input id="gname" maxlength="20" autocomplete="off"><p><button class="main">${t('join')}</button></p></form>`}</main>`;
- else if(v.view==='home')h=head(`<h1>${E(v.you.name)}</h1>`,disc('?','full spin'))+`<main><h2>${t('lobby')}</h2></main>`;
- else{const y=v.you,act=v.view==='place'&&y.turn&&!G.lost,c=v.song&&DECK[v.song.id],slot=i=>act?`<button class="slot" data-gslot="${i}" aria-pressed="${G.slot===i}">${G.slot===i?t('chosen'):t('here')}</button>`:'';
+const gdraw=()=>{const keep=document.getElementById('gname')?.value;document.documentElement.lang=S.lang;const v=G.v,head=(h,cls='mid')=>`<header class="${cls}"><div class="bar"><span></span>${lang()}</div>${G.lost?`<p role="alert"><b>${t('lost')}</b></p>`:''}${h}</header>`;let h;
+ if(!v)h=head(`${disc('','spin')}<h1>Jahrgang</h1><p>${t('sub')}</p>`,'hero')+`<main>${G.name||!G.up?`<h2>${t('conn')}</h2>`:`<form id="gjoin"><h2><label for="gname">${t('joinas')}</label></h2><input id="gname" maxlength="20" autocomplete="off"><button class="main" style="margin-top:12px">${t('join')}</button></form>`}</main>`;
+ else if(v.view==='home')h=head(`<h1>${E(v.you.name)}</h1>${disc('?','spin')}`)+`<main class="song"><h2>${t('lobby')}</h2></main>`;
+ else{const y=v.you,act=v.view==='place'&&y.turn&&!G.lost,c=v.song&&DECK[v.song.id];
   const max=Math.max(...v.scores.map(x=>x.pts)),w=v.scores.filter(x=>x.pts===max).map(x=>x.name);
-  h=head(`<h1>${v.view==='end'?t(w.length>1?'tie':'win',w.join(', ')):y.turn?t('yourturn'):t('turn',v.cur)}</h1>${v.view==='place'?`<p>${t(y.turn?'listen':'wait')}</p>`:''}`,c?`<p class="big verdict">${t(v.song.right?'yes':'no')}</p>${disc(c.y,'full')}`:'')+`<main>${c?`<div class="center"><h2>${E(c.t)}</h2><p><b>${E(c.a)}</b>${c.f?`<br>${t('from')} ${E(c.f)}`:''}</p></div>`:''}${act&&v.mode==='origin'?`<p>${t(v.src?'say':'sayartist')}</p>${y.swap?`<button id="gswap" style="width:100%" ${v.ready?'':'disabled'}>${t('swap')} (${E(y.swaps)})</button>`:''}`:''}${v.view==='end'?'':`<h2>${t('yourline')}</h2><div class="cards">${slot(0)}${y.cards.map((e,i)=>card(e)+slot(i+1)).join('')}</div>`}<h2>${t('score')}</h2><ul class="score">${[...v.scores].sort((a,b)=>b.pts-a.pts).map(x=>`<li><span>${E(x.name)}</span><b>${v.mode==='origin'?`<small>${E(x.swaps)} ${t('swaps')}, </small>`:''}${E(x.pts)} / ${E(v.goal)}</b></li>`).join('')}</ul></main>${act?`<div class="foot"><button class="main" id="greveal" ${G.slot==null||!v.ready||G.sent?'disabled':''}>${t('ok')}</button></div>`:''}`}
+  h=(c?head(`<p class="big verdict">${t(v.song.right?'yes':'no')}</p>${disc(c.y)}`,'mid '+(v.song.right?'good':'bad')):head(`<h1>${v.view==='end'?t(w.length>1?'tie':'win',w.join(', ')):y.turn?t('yourturn'):t('turn',v.cur)}</h1>${v.view==='place'&&!y.turn?`<p>${t('wait')}</p>`:''}`,v.view==='end'?'mid good':'mid'))
+  +`<main>${c?songInfo(c):''}${act?`<h2>${ask(T[S.lang].year[v.src]?v.src:'')}</h2>${v.mode==='origin'?`<p>${t(v.src?'say':'sayartist')}</p>${y.swap?`<button class="wide" id="gswap" style="margin:8px 0" ${v.ready?'':'disabled'}>${t('swap')} (${E(y.swaps)})</button>`:''}`:''}`:v.view==='end'?'':`<h2>${t('yourline')}</h2>`}${v.view==='end'?'':line(y.cards,G.slot,act?'data-gslot':'')}${board(v.scores,v.goal,v.mode)}</main>${act?`<div class="foot"><button class="main" id="greveal" ${G.slot==null||!v.ready||G.sent?'disabled':''}>${t('ok')}</button></div>`:''}`}
  app.innerHTML=h;const n=document.getElementById('gname');if(n&&keep)n.value=keep};
 const guest=room=>{let o;try{o=JSON.parse(localStorage.getItem('jahrgangG'))}catch{}
  G={room,run:0,slot:null,v:null,up:false,tok:o?.tok&&/^[a-z0-9]{16}$/.test(o.tok)?o.tok:rnd(16),name:o?.room===room&&o.name||''};if(o&&T[o.lang])S.lang=o.lang;gsave();gdraw();connect()};
@@ -321,16 +346,16 @@ app.addEventListener('click',e=>{if(!G)return;const b=e.target.closest('button')
  else if(b.id==='greveal'){G.sent=true;G.link.send({k:'reveal',slot:G.slot});gdraw()}
  else if(b.id==='gswap')G.link.send({k:'swap'})});
 const V={
-home:()=>top(`<h1>Jahrgang</h1><p>${t('sub')}</p>`,disc('1984','spin'))+`<main><h2>${t('pick')}</h2><div class="cats">${Object.keys(RAW).map(c=>`<button class="cat" data-cat="${c}" aria-pressed="${S.cats.includes(c)}" style="background:${COL[c]}"><span><b>${E(T[S.lang].cats[c])}</b><br><small>${RAW[c].split('\n').length} ${t('songs')}</small></span></button>`).join('')}</div>
-<h2>${t('who')}</h2><form id="add" class="row"><input id="pname" maxlength="20" autocomplete="off" aria-label="${t('name')}" placeholder="${t('name')}"><button>${t('add')}</button></form><ul class="names">${S.players.map((p,i)=>`<li><span>${E(p.name)}${isOn(p)?` <small>(${t('online')})</small>`:''}</span><button class="small" data-del="${i}" aria-label="${t('del')}: ${E(p.name)}">${t('del')}</button></li>`).join('')}</ul>
-${HOSTED?invite():''}
+home:()=>top(`${disc('','spin')}<h1>Jahrgang</h1><p>${t('sub')}</p>`,'hero')+`<main>
+<h2>${t('who')}</h2><form id="add" class="row"><input id="pname" maxlength="20" autocomplete="off" aria-label="${t('name')}" placeholder="${t('name')}"><button class="fit">${t('add')}</button></form><ul class="names">${S.players.map((p,i)=>`<li><span>${E(p.name)}${isOn(p)?`<small>(${t('online')})</small>`:''}</span><button class="ghost x" data-del="${i}" aria-label="${t('del')}: ${E(p.name)}">${cross}</button></li>`).join('')}</ul>${HOSTED?invite():''}
+<h2>${t('pick')}</h2><div class="cats">${Object.keys(RAW).map(c=>`<button class="cat" data-cat="${c}" aria-pressed="${S.cats.includes(c)}" style="--c:${COL[c]}"><span>${E(T[S.lang].cats[c])}</span><small>${RAW[c].split('\n').length}</small></button>`).join('')}</div>
 <h2>${t('mode')}</h2><div class="src">${['classic','origin'].map(k=>`<button data-mode="${k}" aria-pressed="${S.mode===k}"><b>${t(k)}</b><small>${t(k+'2')}</small></button>`).join('')}</div>
 <h2>${t('goal')}</h2><div class="row seg">${[5,7,10].map(n=>`<button data-goal="${n}" aria-pressed="${S.goal===n}">${n}</button>`).join('')}</div></main><div class="foot"><p id="msg" role="status">${HOSTED?S.msg?t(S.msg):'':t('mute')}</p><button class="main" id="start" ${HOSTED?'':'disabled'}>${t('start')}</button></div>`,
-place:()=>{const m=me(),rem=isOn(m)&&!S.local,cs=m.cards,c=DECK[S.song],slot=i=>rem?'':`<button class="slot" data-slot="${i}" aria-pressed="${S.slot===i}">${S.slot===i?t('chosen'):t('here')}</button>`;return top(`<h1>${t('turn',m.name)}</h1><p>${t(rem?'remote':S.players.length>1?'place':'placesolo',m.name)}</p>`)+`<main style="padding-top:14px">${player()}${S.mode==='origin'?`<p>${t(c.f?'say':'sayartist')}</p>${m.swaps&&S.deck.length&&!rem?`<button id="swap" style="width:100%">${t('swap')} (${m.swaps})</button>`:''}`:''}${slot(0)}${cs.map((e,i)=>card(e)+slot(i+1)).join('')}${scores()}</main><div class="foot">${rem?`<button id="local" style="width:100%">${t('here2')}</button>`:`<button class="main" id="reveal" ${S.slot==null||clip.state!=='ready'?'disabled':''}>${t('ok')}</button>`}</div>`},
+place:()=>{const m=me(),rem=isOn(m)&&!S.local,c=DECK[S.song];return top(`<h1>${t('turn',m.name)}</h1>${rem||S.players.length>1?`<p>${t(rem?'remote':'place',m.name)}</p>`:''}<div style="height:12px"></div>${player()}`,'mid')+`<main><h2 id="q">${ask(c.f&&c.c)}</h2>${S.mode==='origin'?`<p id="say">${t(c.f?'say':'sayartist')}</p>${m.swaps&&S.deck.length&&!rem?`<button class="wide" id="swap" style="margin:8px 0">${t('swap')} (${m.swaps})</button>`:''}`:''}${line(m.cards,S.slot,rem?'':'data-slot')}${scores()}</main><div class="foot">${rem?`<button class="wide" id="local">${t('here2')}</button>`:`<button class="main" id="reveal" ${S.slot==null||clip.state!=='ready'?'disabled':''}>${t('ok')}</button>`}</div>`},
 result:()=>{const c=DECK[S.song],o=S.mode==='origin'&&S.right,needF=o&&c.f,point=S.right&&(!needF||S.okf===true),needA=o&&point,done=(!needF||S.okf!=null)&&(!needA||S.oka!=null);
- const ask=(k,q)=>`<h2>${q}</h2><div class="row seg">${[true,false].map(v=>`<button data-ans="${k}" data-v="${v?1:0}" aria-pressed="${S[k]===v}">${t(v?'jy':'jn')}</button>`).join('')}</div>`;
- return top(`<p class="big verdict" role="status">${t(S.right?'yes':'no')}</p>`,disc(c.y,'full'))+`<main class="center"><h2 style="font-size:28px">${E(c.t)}</h2><p><b>${E(c.a)}</b>${c.f?`<br>${t('from')} ${E(c.f)}`:''}</p>${needF?ask('okf',t('askf',T[S.lang].kind[c.c])):''}${needA?ask('oka',t('aska')):''}${done?`<p>${point?t('keep',me().name):t('lose')}${needA&&S.oka?' '+t('gotswap',me().name):''}</p>`:''}</main><div class="foot"><button class="main" id="next" ${done?'':'disabled'}>${t('next')}</button></div>`},
-end:()=>{const m=Math.max(...S.players.map(pts)),w=S.players.filter(p=>pts(p)===m).map(p=>p.name);return top(`<h1>${t(w.length>1?'tie':'win',w.join(', '))}</h1>${m<S.goal?`<p>${t('empty')}</p>`:''}`,disc(m,'full spin'))+`<main>${scores()}</main><div class="foot"><button class="main" id="again">${t('again')}</button></div>`}};
+ const yn=(k,q)=>`<h2 style="text-align:center">${q}</h2><div class="row seg">${[true,false].map(v=>`<button data-ans="${k}" data-v="${v?1:0}" aria-pressed="${S[k]===v}">${t(v?'jy':'jn')}</button>`).join('')}</div>`;
+ return top(`<p class="big verdict" role="status">${t(S.right?'yes':'no')}</p>${disc(c.y,S.okf==null&&S.oka==null?'pop':'')}`,'mid '+(S.right?'good':'bad'))+`<main>${songInfo(c)}${needF?yn('okf',t('askf',T[S.lang].kind[c.c])):''}${needA?yn('oka',t('aska')):''}${done?`<p class="hint" style="text-align:center">${point?t('keep',me().name):t('lose')}${needA&&S.oka?' '+t('gotswap',me().name):''}</p>`:''}</main><div class="foot"><button class="main" id="next" ${done?'':'disabled'}>${t('next')}</button></div>`},
+end:()=>{const m=Math.max(...S.players.map(pts)),w=S.players.filter(p=>pts(p)===m).map(p=>p.name);return top(`<h1>${t(w.length>1?'tie':'win',w.join(', '))}</h1>${m<S.goal?`<p>${t('empty')}</p>`:''}${disc(m,'spin')}`,'mid good')+`<main>${scores()}</main><div class="foot"><button class="main" id="again">${t('again')}</button></div>`}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const draw=(scroll)=>{document.documentElement.lang=S.lang;needClip();app.innerHTML=V[S.view]();save();cast();if(scroll)scrollTo(0,0)};
 const go=v=>{if(v==='home'||v==='end')audio.pause();S.view=v;S.ask=false;draw(true)};
