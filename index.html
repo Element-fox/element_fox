@@ -32,6 +32,8 @@ input{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;width:100%;bord
 .cat::after{content:"";position:absolute;right:-26px;top:-26px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff 0 6px,var(--red) 7px 18px,var(--ink) 19px)}
 .cat[aria-pressed=true]{opacity:1;box-shadow:4px 4px 0 var(--ink)}
 .cat[aria-pressed=true] b::before{content:"✓ "}
+#qr{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:16px;text-align:center}#qr svg{display:block;width:min(100%,250px);height:auto;margin:auto}#qr a{color:inherit;overflow-wrap:anywhere}
+.cards>*{margin:6px 0}
 .cat small{font-weight:600;position:relative}
 .row{display:flex;gap:10px;margin:8px 0}.row>input{flex:1}
 .seg button{flex:1}.seg [aria-pressed=true]{background:var(--ink);color:#fff}
@@ -209,7 +211,7 @@ mode:'Modus',classic:'Klassisch',classic2:'Das Lied richtig in den Zeitstrahl ei
 need:'Wähle mindestens eine Kategorie und einen Spieler.',few:'Zu wenige Lieder für diese Runde. Wähle mehr Kategorien.',dup:'Diesen Namen gibt es schon.',mute:'Auf dieser Seite ist kein Ton möglich. Öffne die Datei jahrgang.html, um mit Musik zu spielen.',
 turn:'{p} ist dran',place:'Gib {p} das Handy. Wohin gehört das Lied?',placesolo:'Wohin gehört das Lied?',say:'Sag vor dem Auflösen laut, aus welchem Werk das Lied stammt und wer es singt.',sayartist:'Sag vor dem Auflösen laut, wer das Lied singt.',load:'Lied wird geladen',play:'Abspielen',pause:'Pause',fail:'Dieses Lied lässt sich nicht laden. Prüfe die Internetverbindung.',skip:'Anderes Lied nehmen',swap:'Swapkarte einsetzen',
 here:'Hier einordnen',chosen:'Hierhin',ok:'Auflösen',yes:'Zeitspanne richtig!',no:'Leider falsch',keep:'{p} bekommt den Punkt.',lose:'Die Karte ist weg.',askf:'{p} richtig genannt?',aska:'Interpret richtig genannt?',jy:'Ja',jn:'Nein',gotswap:'{p} bekommt eine Swapkarte.',next:'Weiter',score:'Spielstand',swaps:'Swapkarten',from:'aus',
-win:'{p} gewinnt!',tie:'Gleichstand: {p}',empty:'Alle Lieder sind gespielt.',again:'Noch eine Runde',quit:'Spiel beenden',sure:'Wirklich beenden?',stay:'Weiterspielen'},
+invite:'Mit QR-Code einladen',scan:'Scannt den Code mit der Handykamera. Jeder spielt dann auf dem eigenen Handy, die Musik kommt von diesem hier.',opening:'Einladung wird vorbereitet',neterr:'Die Einladung klappt gerade nicht. Prüfe die Internetverbindung und versuche es noch einmal.',online:'eigenes Handy',remote:'{p} ordnet auf dem eigenen Handy ein.',here2:'Auf diesem Handy einordnen',join:'Mitspielen',joinas:'Wie heißt du?',conn:'Verbindung wird aufgebaut',lost:'Keine Verbindung zum Spiel. Ich versuche es weiter.',lobby:'Du bist dabei. Gleich geht es los.',yourturn:'Du bist dran',yourline:'Dein Zeitstrahl',listen:'Hör zu und ordne das Lied ein.',wait:'Warte, bis du dran bist.',win:'{p} gewinnt!',tie:'Gleichstand: {p}',empty:'Alle Lieder sind gespielt.',again:'Noch eine Runde',quit:'Spiel beenden',sure:'Wirklich beenden?',stay:'Weiterspielen'},
 en:{cats:{film:'Film',serie:'TV series',anime:'Anime',games:'Games',musical:'Musicals',radio:'Radio',deutsch:'German'},
 kind:{film:'Film',serie:'Series',anime:'Anime',games:'Game',musical:'Musical'},
 sub:'When did the song come out?',pick:'Categories',songs:'songs',who:'Who is playing?',name:'Name',add:'Add',del:'Remove',goal:'Points to win',start:'Start game',
@@ -217,7 +219,7 @@ mode:'Mode',classic:'Classic',classic2:'Placing the song correctly on your timel
 need:'Choose at least one category and one player.',few:'Not enough songs for this game. Choose more categories.',dup:'That name is already taken.',mute:'This page cannot play sound. Open the file jahrgang.html to play with music.',
 turn:"{p}'s turn",place:'Hand {p} the phone. Where does the song belong?',placesolo:'Where does the song belong?',say:'Before you reveal, say out loud where the song is from and who performs it.',sayartist:'Before you reveal, say out loud who performs the song.',load:'Loading song',play:'Play',pause:'Pause',fail:'This song cannot be loaded. Check your internet connection.',skip:'Use another song',swap:'Use a swap card',
 here:'Place here',chosen:'Right here',ok:'Reveal',yes:'Right time span!',no:'Not quite',keep:'{p} gets the point.',lose:'The card is gone.',askf:'Named the {p} correctly?',aska:'Named the artist correctly?',jy:'Yes',jn:'No',gotswap:'{p} gets a swap card.',next:'Continue',score:'Score',swaps:'swap cards',from:'from',
-win:'{p} wins!',tie:'Tie: {p}',empty:'All songs have been played.',again:'Play again',quit:'End game',sure:'Really end the game?',stay:'Keep playing'}};
+invite:'Invite with QR code',scan:'Scan the code with your phone camera. Everyone then plays on their own phone while the music comes from this one.',opening:'Preparing the invitation',neterr:'The invitation is not working right now. Check your internet connection and try again.',online:'own phone',remote:'{p} is placing the song on their own phone.',here2:'Place on this phone',join:'Join game',joinas:'What is your name?',conn:'Connecting',lost:'No connection to the game. Still trying.',lobby:'You are in. The game starts soon.',yourturn:'Your turn',yourline:'Your timeline',listen:'Listen and place the song.',wait:'Wait for your turn.',win:'{p} wins!',tie:'Tie: {p}',empty:'All songs have been played.',again:'Play again',quit:'End game',sure:'Really end the game?',stay:'Keep playing'}};
 const KEY='jahrgang2',app=document.getElementById('app');
 const E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let S={lang:(navigator.language||'de').startsWith('de')?'de':'en',view:'home',cats:['film','radio'],players:[],goal:7,mode:'classic'};
@@ -246,32 +248,103 @@ const loadClip=async()=>{let id=S.song;audio.pause();clip={id,state:'load'};
   id=S.song=S.deck.pop();clip={id,state:'load'};save()}
  clip.state='fail';paint()};
 const player=()=>`<div id="player">${clip.state==='fail'?`<p role="alert"><b>${t('fail')}</b></p><button class="main" id="skip">${t('skip')}</button>`:`<button class="main" id="play" ${clip.state==='load'?'disabled':''}>${t(clip.state==='load'?'load':audio.paused?'play':'pause')}</button>`}</div>`;
-const paint=()=>{const p=document.getElementById('player');if(p)p.outerHTML=player();const r=document.getElementById('reveal');if(r)r.disabled=S.slot==null||clip.state!=='ready'};
+const paint=()=>{const p=document.getElementById('player');if(p)p.outerHTML=player();if(!S.deck?.length)document.getElementById('swap')?.remove();const r=document.getElementById('reveal');if(r)r.disabled=S.slot==null||clip.state!=='ready';cast()};
 for(const e of['play','pause','ended'])audio.addEventListener(e,paint);
 audio.addEventListener('error',()=>{if(audio.getAttribute('src')){clip.state='fail';paint()}});
 const needClip=()=>{if(HOSTED&&S.view==='place'&&clip.id!==S.song)loadClip()};
+// Gemeinsames Spiel: Dieses Handy (Gastgeber) hält den Spielstand und spielt die Musik.
+// Gäste schicken nur Wünsche und bekommen eine Ansicht ohne Titel und Jahr des laufenden Liedes.
+const conns=new Map(),PRE='jahrgang-',HOME='https://element-fox.github.io/element_fox/';let peer,net='',dead=0;
+const isOn=p=>!!p.tok&&conns.has(p.tok);
+const script=u=>new Promise((ok,no)=>{const e=document.createElement('script');e.src=u;e.onload=ok;e.onerror=()=>{e.remove();no()};document.head.append(e)});
+const libs=async()=>{if(!window.Peer)await script('vendor/peerjs.min.js');if(!window.qrcode)await script('vendor/qrcode.js')};
+const rnd=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>'abcdefghjkmnpqrstuvwxyz23456789'[b%31]).join('');
+const joinUrl=()=>(location.protocol.startsWith('http')?location.href.split('#')[0]:HOME)+'#j-'+S.room;
+const invite=()=>{if(!S.room)return `<p><button id="invite" style="width:100%">${t('invite')}</button></p>`;
+ if(net==='err')return `<p role="alert"><b>${t('neterr')}</b></p><button id="invite" style="width:100%">${t('invite')}</button>`;
+ if(net!=='ok'||!window.qrcode)return `<p><b>${t('opening')}</b></p>`;
+ const q=qrcode(0,'M');q.addData(joinUrl());q.make();return `<div id="qr">${q.createSvgTag({cellSize:4,margin:0,scalable:true})}<p>${t('scan')}</p><a href="${E(joinUrl())}" target="_blank" rel="noopener">${E(joinUrl().replace('https://',''))}</a></div>`};
+const lobby=()=>{if(S.view==='home'){const e=document.getElementById('pname'),v=e?.value,f=document.activeElement===e;draw();const n=document.getElementById('pname');n.value=v||'';if(f)n.focus({preventScroll:true})}else draw()};
+const newCards=()=>{const a=1960+(Math.random()*60|0);let b;do b=1960+(Math.random()*60|0);while(Math.abs(a-b)<5);return [a,b].sort()};
+const viewFor=p=>{const c=DECK[S.song],res=S.view==='result',m=S.view==='home'?null:me();
+ return {k:'v',view:S.view,mode:S.mode,goal:S.goal,cur:m?m.name:'',you:{name:p.name,cards:p.cards,swaps:p.swaps||0,swap:!!(p.swaps&&S.deck.length),turn:m===p},ready:clip.state==='ready'&&!S.local,src:!!(m&&c.f),
+  song:res?{id:S.song,right:S.right}:null,scores:S.view==='home'?[]:S.players.map(x=>({name:x.name,pts:pts(x),swaps:x.swaps||0}))}};
+const cast=()=>{for(const [tok,c] of conns){const p=S.players.find(x=>x.tok===tok);try{c.send(p?viewFor(p):{k:'out'})}catch{}}};
+const onGuest=c=>{let tok=null;
+ c.on('data',d=>{if(!d||typeof d!=='object')return;
+  if(d.k==='join'){if(typeof d.tok!=='string'||!/^[a-z0-9]{16}$/.test(d.tok))return;
+   let p=S.players.find(x=>x.tok===d.tok);
+   if(!p){let n=typeof d.name==='string'?d.name.trim().slice(0,20):'';if(!n||S.players.length>=60)return c.send({k:'out'});
+    const has=x=>S.players.some(q=>q.name.toLowerCase()===x.toLowerCase());if(has(n)){let i=2;while(has(n+' '+i))i++;n+=' '+i}
+    p={name:n,tok:d.tok,cards:S.view==='home'?[]:newCards(),swaps:0};S.players.push(p);S.msg=''}
+   const old=conns.get(d.tok);tok=d.tok;conns.set(tok,c);if(old&&old!==c)old.close();return lobby()}
+  if(!tok||conns.get(tok)!==c||S.view!=='place'||S.local||me().tok!==tok||clip.state!=='ready')return;
+  if(d.k==='reveal'&&Number.isInteger(d.slot)&&d.slot>=0&&d.slot<=me().cards.length){S.slot=d.slot;reveal()}
+  else if(d.k==='swap')swap()});
+ const off=()=>{if(tok&&conns.get(tok)===c){conns.delete(tok);lobby()}};c.on('close',off);c.on('error',off)};
+const openRoom=async()=>{const run=++dead;S.room=S.room||rnd(8);net='';lobby();
+ try{await libs()}catch{net='err';return lobby()}
+ if(run!==dead)return;peer?.destroy();const p=peer=new Peer(PRE+S.room,window.PEER_OPTS);let tries=0;
+ p.on('open',()=>{net='ok';tries=0;lobby()});p.on('connection',onGuest);
+ p.on('disconnected',()=>{if(p===peer&&!p.destroyed)setTimeout(()=>{if(p===peer&&!p.destroyed&&p.disconnected)p.reconnect()},2000)});
+ p.on('error',e=>{if(p!==peer)return;if(e.type==='unavailable-id'&&net!=='ok'){if(tries++<1)setTimeout(()=>{if(p===peer)openRoom()},4000)}
+  else if(net!=='ok'&&['network','server-error','socket-error','socket-closed','browser-incompatible'].includes(e.type)){net='err';lobby()}})};
+// Bildschirm anlassen, damit Musik und Verbindung nicht abbrechen
+let lock;const wake=async()=>{try{if(document.visibilityState==='visible'&&(!lock||lock.released))lock=await navigator.wakeLock?.request('screen')}catch{}};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){if(lock)wake();if(peer?.disconnected&&!peer.destroyed)peer.reconnect();if(G&&!G.link?.open)connect()}});
+// Gast
+let G=null;
+const connect=async()=>{const run=++G.run;clearTimeout(G.timer);const again=()=>{if(run===G.run){G.run++;G.lost=true;gdraw();G.timer=setTimeout(connect,3000)}};
+ G.timer=setTimeout(again,12000);
+ try{if(!window.Peer)await script('vendor/peerjs.min.js')}catch{return again()}
+ if(run!==G.run)return;peer?.destroy();const p=peer=new Peer(window.PEER_OPTS);p.on('error',()=>{if(p===peer)again()});
+ p.on('open',()=>{if(run!==G.run)return;const c=G.link=p.connect(PRE+G.room,{reliable:true});
+  c.on('open',()=>{clearTimeout(G.timer);G.lost=false;G.up=true;if(G.name)hello();gdraw()});
+  c.on('close',()=>{if(c===G.link){G.up=false;again()}});
+  c.on('data',d=>{if(d?.k==='out'){G.v=null;G.name='';gsave();gdraw()}
+   else if(d?.k==='v'){if(d.cur!==G.v?.cur||d.view!==G.v?.view||d.you.cards.length!==G.v?.you.cards.length)G.slot=null;G.sent=G.sent&&d.view==='place'&&d.you.turn&&G.v?.view==='place';G.v=d;gdraw()}})})};
+const hello=()=>G.link.send({k:'join',name:G.name,tok:G.tok});
+const gsave=()=>{try{localStorage.setItem('jahrgangG',JSON.stringify({tok:G.tok,name:G.name,room:G.room,lang:S.lang}))}catch{}};
+const gdraw=()=>{const keep=document.getElementById('gname')?.value;document.documentElement.lang=S.lang;const v=G.v,head=(h,x='')=>`<header><div class="bar"><span></span>${lang()}</div>${G.lost?`<p role="alert"><b>${t('lost')}</b></p>`:''}${h}${x}</header>`;let h;
+ if(!v)h=head('<h1>Jahrgang</h1>',disc('?','full spin'))+`<main>${G.name||!G.up?`<h2>${t('conn')}</h2>`:`<form id="gjoin"><h2><label for="gname">${t('joinas')}</label></h2><input id="gname" maxlength="20" autocomplete="off"><p><button class="main">${t('join')}</button></p></form>`}</main>`;
+ else if(v.view==='home')h=head(`<h1>${E(v.you.name)}</h1>`,disc('?','full spin'))+`<main><h2>${t('lobby')}</h2></main>`;
+ else{const y=v.you,act=v.view==='place'&&y.turn&&!G.lost,c=v.song&&DECK[v.song.id],slot=i=>act?`<button class="slot" data-gslot="${i}" aria-pressed="${G.slot===i}">${G.slot===i?t('chosen'):t('here')}</button>`:'';
+  const max=Math.max(...v.scores.map(x=>x.pts)),w=v.scores.filter(x=>x.pts===max).map(x=>x.name);
+  h=head(`<h1>${v.view==='end'?t(w.length>1?'tie':'win',w.join(', ')):y.turn?t('yourturn'):t('turn',v.cur)}</h1>${v.view==='place'?`<p>${t(y.turn?'listen':'wait')}</p>`:''}`,c?`<p class="big verdict">${t(v.song.right?'yes':'no')}</p>${disc(c.y,'full')}`:'')+`<main>${c?`<div class="center"><h2>${E(c.t)}</h2><p><b>${E(c.a)}</b>${c.f?`<br>${t('from')} ${E(c.f)}`:''}</p></div>`:''}${act&&v.mode==='origin'?`<p>${t(v.src?'say':'sayartist')}</p>${y.swap?`<button id="gswap" style="width:100%" ${v.ready?'':'disabled'}>${t('swap')} (${E(y.swaps)})</button>`:''}`:''}${v.view==='end'?'':`<h2>${t('yourline')}</h2><div class="cards">${slot(0)}${y.cards.map((e,i)=>card(e)+slot(i+1)).join('')}</div>`}<h2>${t('score')}</h2><ul class="score">${[...v.scores].sort((a,b)=>b.pts-a.pts).map(x=>`<li><span>${E(x.name)}</span><b>${v.mode==='origin'?`<small>${E(x.swaps)} ${t('swaps')}, </small>`:''}${E(x.pts)} / ${E(v.goal)}</b></li>`).join('')}</ul></main>${act?`<div class="foot"><button class="main" id="greveal" ${G.slot==null||!v.ready||G.sent?'disabled':''}>${t('ok')}</button></div>`:''}`}
+ app.innerHTML=h;const n=document.getElementById('gname');if(n&&keep)n.value=keep};
+const guest=room=>{let o;try{o=JSON.parse(localStorage.getItem('jahrgangG'))}catch{}
+ G={room,run:0,slot:null,v:null,up:false,tok:o?.tok&&/^[a-z0-9]{16}$/.test(o.tok)?o.tok:rnd(16),name:o?.room===room&&o.name||''};if(o&&T[o.lang])S.lang=o.lang;gsave();gdraw();connect()};
+app.addEventListener('submit',e=>{if(!G)return;e.preventDefault();const n=document.getElementById('gname').value.trim();if(!n||!G.up)return;G.name=n;gsave();wake();hello();gdraw()});
+app.addEventListener('click',e=>{if(!G)return;const b=e.target.closest('button');if(!b)return;
+ if(b.id==='lang'){S.lang=S.lang==='de'?'en':'de';gsave();gdraw()}
+ else if(b.dataset.gslot){G.slot=+b.dataset.gslot;gdraw();app.querySelector(`[data-gslot="${G.slot}"]`)?.focus({preventScroll:true})}
+ else if(b.id==='greveal'){G.sent=true;G.link.send({k:'reveal',slot:G.slot});gdraw()}
+ else if(b.id==='gswap')G.link.send({k:'swap'})});
 const V={
 home:()=>top(`<h1>Jahrgang</h1><p>${t('sub')}</p>`,disc('1984','spin'))+`<main><h2>${t('pick')}</h2><div class="cats">${Object.keys(RAW).map(c=>`<button class="cat" data-cat="${c}" aria-pressed="${S.cats.includes(c)}" style="background:${COL[c]}"><span><b>${E(T[S.lang].cats[c])}</b><br><small>${RAW[c].split('\n').length} ${t('songs')}</small></span></button>`).join('')}</div>
-<h2>${t('who')}</h2><form id="add" class="row"><input id="pname" maxlength="20" autocomplete="off" aria-label="${t('name')}" placeholder="${t('name')}"><button>${t('add')}</button></form><ul class="names">${S.players.map((p,i)=>`<li><span>${E(p.name)}</span><button class="small" data-del="${i}" aria-label="${t('del')}: ${E(p.name)}">${t('del')}</button></li>`).join('')}</ul>
+<h2>${t('who')}</h2><form id="add" class="row"><input id="pname" maxlength="20" autocomplete="off" aria-label="${t('name')}" placeholder="${t('name')}"><button>${t('add')}</button></form><ul class="names">${S.players.map((p,i)=>`<li><span>${E(p.name)}${isOn(p)?` <small>(${t('online')})</small>`:''}</span><button class="small" data-del="${i}" aria-label="${t('del')}: ${E(p.name)}">${t('del')}</button></li>`).join('')}</ul>
+${HOSTED?invite():''}
 <h2>${t('mode')}</h2><div class="src">${['classic','origin'].map(k=>`<button data-mode="${k}" aria-pressed="${S.mode===k}"><b>${t(k)}</b><small>${t(k+'2')}</small></button>`).join('')}</div>
 <h2>${t('goal')}</h2><div class="row seg">${[5,7,10].map(n=>`<button data-goal="${n}" aria-pressed="${S.goal===n}">${n}</button>`).join('')}</div></main><div class="foot"><p id="msg" role="status">${HOSTED?S.msg?t(S.msg):'':t('mute')}</p><button class="main" id="start" ${HOSTED?'':'disabled'}>${t('start')}</button></div>`,
-place:()=>{const m=me(),cs=m.cards,c=DECK[S.song],slot=i=>`<button class="slot" data-slot="${i}" aria-pressed="${S.slot===i}">${S.slot===i?t('chosen'):t('here')}</button>`;return top(`<h1>${t('turn',m.name)}</h1><p>${t(S.players.length>1?'place':'placesolo',m.name)}</p>`)+`<main style="padding-top:14px">${player()}${S.mode==='origin'?`<p>${t(c.f?'say':'sayartist')}</p>${m.swaps?`<button id="swap" style="width:100%">${t('swap')} (${m.swaps})</button>`:''}`:''}${slot(0)}${cs.map((e,i)=>card(e)+slot(i+1)).join('')}${scores()}</main><div class="foot"><button class="main" id="reveal" ${S.slot==null||clip.state!=='ready'?'disabled':''}>${t('ok')}</button></div>`},
+place:()=>{const m=me(),rem=isOn(m)&&!S.local,cs=m.cards,c=DECK[S.song],slot=i=>rem?'':`<button class="slot" data-slot="${i}" aria-pressed="${S.slot===i}">${S.slot===i?t('chosen'):t('here')}</button>`;return top(`<h1>${t('turn',m.name)}</h1><p>${t(rem?'remote':S.players.length>1?'place':'placesolo',m.name)}</p>`)+`<main style="padding-top:14px">${player()}${S.mode==='origin'?`<p>${t(c.f?'say':'sayartist')}</p>${m.swaps&&S.deck.length&&!rem?`<button id="swap" style="width:100%">${t('swap')} (${m.swaps})</button>`:''}`:''}${slot(0)}${cs.map((e,i)=>card(e)+slot(i+1)).join('')}${scores()}</main><div class="foot">${rem?`<button id="local" style="width:100%">${t('here2')}</button>`:`<button class="main" id="reveal" ${S.slot==null||clip.state!=='ready'?'disabled':''}>${t('ok')}</button>`}</div>`},
 result:()=>{const c=DECK[S.song],o=S.mode==='origin'&&S.right,needF=o&&c.f,point=S.right&&(!needF||S.okf===true),needA=o&&point,done=(!needF||S.okf!=null)&&(!needA||S.oka!=null);
  const ask=(k,q)=>`<h2>${q}</h2><div class="row seg">${[true,false].map(v=>`<button data-ans="${k}" data-v="${v?1:0}" aria-pressed="${S[k]===v}">${t(v?'jy':'jn')}</button>`).join('')}</div>`;
  return top(`<p class="big verdict" role="status">${t(S.right?'yes':'no')}</p>`,disc(c.y,'full'))+`<main class="center"><h2 style="font-size:28px">${E(c.t)}</h2><p><b>${E(c.a)}</b>${c.f?`<br>${t('from')} ${E(c.f)}`:''}</p>${needF?ask('okf',t('askf',T[S.lang].kind[c.c])):''}${needA?ask('oka',t('aska')):''}${done?`<p>${point?t('keep',me().name):t('lose')}${needA&&S.oka?' '+t('gotswap',me().name):''}</p>`:''}</main><div class="foot"><button class="main" id="next" ${done?'':'disabled'}>${t('next')}</button></div>`},
 end:()=>{const m=Math.max(...S.players.map(pts)),w=S.players.filter(p=>pts(p)===m).map(p=>p.name);return top(`<h1>${t(w.length>1?'tie':'win',w.join(', '))}</h1>${m<S.goal?`<p>${t('empty')}</p>`:''}`,disc(m,'full spin'))+`<main>${scores()}</main><div class="foot"><button class="main" id="again">${t('again')}</button></div>`}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
-const draw=(scroll)=>{document.documentElement.lang=S.lang;needClip();app.innerHTML=V[S.view]();save();if(scroll)scrollTo(0,0)};
+const draw=(scroll)=>{document.documentElement.lang=S.lang;needClip();app.innerHTML=V[S.view]();save();cast();if(scroll)scrollTo(0,0)};
 const go=v=>{if(v==='home'||v==='end')audio.pause();S.view=v;S.ask=false;draw(true)};
-const deal=()=>{S.slot=null;if(!S.deck.length)return go('end');S.song=S.deck.pop();S.okf=S.oka=null;go('place')};
+const deal=()=>{S.slot=null;S.local=false;if(!S.deck.length)return go('end');S.song=S.deck.pop();S.okf=S.oka=null;go('place')};
+const reveal=()=>{const cs=me().cards,y=DECK[S.song].y,i=S.slot;S.okf=S.oka=null;S.right=(i===0||year(cs[i-1])<=y)&&(i===cs.length||year(cs[i])>=y);go('result')};
+const swap=()=>{if(me().swaps>0&&S.deck.length){me().swaps--;deal()}};
 const begin=()=>{S.msg='';
  if(!S.cats.length||!S.players.length){S.msg='need';return draw()}
  const d=shuffle(Object.keys(DECK).filter(k=>S.cats.includes(DECK[k].c)));
  if(d.length<S.players.length*4){S.msg='few';return draw()}
- S.players.forEach(p=>{const a=1960+(Math.random()*60|0);let b;do b=1960+(Math.random()*60|0);while(Math.abs(a-b)<5);p.cards=[a,b].sort();p.swaps=0});clip={id:null,state:'load'};S.deck=d;S.cur=0;deal()};
-app.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('pname').value.trim();if(!n)return;
+ S.players.forEach(p=>{p.cards=newCards();p.swaps=0});clip={id:null,state:'load'};S.deck=d;S.cur=0;deal()};
+app.addEventListener('submit',e=>{if(G)return;e.preventDefault();const n=document.getElementById('pname').value.trim();if(!n)return;
  S.msg=S.players.some(p=>p.name.toLowerCase()===n.toLowerCase())?'dup':'';if(!S.msg)S.players.push({name:n,cards:[]});draw();document.getElementById('pname').focus()});
-app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+app.addEventListener('click',e=>{if(G)return;wake();const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  const typed=document.getElementById('pname')?.value;
  const redraw=()=>{draw();if(typed&&document.getElementById('pname'))document.getElementById('pname').value=typed};
  if(d.cat){S.msg='';S.cats=S.cats.includes(d.cat)?S.cats.filter(c=>c!==d.cat):[...S.cats,d.cat];redraw();app.querySelector(`[data-cat=${d.cat}]`).focus({preventScroll:true})}
@@ -285,17 +358,21 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
  case'start':{const n=typed?.trim();if(n&&!S.players.some(p=>p.name.toLowerCase()===n.toLowerCase()))S.players.push({name:n,cards:[]});begin();break}
  case'again':begin();if(S.view==='end')go('home');break;
  case'skip':clip.id=null;S.deck.length?(S.deck.unshift(S.song),deal()):go('end');break;
- case'swap':if(me().swaps>0){me().swaps--;deal()}break;
+ case'swap':swap();break;
+ case'local':S.local=true;draw();break;
+ case'invite':openRoom();break;
  case'play':audio.paused?audio.play().catch(()=>{}):audio.pause();break;
- case'reveal':{const cs=me().cards,y=DECK[S.song].y,i=S.slot;S.okf=S.oka=null;S.right=(i===0||year(cs[i-1])<=y)&&(i===cs.length||year(cs[i])>=y);go('result');break}
+ case'reveal':reveal();break;
  case'next':if(S.right&&(S.mode!=='origin'||!DECK[S.song].f||S.okf)){me().cards.splice(S.slot,0,S.song);if(S.mode==='origin'&&S.oka)me().swaps++}S.cur=(S.cur+1)%S.players.length;if(S.cur===0&&S.players.some(p=>pts(p)>=S.goal))go('end');else deal();break;
  case'quit':if(S.view==='end')go('home');else{S.ask=true;draw(true)}break;
  case'stay':S.ask=false;draw();break;
  case'really':go('home');break}
 });
 const start=d=>{let o=d?.S;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}
- if(o&&V[o.view]&&T[o.lang]&&(o.view==='home'||DECK[o.song]))S={...S,...o};S.msg='';if(!HOSTED)S.view='home';draw()};
+ if(o&&V[o.view]&&T[o.lang]&&(o.view==='home'||DECK[o.song]))S={...S,...o};S.msg='';if(!HOSTED)S.view='home';draw();if(HOSTED&&S.room)openRoom()};
 window.claude?.hot?.snapshot(()=>({S}));
-window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+addEventListener('hashchange',()=>location.reload());
+const inv=HOSTED&&/^#j-([a-z0-9]{8})$/.exec(location.hash);
+if(inv)guest(inv[1]);else window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
 }
 </script></body></html>
