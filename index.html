@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Jahrgang</title>
+<meta name="claude:search" content="Musik-Ratespiel fürs Handy auf Deutsch und Englisch. Spieler hören ein Lied und ordnen es nach Erscheinungsjahr in ihren Zeitstrahl ein. Kategorien sind Film, Serie, Anime, Games, Musicals, Radio und Deutsch. Music timeline party game, guess the release year, vinyl record look in red and pink.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{--red:#e5402b;--pink:#ffc4d8;--ink:#2b0713;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:var(--ink);color-scheme:light;font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+#app{min-height:100vh;min-height:100dvh;max-width:560px;margin:auto;background:var(--pink);display:flex;flex-direction:column}
+h1,h2,.big{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;overflow-wrap:anywhere}
+h1{font-size:42px}h2{font-size:21px;margin:26px 0 10px}p{margin:8px 0}
+header{background:var(--red);color:#fff;padding:14px 18px 22px;overflow:hidden;position:relative}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:1}
+main{padding:0 18px 20px;flex:1}
+button,.btn{font:800 17px Figtree,system-ui,sans-serif;min-height:48px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.main{background:var(--ink);color:#fff;width:100%;min-height:58px;font-size:19px}
+.main:disabled{opacity:.4;cursor:default}
+.small{min-height:44px;font-size:15px;padding:6px 12px}
+.quiet{background:transparent;border-color:transparent;text-decoration:underline;width:100%}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+input{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;width:100%;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;background:#fff;color:var(--ink)}
+.disc{display:block;width:min(74vw,300px);margin:8px auto -90px}
+.disc.full{margin:4px auto;width:min(68vw,270px)}
+.disc g{transform-origin:100px 100px}
+.spin g{animation:s 5s linear infinite}@keyframes s{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){.spin g{animation:none}}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cat{height:84px;justify-content:space-between;align-items:flex-end;text-align:left;border-radius:6px;opacity:.55;position:relative;overflow:hidden}
+.cat span{position:relative}
+.cat::after{content:"";position:absolute;right:-26px;top:-26px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff 0 6px,var(--red) 7px 18px,var(--ink) 19px)}
+.cat[aria-pressed=true]{opacity:1;box-shadow:4px 4px 0 var(--ink)}
+.cat[aria-pressed=true] b::before{content:"✓ "}
+.cat small{font-weight:600;position:relative}
+.row{display:flex;gap:10px;margin:8px 0}.row>input{flex:1}
+.seg button{flex:1}.seg [aria-pressed=true]{background:var(--ink);color:#fff}
+.src{display:grid;gap:10px}.src button{flex-direction:column;align-items:flex-start;text-align:left}.src small{font-weight:600}.src [aria-pressed=true]{background:var(--ink);color:#fff}.src :disabled{opacity:.6;cursor:default}
+.names{list-style:none;padding:0;margin:0}.names li,.score li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid var(--ink);padding:6px 0;font-weight:600}
+.score{padding:0;list-style:none;margin:0}
+.foot{position:sticky;bottom:0;background:var(--pink);padding:12px 18px 18px;border-top:2px solid var(--ink)}
+.card{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 12px;line-height:1.25}
+.card .big{font-size:23px}.card small{font-size:14px;display:block}
+.slot{width:100%;border-style:dashed;background:transparent;margin:6px 0;font-size:15px}
+.slot[aria-pressed=true]{background:var(--red);color:#fff;border-style:solid}
+.verdict{text-align:center;font-size:32px;color:#fff}
+.center{text-align:center}
+#msg{font-weight:800}
+</style></head><body>
+<div id="app"></div>
+<script>
+{
+// Jahr = erste Veröffentlichung des Liedes (nicht der Neuauflage). Format: Titel|Interpret|Jahr|Herkunft|Titel bei Deezer, falls abweichend
+const RAW={
+film:`My Heart Will Go On|Céline Dion|1997|Titanic
+Eye of the Tiger|Survivor|1982|Rocky III
+Ghostbusters|Ray Parker Jr.|1984|Ghostbusters
+The Power of Love|Huey Lewis & The News|1985|Back to the Future
+Stayin' Alive|Bee Gees|1977|Saturday Night Fever
+(I've Had) The Time of My Life|Bill Medley, Jennifer Warnes|1987|Dirty Dancing
+Lose Yourself|Eminem|2002|8 Mile
+Skyfall|Adele|2012|Skyfall
+Goldfinger|Shirley Bassey|1964|Goldfinger
+Live and Let Die|Wings|1973|Live and Let Die
+Flashdance... What a Feeling|Irene Cara|1983|Flashdance
+Shallow|Lady Gaga, Bradley Cooper|2018|A Star Is Born
+Let It Go|Idina Menzel|2013|Frozen
+Take My Breath Away|Berlin|1986|Top Gun
+(Everything I Do) I Do It for You|Bryan Adams|1991|Robin Hood: Prince of Thieves
+Gangsta's Paradise|Coolio|1995|Dangerous Minds
+Moon River|Henry Mancini|1961|Breakfast at Tiffany's
+See You Again|Wiz Khalifa, Charlie Puth|2015|Furious 7
+City of Stars|Ryan Gosling, Emma Stone|2016|La La Land
+What Was I Made For?|Billie Eilish|2023|Barbie
+Can You Feel the Love Tonight|Elton John|1994|The Lion King
+I Don't Want to Miss a Thing|Aerosmith|1998|Armageddon`,
+serie:`Game of Thrones Main Title|Ramin Djawadi|2011|Game of Thrones|Main Title
+Stranger Things|Kyle Dixon & Michael Stein|2016|Stranger Things
+Running Up That Hill|Kate Bush|1985|Stranger Things
+Woke Up This Morning|Alabama 3|1997|The Sopranos
+Far from Any Road|The Handsome Family|2003|True Detective
+Way Down in the Hole|Tom Waits|1987|The Wire
+Teardrop|Massive Attack|1998|House
+California|Phantom Planet|2002|The O.C.|California (Tchad Blake Mix)
+Goo Goo Muck|The Cramps|1981|Wednesday
+My Life Is Going On|Cecilia Krull|2017|La casa de papel
+Save Me|Remy Zero|2001|Smallville
+Red Right Hand|Nick Cave & The Bad Seeds|1994|Peaky Blinders
+Love and Marriage|Frank Sinatra|1955|Married... with Children
+Who Are You|The Who|1978|CSI
+Baba O'Riley|The Who|1971|CSI: NY
+Bad Things|Jace Everett|2005|True Blood
+The Rains of Castamere|The National|2012|Game of Thrones|The Rains of Castomere
+Falling|Julee Cruise|1989|Twin Peaks
+A Beautiful Mine|RJD2|2006|Mad Men
+Enemy|Imagine Dragons, JID|2021|Arcane`,
+anime:`A Cruel Angel's Thesis|Yoko Takahashi|1995|Neon Genesis Evangelion|The Cruel Angel's Thesis
+Tank!|Seatbelts|1998|Cowboy Bebop
+Gurenge|LiSA|2019|Demon Slayer
+unravel|TK from Ling tosite sigure|2014|Tokyo Ghoul
+Guren no Yumiya|Linked Horizon|2013|Attack on Titan
+The Rumbling|SiM|2022|Attack on Titan
+Silhouette|KANA-BOON|2014|Naruto Shippuden
+Blue Bird|Ikimonogakari|2008|Naruto Shippuden
+Haruka Kanata|ASIAN KUNG-FU GENERATION|2002|Naruto
+We Are!|Hiroshi Kitadani|1999|One Piece
+Idol|YOASOBI|2023|Oshi no Ko
+KICK BACK|Kenshi Yonezu|2022|Chainsaw Man
+Kaikai Kitan|Eve|2020|Jujutsu Kaisen
+again|YUI|2009|Fullmetal Alchemist: Brotherhood
+crossing field|LiSA|2012|Sword Art Online
+Zenzenzense|RADWIMPS|2016|Your Name.
+Duvet|bôa|1998|Serial Experiments Lain
+THE HERO !!|JAM Project|2015|One Punch Man
+Bling-Bang-Bang-Born|Creepy Nuts|2024|Mashle`,
+games:`Still Alive|Jonathan Coulton, GLaDOS|2007|Portal
+Want You Gone|Jonathan Coulton, GLaDOS|2011|Portal 2
+Baba Yetu|Christopher Tin|2005|Civilization IV
+Sweden|C418|2011|Minecraft
+MEGALOVANIA|Toby Fox|2015|Undertale
+Dragonborn|Jeremy Soule|2011|Skyrim
+Snake Eater|Cynthia Harrell|2004|Metal Gear Solid 3
+The Last of Us|Gustavo Santaolalla|2013|The Last of Us
+Warriors|Imagine Dragons|2014|League of Legends
+POP/STARS|K/DA|2018|League of Legends
+Ezio's Family|Jesper Kyd|2009|Assassin's Creed II
+BFG Division|Mick Gordon|2016|DOOM
+Never Fade Away|SAMURAI|2019|Cyberpunk 2077
+Live & Learn|Crush 40|2001|Sonic Adventure 2
+Devil Trigger|Casey Edwards|2018|Devil May Cry 5
+Far Away|José González|2010|Red Dead Redemption
+Pac-Man Fever|Buckner & Garcia|1981|Pac-Man`,
+musical:`Memory|Elaine Paige|1981|Cats
+Defying Gravity|Idina Menzel, Kristin Chenoweth|2003|Wicked
+My Shot|Lin-Manuel Miranda|2015|Hamilton
+You're the One That I Want|John Travolta, Olivia Newton-John|1978|Grease
+I Could Have Danced All Night|Julie Andrews|1956|My Fair Lady
+Do-Re-Mi|Julie Andrews|1965|The Sound of Music
+Superstar|Murray Head|1969|Jesus Christ Superstar
+One Night in Bangkok|Murray Head|1984|Chess
+You Will Be Found|Ben Platt|2017|Dear Evan Hansen
+All That Jazz|Chita Rivera|1975|Chicago
+Cabaret|Jill Haworth|1966|Cabaret
+Tomorrow|Andrea McArdle|1977|Annie
+Ex-Wives|SIX|2018|Six
+Electricity|Elton John|2005|Billy Elliot
+Suddenly Seymour|Ellen Greene, Lee Wilkof|1982|Little Shop of Horrors
+Ich gehör nur mir|Pia Douwes|1992|Elisabeth`,
+radio:`Bohemian Rhapsody|Queen|1975|
+Dancing Queen|ABBA|1976|
+Smells Like Teen Spirit|Nirvana|1991|
+Rolling in the Deep|Adele|2010|
+Blinding Lights|The Weeknd|2019|
+Shape of You|Ed Sheeran|2017|
+Hey Ya!|OutKast|2003|
+...Baby One More Time|Britney Spears|1998|
+Wonderwall|Oasis|1995|
+I Want to Hold Your Hand|The Beatles|1963|
+(I Can't Get No) Satisfaction|The Rolling Stones|1965|
+Africa|Toto|1982|
+Sweet Dreams|Eurythmics|1983|
+Like a Prayer|Madonna|1989|
+Wannabe|Spice Girls|1996|
+Umbrella|Rihanna, JAY-Z|2007|
+Poker Face|Lady Gaga|2008|
+Get Lucky|Daft Punk, Pharrell Williams|2013|
+Uptown Funk|Mark Ronson, Bruno Mars|2014|
+Don't Stop Believin'|Journey|1981|
+Call Me Maybe|Carly Rae Jepsen|2011|
+As It Was|Harry Styles|2022|
+Flowers|Miley Cyrus|2023|
+Espresso|Sabrina Carpenter|2024|
+I Will Survive|Gloria Gaynor|1978|
+Jailhouse Rock|Elvis Presley|1957|
+Johnny B. Goode|Chuck Berry|1958|`,
+deutsch:`99 Luftballons|Nena|1983|
+Der Kommissar|Falco|1981|
+Rock Me Amadeus|Falco|1985|
+Männer|Herbert Grönemeyer|1984|
+Verdammt, ich lieb' dich|Matthias Reim|1990|
+Er gehört zu mir|Marianne Rosenberg|1975|
+Griechischer Wein|Udo Jürgens|1974|
+Ein bisschen Frieden|Nicole|1982|
+Haus am See|Peter Fox|2008|
+Atemlos durch die Nacht|Helene Fischer|2013|
+Auf uns|Andreas Bourani|2014|
+Lieblingsmensch|Namika|2015|
+80 Millionen|Max Giesinger|2016|
+Tage wie diese|Die Toten Hosen|2012|
+Perfekte Welle|Juli|2004|
+Nur ein Wort|Wir sind Helden|2005|
+Die da!?!|Die Fantastischen Vier|1992|
+MfG|Die Fantastischen Vier|1999||Mit freundlichen Grüßen
+Westerland|Die Ärzte|1988|
+Schrei nach Liebe|Die Ärzte|1993|
+Engel|Rammstein|1997|
+Marmor, Stein und Eisen bricht|Drafi Deutscher|1965|
+Dickes B|Seeed|2000|
+Roller|Apache 207|2019|
+Wildberry Lillet|Nina Chuba|2022|
+Komet|Udo Lindenberg, Apache 207|2023|`};
+const DECK={};for(const c in RAW)RAW[c].split('\n').forEach((l,i)=>{const [t,a,y,f,q]=l.split('|');DECK[c+i]={t,a,y:+y,f,q:q||t,c}});
+const COL={film:'#ffd23f',serie:'#7fd6e8',anime:'#ff8f5a',games:'#b7a1ff',musical:'#ffffff',radio:'#ff9fbf',deutsch:'#ffe3a8'};
+const T={
+de:{cats:{film:'Film',serie:'Serie',anime:'Anime',games:'Games',musical:'Musicals',radio:'Radio',deutsch:'Deutsch'},
+kind:{film:'Film',serie:'Serie',anime:'Anime',games:'Spiel',musical:'Musical'},
+sub:'Wann ist das Lied erschienen?',pick:'Kategorien',songs:'Lieder',who:'Wer spielt mit?',name:'Name',add:'Hinzufügen',del:'Entfernen',goal:'Punkte zum Sieg',start:'Spiel starten',
+mode:'Modus',classic:'Klassisch',classic2:'Das Lied richtig in den Zeitstrahl einordnen bringt den Punkt.',origin:'Film und Serie',origin2:'Der Punkt zählt nur, wenn Zeitspanne und Film, Serie, Anime, Spiel oder Musical stimmen. Wer auch den Interpreten weiß, bekommt eine Swapkarte.',
+need:'Wähle mindestens eine Kategorie und einen Spieler.',few:'Zu wenige Lieder für diese Runde. Wähle mehr Kategorien.',dup:'Diesen Namen gibt es schon.',mute:'Auf dieser Seite ist kein Ton möglich. Öffne die Datei jahrgang.html, um mit Musik zu spielen.',
+turn:'{p} ist dran',place:'Gib {p} das Handy. Wohin gehört das Lied?',placesolo:'Wohin gehört das Lied?',say:'Sag vor dem Auflösen laut, aus welchem Werk das Lied stammt und wer es singt.',sayartist:'Sag vor dem Auflösen laut, wer das Lied singt.',load:'Lied wird geladen',play:'Abspielen',pause:'Pause',fail:'Dieses Lied lässt sich nicht laden. Prüfe die Internetverbindung.',skip:'Anderes Lied nehmen',swap:'Swapkarte einsetzen',
+here:'Hier einordnen',chosen:'Hierhin',ok:'Auflösen',yes:'Zeitspanne richtig!',no:'Leider falsch',keep:'{p} bekommt den Punkt.',lose:'Die Karte ist weg.',askf:'{p} richtig genannt?',aska:'Interpret richtig genannt?',jy:'Ja',jn:'Nein',gotswap:'{p} bekommt eine Swapkarte.',next:'Weiter',score:'Spielstand',swaps:'Swapkarten',from:'aus',
+win:'{p} gewinnt!',tie:'Gleichstand: {p}',empty:'Alle Lieder sind gespielt.',again:'Noch eine Runde',quit:'Spiel beenden',sure:'Wirklich beenden?',stay:'Weiterspielen'},
+en:{cats:{film:'Film',serie:'TV series',anime:'Anime',games:'Games',musical:'Musicals',radio:'Radio',deutsch:'German'},
+kind:{film:'Film',serie:'Series',anime:'Anime',games:'Game',musical:'Musical'},
+sub:'When did the song come out?',pick:'Categories',songs:'songs',who:'Who is playing?',name:'Name',add:'Add',del:'Remove',goal:'Points to win',start:'Start game',
+mode:'Mode',classic:'Classic',classic2:'Placing the song correctly on your timeline scores the point.',origin:'Film and series',origin2:'The point only counts if both the time span and the film, series, anime, game or musical are right. Naming the artist too earns a swap card.',
+need:'Choose at least one category and one player.',few:'Not enough songs for this game. Choose more categories.',dup:'That name is already taken.',mute:'This page cannot play sound. Open the file jahrgang.html to play with music.',
+turn:"{p}'s turn",place:'Hand {p} the phone. Where does the song belong?',placesolo:'Where does the song belong?',say:'Before you reveal, say out loud where the song is from and who performs it.',sayartist:'Before you reveal, say out loud who performs the song.',load:'Loading song',play:'Play',pause:'Pause',fail:'This song cannot be loaded. Check your internet connection.',skip:'Use another song',swap:'Use a swap card',
+here:'Place here',chosen:'Right here',ok:'Reveal',yes:'Right time span!',no:'Not quite',keep:'{p} gets the point.',lose:'The card is gone.',askf:'Named the {p} correctly?',aska:'Named the artist correctly?',jy:'Yes',jn:'No',gotswap:'{p} gets a swap card.',next:'Continue',score:'Score',swaps:'swap cards',from:'from',
+win:'{p} wins!',tie:'Tie: {p}',empty:'All songs have been played.',again:'Play again',quit:'End game',sure:'Really end the game?',stay:'Keep playing'}};
+const KEY='jahrgang2',app=document.getElementById('app');
+const E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let S={lang:(navigator.language||'de').startsWith('de')?'de':'en',view:'home',cats:['film','radio'],players:[],goal:7,mode:'classic'};
+const t=(k,p)=>E(T[S.lang][k]).replaceAll('{p}',E(p??''));
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const disc=(label,cls)=>`<svg class="disc ${cls}" viewBox="0 0 200 200" aria-hidden="true"><g><circle cx="100" cy="100" r="98" fill="#2b0713"/>${[88,80,72,64,56].map(r=>`<circle cx="100" cy="100" r="${r}" fill="none" stroke="#6b3040"/>`).join('')}<path d="M100 100 60 12A98 98 0 0 1 100 2ZM100 100l40 88a98 98 0 0 1-40 10Z" fill="#fff" opacity=".13"/><circle cx="100" cy="100" r="46" fill="#ffc4d8"/><text x="100" y="${label==='?'?117:110}" text-anchor="middle" font-family="Bowlby One,Impact,sans-serif" font-size="${label==='?'?48:27}" fill="#2b0713">${label}</text>${label==='?'?'':'<circle cx="100" cy="126" r="4" fill="#e5402b"/>'}</g></svg>`;
+// Eintrag im Zeitstrahl: Zahl = Startjahr, sonst Lied-Id
+const year=e=>typeof e==='number'?e:DECK[e].y;
+const card=e=>typeof e==='number'?`<div class="card"><span class="big">${e}</span><span></span></div>`:`<div class="card"><span class="big">${DECK[e].y}</span><span><b>${E(DECK[e].t)}</b><small>${E(DECK[e].a)}</small></span></div>`;
+const lang=()=>`<button class="small" id="lang" lang="${S.lang==='de'?'en':'de'}">${S.lang==='de'?'English':'Deutsch'}</button>`;
+const top=(h,extra='')=>`<header><div class="bar">${S.view==='home'?'<span></span>':`<button class="small" id="quit">${t('quit')}</button>`}${lang()}</div>${S.ask?`<p><b>${t('sure')}</b></p><div class="row"><button class="small" id="really">${t('quit')}</button><button class="small" id="stay">${t('stay')}</button></div>`:''}${h}${extra}</header>`;
+const me=()=>S.players[S.cur],pts=p=>p.cards.filter(e=>typeof e!=='number').length;
+const scores=()=>`<h2>${t('score')}</h2><ul class="score">${[...S.players].sort((a,b)=>pts(b)-pts(a)).map(p=>`<li><span>${E(p.name)}</span><b>${S.mode==='origin'?`<small>${p.swaps||0} ${t('swaps')}, </small>`:''}${pts(p)} / ${S.goal}</b></li>`).join('')}</ul>`;
+// Wiedergabe: loadClip, player und audio sind die einzige Stelle, die die Musikquelle kennt.
+// Deezer: Ausschnitt per JSONP suchen. Die Adressen laufen ab, deshalb immer frisch laden.
+const HOSTED=!window.claude,audio=new Audio();audio.loop=true;let clip={id:null,state:'load'};
+const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)|\[.*?\]/g,'').replace(/[^\p{L}\p{N}]/gu,'');
+const jsonp=q=>new Promise((ok,no)=>{const n='dz'+Math.random().toString(36).slice(2),s=document.createElement('script'),end=(f,v)=>{clearTimeout(w);s.remove();window[n]=()=>{};f(v)},w=setTimeout(()=>end(no),10000);window[n]=d=>end(ok,d);s.onerror=()=>end(no);s.src='https://api.deezer.com/search?limit=25&output=jsonp&callback='+n+'&q='+encodeURIComponent(q);document.head.append(s)});
+const match=(c,list)=>{const rank=x=>/live|mix\b|karaoke|instrumental|unplugged|cover|re-?record/i.test(x.title.toLowerCase().replace(c.q.toLowerCase(),''))?1:0;const a=c.a.split(',').map(norm),n=norm(c.q)||c.q.toLowerCase();return (list||[]).filter(x=>x.preview&&!/karaoke|\blive\b.*\)|unplugged/i.test(x.title.toLowerCase().replace(c.q.toLowerCase(),''))&&a.some(k=>{const m=norm(x.artist.name);return m&&(m.includes(k)||k.includes(m))})&&(norm(x.title).startsWith(n)||n.startsWith(norm(x.title)||'\0'))).sort((x,y)=>rank(x)-rank(y))[0]};
+const loadClip=async()=>{let id=S.song;audio.pause();clip={id,state:'load'};
+ for(let tries=0;tries<5;tries++){const c=DECK[id];let hit,net=false;
+  try{hit=match(c,(await jsonp(c.q+' '+c.a.split(',')[0]+(c.q!==c.t&&c.f?' '+c.f:''))).data)}catch{net=true}
+  if(clip.id!==id||S.song!==id||S.view!=='place')return;
+  if(hit&&/^https:\/\//.test(hit.preview)){audio.src=hit.preview;clip.state='ready';paint();audio.play().catch(()=>{});return}
+  if(net||!S.deck.length)break;
+  id=S.song=S.deck.pop();clip={id,state:'load'};save()}
+ clip.state='fail';paint()};
+const player=()=>`<div id="player">${clip.state==='fail'?`<p role="alert"><b>${t('fail')}</b></p><button class="main" id="skip">${t('skip')}</button>`:`<button class="main" id="play" ${clip.state==='load'?'disabled':''}>${t(clip.state==='load'?'load':audio.paused?'play':'pause')}</button>`}</div>`;
+const paint=()=>{const p=document.getElementById('player');if(p)p.outerHTML=player();const r=document.getElementById('reveal');if(r)r.disabled=S.slot==null||clip.state!=='ready'};
+for(const e of['play','pause','ended'])audio.addEventListener(e,paint);
+audio.addEventListener('error',()=>{if(audio.getAttribute('src')){clip.state='fail';paint()}});
+const needClip=()=>{if(HOSTED&&S.view==='place'&&clip.id!==S.song)loadClip()};
+const V={
+home:()=>top(`<h1>Jahrgang</h1><p>${t('sub')}</p>`,disc('1984','spin'))+`<main><h2>${t('pick')}</h2><div class="cats">${Object.keys(RAW).map(c=>`<button class="cat" data-cat="${c}" aria-pressed="${S.cats.includes(c)}" style="background:${COL[c]}"><span><b>${E(T[S.lang].cats[c])}</b><br><small>${RAW[c].split('\n').length} ${t('songs')}</small></span></button>`).join('')}</div>
+<h2>${t('who')}</h2><form id="add" class="row"><input id="pname" maxlength="20" autocomplete="off" aria-label="${t('name')}" placeholder="${t('name')}"><button>${t('add')}</button></form><ul class="names">${S.players.map((p,i)=>`<li><span>${E(p.name)}</span><button class="small" data-del="${i}" aria-label="${t('del')}: ${E(p.name)}">${t('del')}</button></li>`).join('')}</ul>
+<h2>${t('mode')}</h2><div class="src">${['classic','origin'].map(k=>`<button data-mode="${k}" aria-pressed="${S.mode===k}"><b>${t(k)}</b><small>${t(k+'2')}</small></button>`).join('')}</div>
+<h2>${t('goal')}</h2><div class="row seg">${[5,7,10].map(n=>`<button data-goal="${n}" aria-pressed="${S.goal===n}">${n}</button>`).join('')}</div></main><div class="foot"><p id="msg" role="status">${HOSTED?S.msg?t(S.msg):'':t('mute')}</p><button class="main" id="start" ${HOSTED?'':'disabled'}>${t('start')}</button></div>`,
+place:()=>{const m=me(),cs=m.cards,c=DECK[S.song],slot=i=>`<button class="slot" data-slot="${i}" aria-pressed="${S.slot===i}">${S.slot===i?t('chosen'):t('here')}</button>`;return top(`<h1>${t('turn',m.name)}</h1><p>${t(S.players.length>1?'place':'placesolo',m.name)}</p>`)+`<main style="padding-top:14px">${player()}${S.mode==='origin'?`<p>${t(c.f?'say':'sayartist')}</p>${m.swaps?`<button id="swap" style="width:100%">${t('swap')} (${m.swaps})</button>`:''}`:''}${slot(0)}${cs.map((e,i)=>card(e)+slot(i+1)).join('')}${scores()}</main><div class="foot"><button class="main" id="reveal" ${S.slot==null||clip.state!=='ready'?'disabled':''}>${t('ok')}</button></div>`},
+result:()=>{const c=DECK[S.song],o=S.mode==='origin'&&S.right,needF=o&&c.f,point=S.right&&(!needF||S.okf===true),needA=o&&point,done=(!needF||S.okf!=null)&&(!needA||S.oka!=null);
+ const ask=(k,q)=>`<h2>${q}</h2><div class="row seg">${[true,false].map(v=>`<button data-ans="${k}" data-v="${v?1:0}" aria-pressed="${S[k]===v}">${t(v?'jy':'jn')}</button>`).join('')}</div>`;
+ return top(`<p class="big verdict" role="status">${t(S.right?'yes':'no')}</p>`,disc(c.y,'full'))+`<main class="center"><h2 style="font-size:28px">${E(c.t)}</h2><p><b>${E(c.a)}</b>${c.f?`<br>${t('from')} ${E(c.f)}`:''}</p>${needF?ask('okf',t('askf',T[S.lang].kind[c.c])):''}${needA?ask('oka',t('aska')):''}${done?`<p>${point?t('keep',me().name):t('lose')}${needA&&S.oka?' '+t('gotswap',me().name):''}</p>`:''}</main><div class="foot"><button class="main" id="next" ${done?'':'disabled'}>${t('next')}</button></div>`},
+end:()=>{const m=Math.max(...S.players.map(pts)),w=S.players.filter(p=>pts(p)===m).map(p=>p.name);return top(`<h1>${t(w.length>1?'tie':'win',w.join(', '))}</h1>${m<S.goal?`<p>${t('empty')}</p>`:''}`,disc(m,'full spin'))+`<main>${scores()}</main><div class="foot"><button class="main" id="again">${t('again')}</button></div>`}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const draw=(scroll)=>{document.documentElement.lang=S.lang;needClip();app.innerHTML=V[S.view]();save();if(scroll)scrollTo(0,0)};
+const go=v=>{if(v==='home'||v==='end')audio.pause();S.view=v;S.ask=false;draw(true)};
+const deal=()=>{S.slot=null;if(!S.deck.length)return go('end');S.song=S.deck.pop();S.okf=S.oka=null;go('place')};
+const begin=()=>{S.msg='';
+ if(!S.cats.length||!S.players.length){S.msg='need';return draw()}
+ const d=shuffle(Object.keys(DECK).filter(k=>S.cats.includes(DECK[k].c)));
+ if(d.length<S.players.length*4){S.msg='few';return draw()}
+ S.players.forEach(p=>{const a=1960+(Math.random()*60|0);let b;do b=1960+(Math.random()*60|0);while(Math.abs(a-b)<5);p.cards=[a,b].sort();p.swaps=0});clip={id:null,state:'load'};S.deck=d;S.cur=0;deal()};
+app.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('pname').value.trim();if(!n)return;
+ S.msg=S.players.some(p=>p.name.toLowerCase()===n.toLowerCase())?'dup':'';if(!S.msg)S.players.push({name:n,cards:[]});draw();document.getElementById('pname').focus()});
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ const typed=document.getElementById('pname')?.value;
+ const redraw=()=>{draw();if(typed&&document.getElementById('pname'))document.getElementById('pname').value=typed};
+ if(d.cat){S.msg='';S.cats=S.cats.includes(d.cat)?S.cats.filter(c=>c!==d.cat):[...S.cats,d.cat];redraw();app.querySelector(`[data-cat=${d.cat}]`).focus({preventScroll:true})}
+ else if(d.del){S.players.splice(+d.del,1);redraw()}
+ else if(d.mode){S.mode=d.mode;redraw()}
+ else if(d.ans){S[d.ans]=d.v==='1';if(d.ans==='okf')S.oka=null;draw();app.querySelector(`[data-ans=${d.ans}][data-v="${d.v}"]`).focus({preventScroll:true})}
+ else if(d.goal){S.goal=+d.goal;redraw()}
+ else if(d.slot){S.slot=+d.slot;draw();app.querySelector(`[data-slot="${d.slot}"]`).focus({preventScroll:true})}
+ else switch(b.id){
+ case'lang':S.lang=S.lang==='de'?'en':'de';redraw();break;
+ case'start':{const n=typed?.trim();if(n&&!S.players.some(p=>p.name.toLowerCase()===n.toLowerCase()))S.players.push({name:n,cards:[]});begin();break}
+ case'again':begin();if(S.view==='end')go('home');break;
+ case'skip':clip.id=null;S.deck.length?(S.deck.unshift(S.song),deal()):go('end');break;
+ case'swap':if(me().swaps>0){me().swaps--;deal()}break;
+ case'play':audio.paused?audio.play().catch(()=>{}):audio.pause();break;
+ case'reveal':{const cs=me().cards,y=DECK[S.song].y,i=S.slot;S.okf=S.oka=null;S.right=(i===0||year(cs[i-1])<=y)&&(i===cs.length||year(cs[i])>=y);go('result');break}
+ case'next':if(S.right&&(S.mode!=='origin'||!DECK[S.song].f||S.okf)){me().cards.splice(S.slot,0,S.song);if(S.mode==='origin'&&S.oka)me().swaps++}S.cur=(S.cur+1)%S.players.length;if(S.cur===0&&S.players.some(p=>pts(p)>=S.goal))go('end');else deal();break;
+ case'quit':if(S.view==='end')go('home');else{S.ask=true;draw(true)}break;
+ case'stay':S.ask=false;draw();break;
+ case'really':go('home');break}
+});
+const start=d=>{let o=d?.S;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}
+ if(o&&V[o.view]&&T[o.lang]&&(o.view==='home'||DECK[o.song]))S={...S,...o};S.msg='';if(!HOSTED)S.view='home';draw()};
+window.claude?.hot?.snapshot(()=>({S}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script></body></html>
