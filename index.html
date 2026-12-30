@@ -61,6 +61,7 @@ input::placeholder{color:#85606c}
 .card::before{content:"";position:absolute;left:-22px;width:16px;height:16px;border-radius:50%;background:var(--ink)}
 .card .big{font-size:24px}.card small{font-size:14px;display:block}
 .slot{display:block;width:100%;min-height:44px;margin:4px 0;padding:6px 16px;text-align:left;background:transparent;border:2px dashed rgb(43 7 19/.4);font-size:15px;font-weight:600}
+.slot.taken{display:flex;justify-content:space-between;align-items:center;gap:12px;border-style:solid;border-color:var(--ink)}.who{display:flex;flex-wrap:wrap;gap:8px}
 .slot[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff;font-weight:800}
 .seg button{padding:10px 8px}
 .dial output{display:block;text-align:center;font-size:64px;margin:6px 0 10px}.dial input{padding:0;background:transparent;accent-color:var(--red);height:48px}.dial .fit{width:56px;font-size:26px;padding:0}
@@ -74,5 +75,5 @@ input::placeholder{color:#85606c}
 @media(prefers-reduced-motion:reduce){.spin g,.pop{animation:none}}
 </style></head><body>
 <div id="app"></div>
-<script src="data/counts.js?v=6"></script>
-<script src="app.js?v=6"></script></body></html>
+<script src="data/counts.js?v=7"></script>
+<script src="app.js?v=7"></script></body></html>
