@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <title>Foxbeat</title>
-<meta name="claude:search" content="Musik-Ratespiel fürs Handy auf Deutsch und Englisch. Spieler hören ein Lied und ordnen es nach Erscheinungsjahr in ihren Zeitstrahl ein. Kategorien sind Film, Serie, Anime, Games, Musicals, Radio und Deutsch. Music timeline party game, guess the release year, vinyl record look in red and pink.">
+<meta name="claude:search" content="Musik-Ratespiel fürs Handy auf Deutsch und Englisch. Spieler hören ein Lied und ordnen es nach Erscheinungsjahr in ihren Zeitstrahl ein. Kategorien sind Film und Serie, Anime, Games, Charts und Deutsch. Music timeline party game, guess the release year, vinyl record look in red and pink.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/192.png">
@@ -45,9 +45,15 @@ input::placeholder{color:#85606c}
 .names li{display:flex;align-items:center;background:var(--ink);color:#fff;border-radius:22px;padding-left:16px;font-weight:600}.names small{opacity:.8;margin-left:6px}
 .names+*{margin-top:12px}
 .cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.cat{display:flex;justify-content:space-between;align-items:center;text-align:left;min-height:54px;padding:8px 14px;background:rgb(255 255 255/.45)}
-.cat small{font-weight:600;font-size:14px}
-.cat[aria-pressed=true]{background:var(--c)}.cat[aria-pressed=true] small{font-size:0}.cat[aria-pressed=true] small::after{content:"✓";font-size:18px;font-weight:800}
+.cat{text-align:left;min-height:54px;padding:8px 14px;background:rgb(255 255 255/.45)}.cat:first-child{grid-column:1/-1}
+.cat span{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 10px}.cat small{font-weight:600;font-size:14px;order:3;width:100%}
+.cat[aria-pressed=true]{background:var(--c)}.cat[aria-pressed=true] span::after{content:"✓";font-size:18px}
+h3{font-size:17px;margin:20px 0 8px}.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.chips button{min-height:44px;padding:8px 2px;background:rgb(255 255 255/.45);font-size:15px}.chips [aria-pressed=true]{background:var(--ink);color:#fff}
+.subs{grid-column:1/-1;display:flex;gap:6px}.subs button{flex:1 1 auto;min-height:44px;padding:8px 6px;font-size:15px;background:rgb(255 255 255/.45)}.subs [aria-pressed=true]{background:#ffe894;box-shadow:inset 0 0 0 2px var(--ink)}
+.lv button{flex:1 1 auto;padding:10px 12px}.sum{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left}.sum u{flex:none;font-size:15px}
+.teams{display:grid;gap:8px;margin-top:12px}.team{background:rgb(255 255 255/.45);border-radius:14px;padding:12px 14px;border-left:8px solid var(--c)}.team .names{margin-top:8px}.mv{padding:8px 0;min-height:44px;font-size:17px;font-weight:600}
+.crew{display:block;font-weight:400}.rep{text-align:center;margin-top:22px}.rep .wide{margin-top:8px}.rep .ghost{text-decoration:underline}
+.reps{list-style:none;padding:0;margin:0;display:grid;gap:8px}.reps li{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:14px;padding:8px 6px 8px 16px}.reps small{display:block;font-size:14px}
 .src{display:grid;gap:8px}.src button{text-align:left;padding:12px 16px;background:rgb(255 255 255/.45)}.src b,.src small{display:block}.src small{font-weight:400;font-size:15px;margin-top:2px}
 .seg button{background:rgb(255 255 255/.45)}.src [aria-pressed=true],.seg [aria-pressed=true]{background:var(--ink);color:#fff}
 #qr{background:#fff;border-radius:18px;padding:20px;text-align:center}#qr svg{display:block;width:min(100%,220px);height:auto;margin:0 auto 12px}#qr a{color:inherit;overflow-wrap:anywhere;font-size:15px}
@@ -75,5 +81,5 @@ input::placeholder{color:#85606c}
 @media(prefers-reduced-motion:reduce){.spin g,.pop{animation:none}}
 </style></head><body>
 <div id="app"></div>
-<script src="data/counts.js?v=8"></script>
-<script src="app.js?v=8"></script></body></html>
+<script src="data/counts.js?v=9"></script>
+<script src="app.js?v=9"></script></body></html>
