@@ -1,67 +1,27 @@
 SONGS('games',String.raw`
-STAR WALKIN' (League of Legends Worlds Anthem)|Lil Nas X|2009|League of Legends|1924639057|2009|games|1
 Sweden|C418|2011|Minecraft|3765726752|2011|games|1
 Welcome To Los Santos|Oh No|2013|Grand Theft Auto V|2023238017|2013|games|1
 Legends Never Die|League Of Legends|2009|League of Legends|3497475851|2009|games|1
-Minecraft|C418|2011|Minecraft|3765726652|2011|games|1
-Mice on Venus|C418|2011|Minecraft|3765726682|2011|games|1
-Subwoofer Lullaby|C418|2011|Minecraft|3765726602|2011|games|1
 I Really Want to Stay at Your House|Rosa Walton|2020|Cyberpunk 2077|1144909952|2020|games|1
-Wet Hands|C418|2011|Minecraft|3765726702|2011|games|1
 MEGALOVANIA|Toby Fox|2015|Undertale|413935242|2015|games|1
 Soviet Connection|Michael Hunter|2008|Grand Theft Auto IV|2023250297|2008|games|1
 The Last of Us|Gustavo Santaolalla|2013|The Last of Us|67770820|2013|games|1
-Phantom Liberty|Dawid Podsiadło|2020|Cyberpunk 2077|2461431805|2020|games|1
 Grand Theft Auto: San Andreas (Official Theme Song)|Michael Hunter|2004|Grand Theft Auto: San Andreas|2461610925|2004|games|1
-Death By Glamour|Toby Fox|2015|Undertale|413934922|2015|games|1
-Unshaken|D'Angelo|2018|Red Dead Redemption 2|688442482|2018|games|1
-Secunda|Jeremy Soule|2011|The Elder Scrolls V: Skyrim|3627500492|2011|games|1
 Song 2|Blur|1997|FIFA 98|3102130|1997|games|1
-Fallen Down|Toby Fox|2015|Undertale|413934282|2015|games|1
-Get Low|Lil Jon & The East Side Boyz|2003|Need for Speed: Underground|2591105|2003|games|1
-Never Fade Away|SAMURAI|2020|Cyberpunk 2077|718232982|2019|games|1
-115|Elena Siegman|2010|Call of Duty: Black Ops|1159505062|2010|games|1
-Radioactive|Imagine Dragons|2012|Assassin's Creed III|74506420|2012|games|1
-Hopes And Dreams|Toby Fox|2015|Undertale|413935112|2015|games|1
-That's The Way It Is|Daniel Lanois|2018|Red Dead Redemption 2|688442502|2018|games|1
 Ezio's Family|Jesper Kyd|2009|Assassin's Creed II|4602681|2009|games|1
 Five Nights at Freddy's|The Living Tombstone|2014|Five Nights at Freddy's|936965532|2014|games|1
-The Wanderer|Dion|2015|Fallout 4|3121437|2015|games|1
-Rip & Tear|Mick Gordon|2016|Doom|3905421491|2016|games|1
-BFG Division|Mick Gordon|2016|DOOM (2016)|3905421581|2016|games|1
 Techno Syndrome (Mortal Kombat)|The Immortals|1992|Mortal Kombat|441426162|1992|games|1
 Dragonborn|Jeremy Soule|2011|Skyrim|3627500332|2011|games|1
-Ain't That A Kick In The Head|Dean Martin|2010|Fallout: New Vegas|13796353|2010|games|1
-Baba Yetu|Christopher Tin|2005|Civilization IV|1046366092|2005|games|1
-Big Iron|Marty Robbins|2010|Fallout: New Vegas|850955|2010|games|1
 Elden Ring|Tsukasa Saitoh|2022|Elden Ring|1892294737|2022|games|1
-Don't Be So Serious|Low Roar|2019|Death Stranding|862981962|2019|games|1
-Won't Back Down|Eminem|2010|Call of Duty: Black Ops|6461429|2010|games|1
-Guerrilla Radio|Rage Against the Machine|2000|Tony Hawk's Pro Skater 2|15178643|2000|games|1
-I Don't Want To Set The World On Fire|The Ink Spots|2008|Fallout 3|538691532|2008|games|1
 Through The Fire And Flames|DragonForce|2007|Guitar Hero III: Legends of Rock|2213095667|2007|games|1
 God of War|Bear McCreary|2018|God of War|484077812|2018|games|1
-Hollow Knight|Christopher Larkin|2017|Hollow Knight|3495446801|2017|games|1
-Last Surprise|Lyn Inaizumi|2016|Persona 5|1248334362|2016|games|1
 SUBWAY SURFERS (Main Theme)|Subway Surfers|2012|Subway Surfers|1397984092|2012|games|1
 Aerith's Theme (Final Fantasy VII)|Nobuo Uematsu|1997|Final Fantasy VII|568719762|1997|games|1
 Legends of Azeroth|Jason Hayes|2004|World of Warcraft|3338140571|2004|games|1
-One-Winged Angel (Final Fantasy VII)|Nobuo Uematsu|1997|Final Fantasy VII|998526552|1997|games|1
-Simple And Clean|Hikaru Utada|2002|Kingdom Hearts|435815932|2002|games|1
-Superman|Goldfinger|1999|Tony Hawk's Pro Skater|7978573|1999|games|1
 Show Yourself|Cg5|2018|Among Us|3217371621|2018|games|1
-Snake Eater|Cynthia Harrell|2004|Metal Gear Solid 3|621152662|2004|games|1
-Stardew Valley Overture|ConcernedApe|2016|Stardew Valley|132826014|2016|games|1
-The Man Who Sold the World|Midge Ure|2015|Metal Gear Solid V: The Phantom Pain|1787693607|2015|games|1
-POP/STARS|K/DA|2009|League of Legends|3497815281|2018|games|1
 Zombies on Your Lawn|Laura Shigihara|2009|Plants vs. Zombies|820650172|2009|games|1
-Still Alive|Jonathan Coulton, GLaDOS|2007|Portal|3947067451|2007|games|1
 Angry Birds Theme|Ari Pulkkinen|2009|Angry Birds|1899511177|2009|games|1
-To Zanarkand|Nobuo Uematsu|2001|Final Fantasy X|1613197552|2001|games|1
-Invincible|Russell Brower|2008|World of Warcraft: Wrath of the Lich King|3338250441|2008|games|1
-Nate's Theme|Greg Edmonson|2007|Uncharted: Drake's Fortune|1240947622|2007|games|1
 Halo|Halo|2001|Halo: Combat Evolved|2239367457|2001|games|1
-Medal Of Honor (Main Theme)|Michael Giacchino|1999|Medal of Honor|862106292|1999|games|1
 Assassins Creed Theme|Lorne Balfe|2011|Assassin's Creed: Revelations|16580174|2011|games|1
 God of War Ragnarök|Bear McCreary|2022|God of War Ragnarök|1981127347|2022|games|1
 Tetris Theme|Video Game Players|1989|Tetris (Game Boy)|4339413752||games|1
@@ -88,41 +48,70 @@ Animal Crossing: New Horizons|Vgr|2020|Animal Crossing: New Horizons|912841712||
 Vice City Theme|Luke Pickman|2002|Grand Theft Auto: Vice City|3199067361||games|1
 Clash of Clans|Music Legends|2012|Clash of Clans|125703606||games|1
 Everybody Falls|Jukio Kallio|2020|Fall Guys|1038150622||games|1
-All I Want|The Offspring|1999|Crazy Taxi|137234166||games|1
-It's Been So Long|The Living Tombstone|2014|Five Nights at Freddy's 2|100461058||games|1
 Fortnite|Geek Music|2017|Fortnite|492551752||games|1
 Terraria|Metal Fortress|2011|Terraria|2278580217||games|1
 Genshin Impact Main Theme|Yu-Peng Chen|2020|Genshin Impact|995694672||games|1
+STAR WALKIN' (League of Legends Worlds Anthem)|Lil Nas X|2009|League of Legends|1924639057|2009|games|2
 Warriors|Imagine Dragons|2009|League of Legends|109701582|2014|games|2
+Minecraft|C418|2011|Minecraft|3765726652|2011|games|2
+Mice on Venus|C418|2011|Minecraft|3765726682|2011|games|2
+Subwoofer Lullaby|C418|2011|Minecraft|3765726602|2011|games|2
 RISE|League Of Legends|2009|League of Legends|3495977711|2009|games|2
 MORE|K/DA|2009|League of Legends|3495495001|2009|games|2
+Wet Hands|C418|2011|Minecraft|3765726702|2011|games|2
+Phantom Liberty|Dawid Podsiadło|2020|Cyberpunk 2077|2461431805|2020|games|2
 Burn It All Down|League Of Legends|2009|League of Legends|3495742721|2009|games|2
+Death By Glamour|Toby Fox|2015|Undertale|413934922|2015|games|2
+Unshaken|D'Angelo|2018|Red Dead Redemption 2|688442482|2018|games|2
 Awaken|League Of Legends|2009|League of Legends|3495495091|2009|games|2
+Secunda|Jeremy Soule|2011|The Elder Scrolls V: Skyrim|3627500492|2011|games|2
+Fallen Down|Toby Fox|2015|Undertale|413934282|2015|games|2
+Get Low|Lil Jon & The East Side Boyz|2003|Need for Speed: Underground|2591105|2003|games|2
+Never Fade Away|SAMURAI|2020|Cyberpunk 2077|718232982|2019|games|2
+115|Elena Siegman|2010|Call of Duty: Black Ops|1159505062|2010|games|2
+Radioactive|Imagine Dragons|2012|Assassin's Creed III|74506420|2012|games|2
 All Gone (No Escape)|Gustavo Santaolalla|2013|The Last of Us|67770883|2013|games|2
+Hopes And Dreams|Toby Fox|2015|Undertale|413935112|2015|games|2
 ASGORE|Toby Fox|2015|Undertale|413935012|2015|games|2
+That's The Way It Is|Daniel Lanois|2018|Red Dead Redemption 2|688442502|2018|games|2
 Outer Wilds|Andrew Prahlow|2019|Outer Wilds|1563909472|2019|games|2
 Major Crimes|HEALTH|2020|Cyberpunk 2077|1144909942|2020|games|2
 To All of You|Syd Matters|2015|Life Is Strange|3678022652|2015|games|2
+The Wanderer|Dion|2015|Fallout 4|3121437|2015|games|2
+Rip & Tear|Mick Gordon|2016|Doom|3905421491|2016|games|2
 Sleepwalking|The Chain Gang Of 1974|2013|Grand Theft Auto V|74456893|2013|games|2
 Chippin' in|SAMURAI|2020|Cyberpunk 2077|703704162|2020|games|2
 Obstacles|Syd Matters|2015|Life Is Strange|3677946842|2015|games|2
+BFG Division|Mick Gordon|2016|DOOM (2016)|3905421581|2016|games|2
+Ain't That A Kick In The Head|Dean Martin|2010|Fallout: New Vegas|13796353|2010|games|2
+Baba Yetu|Christopher Tin|2005|Civilization IV|1046366092|2005|games|2
 Lumière|Lorien Testard|2025|Clair Obscur: Expedition 33|3315246271|2025|games|2
 Une vie à t'aimer|Lorien Testard|2025|Clair Obscur: Expedition 33|3315246861|2025|games|2
 Alicia|Lorien Testard|2025|Clair Obscur: Expedition 33|3315246251|2025|games|2
+Big Iron|Marty Robbins|2010|Fallout: New Vegas|850955|2010|games|2
 Leave Her Johnny|Seán Dagher|2013|Assassin's Creed IV: Black Flag|71704885|2013|games|2
 City of Tears|Christopher Larkin|2017|Hollow Knight|3495446631|2017|games|2
 Travelers|Andrew Prahlow|2019|Outer Wilds|1563909652|2019|games|2
 Carry On|Avenged Sevenfold|2012|Call of Duty: Black Ops II|60886933|2012|games|2
+Don't Be So Serious|Low Roar|2019|Death Stranding|862981962|2019|games|2
+Won't Back Down|Eminem|2010|Call of Duty: Black Ops|6461429|2010|games|2
+Guerrilla Radio|Rage Against the Machine|2000|Tony Hawk's Pro Skater 2|15178643|2000|games|2
+I Don't Want To Set The World On Fire|The Ink Spots|2008|Fallout 3|538691532|2008|games|2
 Once Upon a Time|Toby Fox|2015|Undertale|413934252|2015|games|2
+Hollow Knight|Christopher Larkin|2017|Hollow Knight|3495446801|2017|games|2
 BIG SHOT|Toby Fox|2018|Deltarune|1497605402|2018|games|2
+Last Surprise|Lyn Inaizumi|2016|Persona 5|1248334362|2016|games|2
 Down by the River|Borislav Slavov|2023|Baldur's Gate 3|2435633395|2023|games|2
 Stereo Madness (Geometry Dash)|Forever Bound|2013|Geometry Dash|346043141|2013|games|2
 Promise (Reprise)|Akira Yamaoka|2001|Silent Hill 2|621145452|2001|games|2
 Beneath the Mask|Lyn Inaizumi|2016|Persona 5|1248334482|2016|games|2
+One-Winged Angel (Final Fantasy VII)|Nobuo Uematsu|1997|Final Fantasy VII|998526552|1997|games|2
 Blood Upon the Snow|Hozier|2022|God of War Ragnarök|1981127617|2022|games|2
 THE WORLD REVOLVING|Toby Fox|2018|Deltarune|1402803452|2018|games|2
 I Want to Live|Borislav Slavov|2023|Baldur's Gate 3|2435633425|2023|games|2
+Simple And Clean|Hikaru Utada|2002|Kingdom Hearts|435815932|2002|games|2
 From Past to Present|Jeremy Soule|2011|The Elder Scrolls V: Skyrim|3627500352|2011|games|2
+Superman|Goldfinger|1999|Tony Hawk's Pro Skater|7978573|1999|games|2
 Awake|Jeremy Soule|2011|The Elder Scrolls V: Skyrim|3627500342|2011|games|2
 Life Will Change|Lyn Inaizumi|2016|Persona 5|1248334232|2016|games|2
 I'll Keep Coming|Low Roar|2019|Death Stranding|83945319|2019|games|2
@@ -131,17 +120,22 @@ Far Away|José González|2010|Red Dead Redemption|2023251507|2010|games|2
 DARK SOULS Ⅲ|Yuka Kitamura|2016|Dark Souls III|3069125331|2016|games|2
 Ancient Stones|Jeremy Soule|2011|The Elder Scrolls V: Skyrim|3627500372|2011|games|2
 Rude Buster|Toby Fox|2018|Deltarune|1402803222|2018|games|2
+Snake Eater|Cynthia Harrell|2004|Metal Gear Solid 3|621152662|2004|games|2
 Theme of Laura|Akira Yamaoka|2001|Silent Hill 2|621145402|2001|games|2
 Sanctuary|Utada|2005|Kingdom Hearts II|598885002|2005|games|2
 Field of Hopes and Dreams|Toby Fox|2018|Deltarune|1402803252|2018|games|2
 Cara Mia Addio|Aperture Science Psychoacoustic Laboratories|2011|Portal 2|3947009891|2011|games|2
+Stardew Valley Overture|ConcernedApe|2016|Stardew Valley|132826014|2016|games|2
 Crash of Worlds|Rocco DeLuca|2018|Red Dead Redemption 2|688442522|2018|games|2
+The Man Who Sold the World|Midge Ure|2015|Metal Gear Solid V: The Phantom Pain|1787693607|2015|games|2
+POP/STARS|K/DA|2009|League of Legends|3497815281|2018|games|2
 Unbroken|Gustavo Santaolalla|2020|The Last of Us Part II|988981232|2020|games|2
 City Ruins - Rays of Light|Keiichi Okabe|2017|NieR: Automata|2192597787|2017|games|2
 Mass Destruction -Reload|Lotus Juice|2006|Persona 3|2669657662|2006|games|2
 In the Blood|Darren Korb|2020|Hades|1078756452|2020|games|2
 First Steps|Lena Raine|2018|Celeste|1177977542|2018|games|2
 Elwynn Forest|Jason Hayes|2004|World of Warcraft|3338140701|2004|games|2
+Still Alive|Jonathan Coulton, GLaDOS|2007|Portal|3947067451|2007|games|2
 Drunken Sailor|Seán Dagher|2013|Assassin's Creed IV: Black Flag|79122641|2013|games|2
 Lowlands Away|Nils Brown|2013|Assassin's Creed IV: Black Flag|79122643|2013|games|2
 We All Become|Darren Korb|2014|Transistor|78551132|2014|games|2
@@ -155,11 +149,15 @@ Silksong|Christopher Larkin|2025|Hollow Knight: Silksong|3549763631|2025|games|2
 Drink Up, There's More!|Percival Schuttenbach|2015|The Witcher 3: Wild Hunt|448312072|2015|games|2
 Mountain Hymn|Rhiannon Giddens|2018|Red Dead Redemption 2|688442552|2018|games|2
 Vigil|Jack Wall|2007|Mass Effect|740380592|2007|games|2
+To Zanarkand|Nobuo Uematsu|2001|Final Fantasy X|1613197552|2001|games|2
 Hydrogen|M/O/O/N|2012|Hotline Miami|3904277521|2012|games|2
+Invincible|Russell Brower|2008|World of Warcraft: Wrath of the Lich King|3338250441|2008|games|2
 Your Reality|Dan Salvato|2017|Doki Doki Literature Club!|420863402|2017|games|2
 Nascence|Austin Wintory|2012|Journey|1240919852|2012|games|2
+Nate's Theme|Greg Edmonson|2007|Uncharted: Drake's Fortune|1240947622|2007|games|2
 Open Your Heart|Crush 40|1998|Sonic Adventure|1243877402|1998|games|2
 Escape From The City... for City Escape|Ted Poley|2001|Sonic Adventure 2|1633395282|2001|games|2
+Medal Of Honor (Main Theme)|Michael Giacchino|1999|Medal of Honor|862106292|1999|games|2
 Devil Trigger|Casey Edwards|2019|Devil May Cry 5|2705779592|2018|games|2
 Main Theme|Stephen Barton|2019|Apex Legends|633998652|2019|games|2
 Bad Piggies Theme|Ilmari Hakkola|2012|Bad Piggies|1899468227|2012|games|2
@@ -184,7 +182,9 @@ Grabbag|FamilyJules|1996|Duke Nukem 3D|986340542||games|2
 Super Smash Bros. Brawl|JacobPierce Music|2008|Super Smash Bros. Brawl|2358897695||games|2
 Calamari Inkantation|Man on the Internet|2015|Splatoon|978332392||games|2
 Butterfly|Smile.dk|1998|Dance Dance Revolution|3267608||games|2
+All I Want|The Offspring|1999|Crazy Taxi|137234166||games|2
 Build Our Machine|Dagames|2017|Bendy and the Ink Machine|2844643512||games|2
+It's Been So Long|The Living Tombstone|2014|Five Nights at Freddy's 2|100461058||games|2
 Sea Shanty 2|High Tide Lofi|2001|RuneScape|1190786462||games|2
 Die For You|VALORANT|2020|Valorant|3504208471||games|2
 Katamari on the Rocks|Masayuki Tanaka,Katamari Dam|2004|Katamari Damacy|2692989602||games|2

@@ -94,7 +94,7 @@ const loadClip=async()=>{let id=S.song;audio.pause();clip={id,state:'load'};
   if(clip.id!==id||S.song!==id||S.view!=='place')return;
   if(url&&/^https:\/\//.test(url)){audio.src=url;clip.state='ready';paint();if(autoplay())audio.play().catch(()=>{});return}
   if(net||!S.deck.length)break;
-  id=S.song=S.deck.pop();clip={id,state:'load'};save()}
+  id=S.song=draw1();clip={id,state:'load'};save()}
  clip.state='fail';paint()};
 const icon=on=>`<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path fill="currentColor" d="${on?'M7 5h7v24H7zM20 5h7v24h-7z':'M9 4l20 13L9 30z'}"/></svg>`;
 const player=()=>`<div id="player">${clip.state==='fail'?`<p role="alert"><b>${t('fail')}</b></p><button class="wide" id="skip">${t('skip')}</button>`:`<button id="play" ${clip.state==='load'?'disabled':''}>${disc('',audio.paused?'':'spin')}<b>${clip.state==='load'?'':icon(!audio.paused)}<span>${t(clip.state==='load'?'load':audio.paused?'play':'pause')}</span></b></button>`}</div>`;
@@ -222,7 +222,9 @@ const claim=(i,slot)=>{const p=S.players[i];if(S.view!=='claim'||!p||!thieves().
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const draw=(scroll)=>{document.documentElement.lang=S.lang;needClip();app.innerHTML=V[S.view]();save();cast();if(scroll)scrollTo(0,0)};
 let shown=0;const go=v=>{shown=Date.now();repui='';if(v==='home')disband();if(v==='home'||v==='end')audio.pause();S.view=v;S.ask=false;draw(true)};
-const deal=()=>{S.slot=null;S.local=S.late=false;S.claims=[];S.who=S.cslot=S.thief=null;S.due=0;S.guess=1990;if(!S.deck.length)return go('end');S.song=S.deck.pop();S.heard=[...S.heard||[],S.song].slice(-2000);S.okf=S.oka=null;go('place')};
+// Auf Easy kein Lied, das nur 1 oder 2 Jahre neben einer Karte des Spielers liegt, solange es in der Nähe ein anderes gibt. Gleiches Jahr ist erlaubt, das passt auf beiden Seiten
+const draw1=()=>{const D=S.deck;if(S.level==='easy'&&S.mode!=='exact'){const ys=me().cards.map(year);for(let i=D.length-1;i>=((S.later||[]).find(x=>D.length>x)||0)&&i>D.length-31;i--)if(ys.every(y=>{const g=Math.abs(y-DECK[D[i]].y);return !g||g>2}))return D.splice(i,1)[0]}return D.pop()};
+const deal=()=>{S.slot=null;S.local=S.late=false;S.claims=[];S.who=S.cslot=S.thief=null;S.due=0;S.guess=1990;if(!S.deck.length)return go('end');S.song=draw1();S.heard=[...S.heard||[],S.song].slice(-2000);S.okf=S.oka=null;go('place')};
 const fits=i=>{const cs=me().cards,y=DECK[S.song].y;return (i===0||year(cs[i-1])<=y)&&(i===cs.length||year(cs[i])>=y)};
 const reveal=late=>{S.due=0;if(late!==true&&S.slot!=null&&thieves().length){S.who=S.cslot=null;return go('claim')}resolve(late)};
 const resolve=late=>{const y=DECK[S.song].y;S.okf=S.oka=S.thief=null;S.late=late===true;
@@ -246,13 +248,16 @@ const begin=async()=>{if(busy)return;S.msg='';
  if(!S.cats.length||!units)return home('need');
  busy=true;if(S.cats.some(c=>!LIST[c])){S.msg='loading';draw()}
  try{await ensure(S.cats)}catch{return home('loaderr')}finally{busy=false}
- S.msg='';const lv=LEVELS[S.level],bad=new Set(REP.map(r=>r.k)),d=unique(shuffle(S.cats.flatMap(c=>LIST[c]).filter(k=>lv.includes(DECK[k].l)&&(!k.startsWith('screen:')||S.subs.includes(DECK[k].c))&&inDec(DECK[k].y)&&!bad.has(k))));
- if(d.length<units*4)return home('few');
+ S.msg='';const bad=new Set(REP.map(r=>r.k)),pick=lv=>shuffle(S.cats.flatMap(c=>LIST[c]).filter(k=>lv.includes(DECK[k].l)&&(!k.startsWith('screen:')||S.subs.includes(DECK[k].c))&&inDec(DECK[k].y)&&!bad.has(k))),d=unique(pick(LEVELS[S.level]));
+ // Kleine Auswahl auf Easy: Lieder der nächsten Stufe kommen nach allen leichten
+ const have=new Set(d),ws=new Set(d.map(work)),more=S.level==='easy'&&d.length<units*8?unique([...d,...pick([2])]).filter(k=>!have.has(k)&&!ws.has(work(k))&&ws.add(work(k))):[];
+ if(d.length+more.length<units*4)return home('few');
  // Zuletzt gehörte Werke und Lieder nach hinten, Kategorien gleichmäßig mischen. Jeder Film, jede Serie und jedes Spiel kommt erst wieder dran, wenn alle anderen durch sind
  const old=new Map;(S.heard||[]).forEach((k,i)=>{old.set(k,i+1);if(DECK[k])old.set(work(k),i+1)});const at=k=>old.get(k)||0;
  d.sort((a,b)=>at(work(b))-at(work(a))||at(b)-at(a));
  const nth=new Map,rounds=[];[...d].reverse().forEach(k=>{const w=work(k),n=nth.get(w)||0;nth.set(w,n+1);(rounds[n]=rounds[n]||[]).unshift(k)});
  const deck=[];for(const r of rounds){let P=S.cats.map(c=>r.filter(k=>k.startsWith(c+':')));while((P=P.filter(p=>p.length)).length)deck.unshift(P[Math.random()*P.length|0].pop())}
+ const rest=deck.length-(rounds[0]||[]).length;deck.splice(rest,0,...more);S.later=[rest+more.length,rest];
  disband();if(S.teams){spread();S.people=S.players;S.players=Array.from({length:S.tn},(_,i)=>({name:teamName(i)}))}
  S.players.forEach(fresh);clip={id:null,state:'load'};S.deck=deck;S.cur=0;deal()};
 const add=n=>S.players.push({name:n,cards:[],...S.teams?{tm:smallest()}:{}});
