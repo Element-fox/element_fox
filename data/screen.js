@@ -14,19 +14,23 @@ The Power of Love|Huey Lewis & The News|1985|Back to the Future|3116046|1985|fil
 Bella Ciao|Manu Pilas|2017|Money Heist|3220819551|2017|serie|1
 Beauty and the Beast|Céline Dion|1991|Beauty and the Beast|1016712|1991|disney|1
 Hedwig's Theme|John Williams|2001|Harry Potter and the Philosopher's Stone|661779|2001|film|1
+Love Is an Open Door|Kristen Bell|2013|Frozen|72371928|2013|disney|1
 What Was I Made For?|Billie Eilish|2023|Barbie|2366043655|2023|film|1
 Game of Thrones Main Title|Ramin Djawadi|2011|Game of Thrones|117729426|2011|serie|1
 Hakuna Matata|Nathan Lane|1994|The Lion King|24307621|1994|disney|1
 What I've Done|Linkin Park|2007|Transformers|676847|2007|film|1
 Under the Sea|Samuel E. Wright|1989|The Little Mermaid|145187392|1989|disney|1
+Christmas Is All Around|Billy Mack|2003|Love Actually|1540441292|2003|film|1
 Heathens|Twenty One Pilots|2016|Suicide Squad|126884459|2016|film|1
 Dance The Night|Dua Lipa|2023|Barbie|2299840635|2023|film|1
 Don't Cry for Me Argentina|Madonna|1978|Evita|2794568|1978|musical|1
+My Shot|Lin-Manuel Miranda|2015|Hamilton|107832272|2015|musical|1
 Let It Go|Idina Menzel|2013|Frozen|72371930|2013|film|1
 The Good, The Bad And The Ugly|Ennio Morricone|1966|The Good, the Bad and the Ugly|3089012|1966|film|1
 It Must Have Been Love|Roxette|1990|Pretty Woman|3098301|1990|film|1
 Life is a Highway|Rascal Flatts|2006|Cars|128948754|2006|film|1
 I Wan'na Be Like You (The Monkey Song)|Louis Prima|1967|The Jungle Book|130320340|1967|disney|1
+Red Right Hand|Nick Cave & The Bad Seeds|2013|Peaky Blinders|3782900242|1994|serie|1
 Stranger Things|Kyle Dixon & Michael Stein|2016|Stranger Things|130871168|2016|serie|1
 No Time To Die|Billie Eilish|2021|No Time to Die|877873612|2021|film|1
 Take My Breath Away|Berlin|1986|Top Gun|7675055|1986|film|1
@@ -47,16 +51,21 @@ We're All In This Together|High School Musical Cast|2006|High School Musical|424
 We Don't Talk About Bruno|Carolina Gaitán - La Gaita|2021|Encanto|1550821762|2021|film|1
 Nothing's Gonna Stop Us Now|Starship|1987|Mannequin|602137932|1987|film|1
 Footloose|Kenny Loggins|1984|Footloose|134012978|1984|film|1
+Tuyo (Narcos Theme)|Rodrigo Amarante|2015|Narcos|585426702|2015|serie|1
 Fly|Ludovico Einaudi|2011|The Intouchables|1386411742|2011|film|1
 I See Fire|Ed Sheeran|2013|The Hobbit: The Desolation of Smaug|647297732|2013|film|1
 Friend Like Me|Robin Williams|1992|Aladdin|120917660|1992|disney|1
 Flashdance... What a Feeling|Irene Cara|1983|Flashdance|62419007|1983|film|1
 All The Stars|Kendrick Lamar|2018|Black Panther|456965032|2018|film|1
+Misty Mountains|Richard Armitage|2012|The Hobbit: An Unexpected Journey|647248372|2012|film|1
 Theme From Jurassic Park|John Williams|1993|Jurassic Park|2296192|1993|film|1
 Holding Out for a Hero|Bonnie Tyler|1984|Footloose|911317852|1984|film|1
 Big Bang Theory Theme|Barenaked Ladies|2007|The Big Bang Theory|13805986|2007|serie|1
+Part of Your World|Jodi Benson|1989|The Little Mermaid|145187390|1989|disney|1
+Jack Sparrow|Hans Zimmer|2006|Pirates of the Caribbean: Dead Man's Chest|1762557427|2006|film|1
 Lose Yourself|Eminem|2002|8 Mile|1109731|2002|film|1
 Golden|HUNTR/X|2025|KPop Demon Hunters|3412534581|2025|film|1
+Show Yourself|Idina Menzel|2019|Frozen II|803932632|2019|disney|1
 Shallow|Lady Gaga, Bradley Cooper|2018|A Star Is Born|561856742|2018|film|1
 You'll Be In My Heart|Phil Collins|1999|Tarzan|561875132|1999|disney|1
 All Star|Smash Mouth|2001|Shrek|917717|2001|film|1
@@ -66,8 +75,10 @@ Help!|The Beatles|1965|Help!|116348610|1965|film|1
 Streets of Philadelphia|Bruce Springsteen|1993|Philadelphia|552942362|1993|film|1
 You Know My Name|Chris Cornell|2006|Casino Royale|584262412|2006|film|1
 Oh, Pretty Woman|Roy Orbison|1990|Pretty Woman|78033230|1990|film|1
+Forrest Gump Suite|Alan Silvestri|1994|Forrest Gump|17479922|1994|film|1
 Enemy|Imagine Dragons, JID|2021|Arcane|1535046792|2021|serie|1
 The Mandalorian|Ludwig Göransson|2019|The Mandalorian|798742662|2019|serie|1
+One Day More|"Les Misérables Original London Cast" Ensemble|1980|Les Misérables|1188163|1980|musical|1
 Concerning Hobbits|Howard Shore|2001|The Lord of the Rings: The Fellowship of the Ring|14628816|2001|film|1
 Soda Pop|Saja Boys|2025|KPop Demon Hunters|3531066331|2025|film|1
 Men In Black|Will Smith|1997|Men in Black|626417|1997|film|1
@@ -77,39 +88,63 @@ The Bare Necessities|Phil Harris|1967|The Jungle Book|130320338|1967|disney|1
 Born To Be Wild|Steppenwolf|1969|Easy Rider|540202122|1969|film|1
 You're Welcome|Dwayne Johnson|2016|Moana|136340814|2016|disney|1
 Danger Zone|Kenny Loggins|1986|Top Gun|7675051|1986|film|1
+I Dreamed A Dream|Patti LuPone|1980|Les Misérables|1188148|1980|musical|1
+Prince Ali|Robin Williams|1992|Aladdin|120917664|1992|disney|1
+Take A Look Around|Limp Bizkit|2000|Mission: Impossible 2|1143493|2000|film|1
+Son of Man|Phil Collins|1999|Tarzan|561875042|1999|disney|1
 a thousand years|Christina Perri|2011|The Twilight Saga: Breaking Dawn – Part 1|14499484|2011|film|1
+Married Life|Michael Giacchino|2009|Up|4232526|2009|disney|1
 Love Me Like You Do|Ellie Goulding|2015|Fifty Shades of Grey|111780476|2015|film|1
 The Best of Both Worlds|Hannah Montana|2006|Hannah Montana|13275871|2006|serie|1
 Kiss from a Rose|Seal|1995|Batman Forever|730428|1995|film|1
+Un Poco Loco|Anthony Gonzalez|2017|Coco|424600042|2017|disney|1
+Somewhere in My Memory|John Williams|1990|Home Alone|110148762|1990|film|1
+Cruella De Vil|Bill Lee|1961|One Hundred and One Dalmatians|119928454|1961|disney|1
 I Ain't Worried|OneRepublic|2022|Top Gun: Maverick|1764283667|2022|film|1
 The Hanging Tree|James Newton Howard|2014|The Hunger Games: Mockingjay – Part 1|90379179|2014|film|1
 Goldeneye|Tina Turner|1995|GoldenEye|3147390|1995|film|1
 CAN'T STOP THE FEELING!|Justin Timberlake|2016|Trolls|132635830|2016|film|1
 Eye of the Tiger|Survivor|1982|Rocky III|576431|1982|film|1
 Let The Sunshine In (Reprise)|The 5th Dimension|1967|Hair|13186216|1967|musical|1
+Popular|Kristin Chenoweth|2003|Wicked|2123747|2003|musical|1
 Glory of Love|Peter Cetera|1986|The Karate Kid Part II|2627636|1986|film|1
 Ghostbusters|Ray Parker Jr.|1984|Ghostbusters|969252|1984|film|1
+Into the West|Annie Lennox|2003|The Lord of the Rings: The Return of the King|678635|2003|film|1
 A Whole New World (Aladdin's Theme)|Peabo Bryson|1992|Aladdin|1030914|1992|disney|1
 How Deep Is Your Love|Bee Gees|1977|Saturday Night Fever|350027751|1977|film|1
 Iris|The Goo Goo Dolls|1998|City of Angels|4290138|1998|film|1
 Accidentally In Love|Counting Crows|2004|Shrek 2|145425722|2004|film|1
 I See the Light|Mandy Moore|2010|Tangled|7599985|2010|film|1
 You're the One That I Want|John Travolta, Olivia Newton-John|1978|Grease|781563062|1978|film|1
+Sweet Victory|David Glen Eisley|1999|SpongeBob SquarePants|627215412|1999|serie|1
 Una Mattina|Ludovico Einaudi|2011|The Intouchables|3856158791|2011|film|1
 She's Like the Wind|Patrick Swayze|1987|Dirty Dancing|13128241|1987|film|1
+Lux Aeterna|Clint Mansell|2000|Requiem for a Dream|5416678|2000|film|1
+Willkommen|Joel Grey|1966|Cabaret|729599322|1966|musical|1
 La Bamba|Los Lobos|1987|La Bamba|3819736|1987|film|1
+I Could Have Danced All Night|Julie Andrews|1956|My Fair Lady|853909|1956|musical|1
 Love Is All Around|Wet Wet Wet|1994|Four Weddings and a Funeral|2963317|1994|film|1
 A View to a Kill|Duran Duran|1985|A View to a Kill|3130429|1985|film|1
+I See You|Leona Lewis|2009|Avatar|4828165|2009|film|1
+A Dream Is a Wish Your Heart Makes|Ilene Woods|1950|Cinderella|101769819|1950|disney|1
 I Will Always Love You|Whitney Houston|1992|The Bodyguard|7675403|1992|film|1
 Burning Heart|Survivor|1985|Rocky IV|576423|1985|film|1
 The Greatest Show|Hugh Jackman|2017|The Greatest Showman|435175452|2017|film|1
+Lay All Your Love On Me|Dominic Cooper|2008|Mamma Mia!|1578995|2008|film|1
+Lovefool|The Cardigans|1996|Romeo + Juliet|910474|1996|film|1
+We Know The Way|Opetaia Foa'i|2016|Moana|136340810|2016|disney|1
+Theme From Shaft|Isaac Hayes|1971|Shaft|4639913|1971|film|1
 This Is Me|Keala Settle|2017|The Greatest Showman|435175512|2017|film|1
 Lady Marmalade|Christina Aguilera|2001|Moulin Rouge!|1750207697|2001|film|1
 I'm A Believer|Smash Mouth|2001|Shrek|1564993|2001|film|1
+Die Another Day|Madonna|2002|Die Another Day|783963|2002|film|1
 Who Wants to Live Forever|Queen|1986|Highlander|4091936761|1986|film|1
 Tokyo Drift (Fast & Furious)|Teriyaki Boyz|2006|The Fast and the Furious: Tokyo Drift|979002|2006|film|1
+Be Our Guest|Angela Lansbury|1991|Beauty and the Beast|7087380|1991|disney|1
+Way Back then|jung jaeil|2021|Squid Game|1744505937|2021|serie|1
 He's a Pirate|Klaus Badelt|2003|Pirates of the Caribbean: The Curse of the Black Pearl|24206451|2003|film|1
 Everybody Needs Somebody to Love|The Blues Brothers|1980|The Blues Brothers|13100386|1980|film|1
+All That Jazz|Chita Rivera|1975|Chicago|1047533|1975|musical|1
 Ev'rybody Wants to Be a Cat|Scatman Crothers|1970|The Aristocats|105413988|1970|disney|1
 Summer Nights|John Travolta|1978|Grease|781563042|1978|film|1
 I'm Just Ken|Ryan Gosling|2023|Barbie|2373296535|2023|film|1
@@ -122,35 +157,69 @@ Don't Worry Be Happy|Bobby McFerrin|1988|Cocktail|3127387|1988|film|1
 Raiders March|John Williams|1981|Raiders of the Lost Ark|518473892|1981|film|1
 When You Say Nothing At All|Ronan Keating|1999|Notting Hill|2461244|1999|film|1
 Conquest of Paradise|Vangelis|1992|1492: Conquest of Paradise|726810|1992|film|1
+Arabian Nights|Bruce Adler|1992|Aladdin|120917650|1992|disney|1
 I Believe I Can Fly|R. Kelly|1996|Space Jam|629335|1996|film|1
+Edelweiss|Theodore Bikel|1959|The Sound of Music|611296892|1959|musical|1
+The World Is Not Enough|Garbage|1999|The World Is Not Enough|1761526417|1999|film|1
 Mission: Impossible|Lalo Schifrin|1966|Mission: Impossible|876476|1966|serie|1
 Hey Beautiful|The Solids|2005|How I Met Your Mother|923204312|2005|serie|1
+Blade Runner (End Titles)|Vangelis|1982|Blade Runner|691115|1982|film|1
 Heigh-Ho|The Dwarf Chorus|1937|Snow White and the Seven Dwarfs|528341981|1937|disney|1
+My Favorite Things|Mary Martin|1959|The Sound of Music|822659612|1959|musical|1
 Crockett's Theme|Jan Hammer|1984|Miami Vice|508094712|1984|serie|1
 Back To The Future: Back To The Future|Alan Silvestri|1985|Back to the Future|119871328|1985|film|1
+Remember Me (Dúo)|Miguel|2017|Coco|430264312|2017|disney|1
 Can't Fight The Moonlight|LeAnn Rimes|2000|Coyote Ugly|75779409|2000|film|1
+When You Wish Upon a Star|Cliff Edwards|1940|Pinocchio|677778432|1940|disney|1
 Unchained Melody|The Righteous Brothers|1990|Ghost|468253402|1990|film|1
 Kokomo|The Beach Boys|1988|Cocktail|3091987|1988|film|1
 This Is Halloween|The Citizens of Halloween|1993|The Nightmare Before Christmas|2466001145|1993|disney|1
 Batman Theme|Neal Hefti & his Orchestra and Chorus|1966|Batman|2661713|1966|serie|1
 Peaches|Jack Black|2023|The Super Mario Bros. Movie|2208355417|2023|film|1
 Once Upon a Time in The West (Main Theme)|Ennio Morricone|1968|Once Upon a Time in the West|75643473|1968|film|1
+Go the Distance|Michael Bolton|1997|Hercules|70856771|1997|disney|1
 Misirlou|Dick Dale|1994|Pulp Fiction|1582164192|1994|film|1
 9 to 5|Dolly Parton|1980|9 to 5|992937|1980|film|1
 Now We Are Free|Hans Zimmer|2000|Gladiator|3507921871|2000|film|1
+The Living Daylights|a-ha|1987|The Living Daylights|4094807|1987|film|1
 Tubular Bells (Pt. I)|Mike Oldfield|1973|The Exorcist|99930576|1973|film|1
 Superstar|Murray Head|1971|Jesus Christ Superstar|1490342242|1971|musical|1
+Futurama Main Theme|Christopher Tyng|1999|Futurama|913656212|1999|serie|1
 Call Me|Blondie|1980|American Gigolo|3121749|1980|film|1
+The Climb|Miley Cyrus|2009|Hannah Montana: The Movie|3068073|2009|disney|1
 James Bond Theme|John Barry Orchestra|1962|Dr. No|3200573|1962|film|1
 The Avengers|Alan Silvestri|2012|The Avengers|17840804|2012|film|1
 Fame|Irene Cara|1980|Fame|647797132|1980|film|1
+Tomorrow Never Dies|Sheryl Crow|1997|Tomorrow Never Dies|13659976|1997|film|1
+From Russia with Love|Matt Monro|1963|From Russia with Love|3110896|1963|film|1
+Twin Peaks Theme|Angelo Badalamenti|1990|Twin Peaks|401894872|1990|serie|1
+Colors of the Wind|Judy Kuhn|1995|Pocahontas|122832120|1995|film|1
+Love and Marriage|Frank Sinatra|1987|Married... with Children|97327612|1955|serie|1
+Bella Notte|George Givot|1955|Lady and the Tramp|24473241|1955|film|1
+A Hard Day's Night|The Beatles|1964|A Hard Day's Night|116348602|1964|film|1
+Once Upon a Dream|Mary Costa|1959|Sleeping Beauty|13796248|1959|film|1
+Cabaret|Jill Haworth|1966|Cabaret|71888736|1966|musical|1
 Mrs. Robinson|Simon & Garfunkel|1967|The Graduate|624783|1967|film|1
+If I Were a Rich Man|Zero Mostel|1964|Fiddler on the Roof|15433481|1964|musical|1
+Kiss the Girl|Samuel E. Wright|1989|The Little Mermaid|1761528767|1989|disney|1
+Happy Days|Pratt & McClain|1974|Happy Days|758527|1974|serie|1
+Main Title (I Had A Farm In Africa)|John Barry|1985|Out of Africa|60725001|1985|film|1
+If I Didn't Have You|Billy Crystal|2001|Monsters, Inc.|128946464|2001|disney|1
+Woke Up This Morning|Alabama 3|1999|The Sopranos|1763184957|1997|serie|1
+You Only Live Twice|Nancy Sinatra|1967|You Only Live Twice|796294472|1967|film|1
+Captain Future (Main Theme)|Christian Bruhn|1978|Captain Future|91230610|1978|serie|1
+Licence To Kill|Gladys Knight|1989|Licence to Kill|2434771|1989|film|1
+Main Title|Maurice Jarre|1962|Lawrence of Arabia|2095901847|1962|film|1
+Das Lied der Schlümpfe|Vader Abraham|1981|Die Schlümpfe|526614342|1981|serie|1
 Soul Bossa Nova|Quincy Jones|1997|Austin Powers|2507005|1997|serie|1
 Flash|Queen|1980|Flash Gordon|4092336171|1980|film|1
+What's This?|Danny Elfman|1993|The Nightmare Before Christmas|2466001205|1993|disney|1
 Greased Lightnin'|John Travolta|1978|Grease|781563102|1978|film|1
 Nobody Does It Better|Carly Simon|1977|The Spy Who Loved Me|3169698|1977|film|1
+A Spoonful of Sugar|Julie Andrews|1964|Mary Poppins|677778572|1964|disney|1
 I Don't Want to Miss a Thing|Aerosmith|1998|Armageddon|70631608|1998|film|1
 Hello, Dolly!|Louis Armstrong|1964|Hello, Dolly!|942213762|1964|musical|1
+The Music Of The Night|Michael Crawford|1986|The Phantom of the Opera|3786454682|1986|musical|1
 Goldfinger|Shirley Bassey|1964|Goldfinger|3276735|1964|film|1
 Main Title|John Williams|1975|Jaws|8146534|1975|film|1
 Over The Rainbow|Judy Garland|1939|The Wizard of Oz|647350552|1939|film|1
@@ -163,6 +232,7 @@ Axel F|Harold Faltermeyer|1984|Beverly Hills Cop|80538212|1984|film|1
 Do-Re-Mi|Julie Andrews|1965|The Sound of Music|1217249432|1965|film|1
 The Imperial March (Darth Vader's Theme)|John Williams|1980|The Empire Strikes Back|493842012|1980|film|1
 Supercalifragilisticexpialidocious|Julie Andrews|1964|Mary Poppins|1383448422|1964|disney|1
+Starlight Express|Andrew Lloyd Webber|1984|Starlight Express|3024705361|1984|musical|1
 (I've Had) The Time of My Life|Bill Medley, Jennifer Warnes|1987|Dirty Dancing|93592720|1987|film|1
 Memory|Elaine Paige|1981|Cats|69534917|1981|musical|1
 Lara's Theme|Maurice Jarre|1965|Doctor Zhivago|647479502|1965|film|1
@@ -170,10 +240,13 @@ Singin' In The Rain|Gene Kelly|1952|Singin' in the Rain|3991703|1952|film|1
 Moon River|Henry Mancini|1961|Breakfast at Tiffany's|13212405|1961|film|1
 Aquarius|Ronnie Dyson|1967|Hair|82292116|1967|musical|1
 The Pink Panther Theme|Henry Mancini & His Orchestra|1963|The Pink Panther|13163276|1963|film|1
+Ich gehör nur mir|Pia Douwes|1992|Elisabeth|452930062|1992|musical|1
 Live and Let Die|Wings|1973|Live and Let Die|602434952|1973|film|1
 Up Where We Belong|Joe Cocker|1982|An Officer and a Gentleman|906585|1982|film|1
+Tomorrow|Andrea McArdle|1977|Annie|853685|1977|musical|1
 Steve's Lava Chicken|Jack Black|2025|A Minecraft Movie|3327811341|2025|film|1
 The Godfather Waltz|Nino Rota|1972|The Godfather|3040776|1972|film|1
+It's The Hard-Knock Life|Andrea McArdle|1977|Annie|88611361|1977|musical|1
 (Everything I Do) I Do It for You|Bryan Adams|1991|Robin Hood: Prince of Thieves|457273802|1991|film|1
 Theme from Magnum, P. I.|Mike Post|1980|Magnum, P.I.|756660|1980|serie|1
 Heidi (Titellied, Main Song)|Gitti|1974|Heidi, Girl of the Alps|51726891|1974|serie|1
@@ -189,11 +262,15 @@ Colonel Bogey March|Mitch Miller & His Orchestra|1957|The Bridge on the River Kw
 Jailhouse Rock|Elvis Presley|1957|Jailhouse Rock|1045565||film|1
 The Murder|Bernard Herrmann|1960|Psycho|123818686||film|1
 The Magnificent Seven|Elmer Bernstein|1960|The Magnificent Seven|132199902||film|1
+America|Rita Moreno|1961|West Side Story|1035374||film|1
 Winnetou-Melodie|Martin Böttcher|1963|Winnetou|689548||film|1
 Zorba's Dance|Mikis Theodorakis|1964|Zorba the Greek|15935606||film|1
+A Fistful of Dollars|Ennio Morricone|1964|A Fistful of Dollars|135875786||film|1
 The Addams Family|Vic Mizzy and His Orchestra and Chorus|1964|The Addams Family|7526273||serie|1
 What's New Pussycat|Tom Jones|1965|What's New Pussycat?|417352072||film|1
+Raumpatrouille|Peter Thomas Sound Orchester|1966|Raumpatrouille|4829209||serie|1
 Also sprach Zarathustra|Berliner Philharmoniker|1968|2001: A Space Odyssey|66644254||film|1
+Scooby Doo, Where Are You|The Shake Ups|1969|Scooby-Doo, Where Are You!|684022482||serie|1
 Hej, Pippi Langstrumpf|Pippi Langstrumpf|1969|Pippi Langstrumpf|5048482||serie|1
 Where Do I Begin|Andy Williams|1970|Love Story|2464734||film|1
 Trinity|Annibale|1970|They Call Me Trinity|7992203||film|1
@@ -202,11 +279,15 @@ The Persuaders|John Barry|1971|The Persuaders!|4223753542||serie|1
 Dueling Banjos|Eric Weissberg|1972|Deliverance|724941||film|1
 Küss mich, halt mich, lieb mich|Ella Endlich|1973|Drei Haselnüsse für Aschenbrödel|3051549201||film|1
 Dune Buggy|Oliver Onions|1974|Watch Out, We're Mad|61554144||film|1
+Derrick|Orchester Les Humphries|1974|Derrick|766692||serie|1
 The Muppet Show Theme|The Muppets|1976|The Muppet Show|14457219||serie|1
 Sandokan|Oliver Onions|1976|Sandokan|3772036142||serie|1
 New York, New York|Liza Minnelli|1977|New York, New York|3169773||film|1
+The Love Boat|Jack Jones|1977|The Love Boat|3065628041||serie|1
 Always Look on the Bright Side of Life|Monty Python|1979|Monty Python's Life of Brian|1761084577||film|1
+Moonraker|Shirley Bassey|1979|Moonraker|5533432||film|1
 Löwenzahn|Matthias Raue|1980|Löwenzahn|5048486||serie|1
+Chi Mai|Ennio Morricone|1981|The Professional|836537392||film|1
 Knight Rider|Stu Phillips|1982|Knight Rider|3836544621||serie|1
 Your Eyes|Vladimir Cosma|1982|La Boum 2|93113972||film|1
 The Last Unicorn|America|1982|The Last Unicorn|729597972||film|1
@@ -224,10 +305,20 @@ The X-Files|Mark Snow|1993|The X-Files|3910006||serie|1
 Go Go Power Rangers|Power Rangers|1993|Mighty Morphin Power Rangers|2352147475||serie|1
 Teletubbies Say Eh-Oh|Teletubbies|1997|Teletubbies|105090542||serie|1
 La vita è bella|Nicola Piovani|1997|Life Is Beautiful|11554108||film|1
+Buffy the Vampire Slayer|Geek Music|1997|Buffy the Vampire Slayer|509476412||serie|1
+Duel of the Fates|John Williams|1999|Star Wars: Episode I – The Phantom Menace|493895402||film|1
 Can We Fix It?|Bob The Builder|2000|Bob the Builder|952358072||serie|1
+Here We Go|Moonbaby|2001|Totally Spies!|2683029722||serie|1
+Two and a Half Men|Grant Geissman|2003|Two and a Half Men|10884235||serie|1
+Desperate Housewives|Danny Elfman|2004|Desperate Housewives|4242620||serie|1
 Hello Zepp|Charlie Clouser|2004|Saw|426966262||film|1
+Vois sur ton chemin|Bruno Coulais|2004|Les Choristes|2170355777||film|1
 Space Taxi|Stefan Raab|2004|(T)Raumschiff Surprise|4123701341||film|1
+Prison Break|Ramin Djawadi|2005|Prison Break|936579482||serie|1
+The Office|The Office Band|2005|The Office|11967189||serie|1
 I Like to Move It|Madagascar 5|2005|Madagascar|60376451||film|1
+I Don't Wanna Live Forever|ZAYN|2017|Fifty Shades Darker|141827605||film|1
+Toss a Coin to Your Witcher|Sonya Belousova|2019|The Witcher|854475212||serie|1
 Superman March|John Williams|1978|Superman|3579839||film|1
 Dallas Theme|TV Theme Kings|1978|Dallas|561723902||serie|1
 Alf Theme|TV Theme Kings|1986|ALF|510931222||serie|1
@@ -245,26 +336,22 @@ Shape Of My Heart|Sting|1994|Léon: The Professional|530979521|1994|film|2
 Be Prepared|Jeremy Irons|1994|The Lion King|24307591|1994|disney|2
 Dos Oruguitas|Sebastián Yatra|2021|Encanto|1550795132|2021|disney|2
 I Just Can't Wait to Be King|Jason Weaver|1994|The Lion King|24307581|1994|disney|2
-Love Is an Open Door|Kristen Bell|2013|Frozen|72371928|2013|disney|2
 Speechless (Full)|Naomi Scott|2019|Aladdin|682608642|2019|disney|2
 Supermassive Black Hole|Muse|2008|Twilight|3590186|2008|film|2
 Wait for It|Leslie Odom Jr.|2015|Hamilton|107832292|2015|musical|2
 Say My Name|Alex Brightman|2018|Beetlejuice|690340062|2018|musical|2
-Christmas Is All Around|Billy Mack|2003|Love Actually|1540441292|2003|film|2
 For the First Time in Forever|Kristen Bell|2013|Frozen|72371927|2013|disney|2
 Satisfied|Renee Elise Goldsberry|2015|Hamilton|107832288|2015|musical|2
 You'll Be Back|Jonathan Groff|2015|Hamilton|107832280|2015|musical|2
 The Way I Are|Timbaland|2007|Gossip Girl|4685514|2007|serie|2
 Wake Up|Rage Against the Machine|1999|The Matrix|15177271|1999|film|2
 Alexander Hamilton|Leslie Odom Jr.|2015|Hamilton|107832268|2015|musical|2
-My Shot|Lin-Manuel Miranda|2015|Hamilton|107832272|2015|musical|2
 The Family Madrigal|Stephanie Beatriz|2021|Encanto|1550821732|2021|disney|2
 The Schuyler Sisters|Renee Elise Goldsberry|2015|Hamilton|107832276|2015|musical|2
 You Could Be Mine|Guns N' Roses|1991|Terminator 2: Judgment Day|505510312|1991|film|2
 The Room Where It Happens|Leslie Odom Jr.|2015|Hamilton|107832322|2015|musical|2
 Never Say Never|The Fray|2009|The Vampire Diaries|2889765|2009|serie|2
 In Summer|Josh Gad|2013|Frozen|72371935|2013|disney|2
-Red Right Hand|Nick Cave & The Bad Seeds|2013|Peaky Blinders|3782900242|1994|serie|2
 Summertime|Ella Fitzgerald|1935|Porgy and Bess|540203402|1935|musical|2
 Burn|Phillipa Soo|2015|Hamilton|107832342|2015|musical|2
 One Of The Girls|The Weeknd|2023|The Idol|2338371075|2023|serie|2
@@ -284,19 +371,12 @@ Dead Mom|Sophia Anne Caruso|2018|Beetlejuice|690340012|2018|musical|2
 Ways to Be Wicked|Dove Cameron|2017|Descendants 2|383803921|2017|disney|2
 When Will My Life Begin?|Mandy Moore|2010|Tangled|7599979|2010|disney|2
 Poor Unfortunate Souls|Pat Carroll|1989|The Little Mermaid|145187396|1989|disney|2
-Tuyo (Narcos Theme)|Rodrigo Amarante|2015|Narcos|585426702|2015|serie|2
-Misty Mountains|Richard Armitage|2012|The Hobbit: An Unexpected Journey|647248372|2012|film|2
 Don't Lose Ur Head|Six|2017|Six|685308342|2017|musical|2
-Part of Your World|Jodi Benson|1989|The Little Mermaid|145187390|1989|disney|2
-Jack Sparrow|Hans Zimmer|2006|Pirates of the Caribbean: Dead Man's Chest|1762557427|2006|film|2
-Show Yourself|Idina Menzel|2019|Frozen II|803932632|2019|disney|2
 Ex-Wives|SIX|2017|Six|685308322|2018|musical|2
 One Night in Bangkok|Murray Head|1986|Chess|120075176|1984|musical|2
 All You Wanna Do|Six|2017|Six|685308382|2017|musical|2
 Am I Dreaming|Metro Boomin|2023|Spider-Man: Across the Spider-Verse|2309928755|2023|film|2
 Sh-Boom|The Chords|2006|Cars|3613362|2006|disney|2
-Forrest Gump Suite|Alan Silvestri|1994|Forrest Gump|17479922|1994|film|2
-One Day More|"Les Misérables Original London Cast" Ensemble|1980|Les Misérables|1188163|1980|musical|2
 Mount Everest|Labrinth|2019|Euphoria|811124682|2019|serie|2
 Possibility|Lykke Li|2009|The Twilight Saga: New Moon|2034158497|2009|film|2
 I Am The Doctor|Murray Gold|1963|Doctor Who|3507478351|1963|serie|2
@@ -311,30 +391,22 @@ Bang Bang|Nancy Sinatra|2003|Kill Bill: Volume 1|1110233612|2003|film|2
 Zoo|Shakira|2025|Zootopia 2|3720526402|2025|disney|2
 Heart of Stone|Six|2017|Six|685308352|2017|musical|2
 Work This Out|High School Musical Cast|2007|High School Musical 2|3058863|2007|disney|2
-I Dreamed A Dream|Patti LuPone|1980|Les Misérables|1188148|1980|musical|2
-Prince Ali|Robin Williams|1992|Aladdin|120917664|1992|disney|2
 Lift Me Up|Rihanna|2022|Black Panther: Wakanda Forever|1988270837|2022|film|2
 Secret|The Pierces|2010|Pretty Little Liars|11007001|2010|serie|2
 Stick to the Status Quo|High School Musical Cast|2006|High School Musical|4242710|2006|disney|2
-Take A Look Around|Limp Bizkit|2000|Mission: Impossible 2|1143493|2000|film|2
-Son of Man|Phil Collins|1999|Tarzan|561875042|1999|disney|2
 How Does A Moment Last Forever|Céline Dion|2017|Beauty and the Beast|144130192|2017|disney|2
 Don't Rain On My Parade|Barbra Streisand|1964|Funny Girl|855392|1964|musical|2
 Almost There|Anika Noni Rose|2009|The Princess and the Frog|534375642|2009|disney|2
 Django|Luis Bacalov|2012|Django Unchained|62953943|2012|film|2
 Bluey Theme Tune (Instrument Parade)|Bluey|2018|Bluey|1136190992|2018|serie|2
-Married Life|Michael Giacchino|2009|Up|4232526|2009|disney|2
 On My Own|Frances Ruffelle|1980|Les Misérables|1188164|1980|musical|2
 For a Few Dollars More (Main Theme)|Ennio Morricone|1965|For a Few Dollars More|55131501|1965|film|2
-Un Poco Loco|Anthony Gonzalez|2017|Coco|424600042|2017|disney|2
 Stand By Me|Ben E. King|1986|Stand by Me|136710424|1986|film|2
 The Whole "Being Dead" Thing|Alex Brightman|2018|Beetlejuice|690339982|2018|musical|2
-Somewhere in My Memory|John Williams|1990|Home Alone|110148762|1990|film|2
 Waving Through A Window|Ben Platt|2015|Dear Evan Hansen|576950712|2015|musical|2
 So Much Better|Laura Bell Bundy|2007|Legally Blonde|393556992|2007|musical|2
 Wild World|Yusuf / Cat Stevens|2007|Skins|1157032812|2007|serie|2
 Play My Music|Jonas Brothers|2008|Camp Rock|24394191|2008|disney|2
-Cruella De Vil|Bill Lee|1961|One Hundred and One Dalmatians|119928454|1961|disney|2
 Nobody Like U|4*TOWN (From Disney and Pixar’s Turning Red)|2022|Turning Red|1675161847|2022|disney|2
 For The Love Of A Princess|James Horner|1995|Braveheart|65442214|1995|film|2
 Where You Are|Christopher Jackson|2016|Moana|136340806|2016|disney|2
@@ -342,13 +414,11 @@ Society|Eddie Vedder|2007|Into the Wild|407643972|2007|film|2
 If Only|Dove Cameron|2015|Descendants|103804608|2015|disney|2
 Long Long Time|Linda Ronstadt|2023|The Last of Us|3534372|2023|serie|2
 I Won't Say (I'm In Love)|Susan Egan|1997|Hercules|531228911|1997|disney|2
-Popular|Kristin Chenoweth|2003|Wicked|2123747|2003|musical|2
 New Divide|Linkin Park|2009|Transformers: Revenge of the Fallen|3824710|2009|film|2
 Strange Things|Randy Newman|1995|Toy Story|6813639|1995|disney|2
 Lost in the Woods|Jonathan Groff|2019|Frozen II|803932622|2019|disney|2
 What Is This Feeling?|Kristin Chenoweth|2003|Wicked|2123744|2003|musical|2
 Boom Clap|Charli xcx|2014|The Fault in Our Stars|79590714|2014|film|2
-Into the West|Annie Lennox|2003|The Lord of the Rings: The Return of the King|678635|2003|film|2
 Sincerely, Me|Mike Faist|2015|Dear Evan Hansen|141338431|2015|musical|2
 One Day|Hans Zimmer|2007|Pirates of the Caribbean: At World's End|4234134|2007|disney|2
 New Slang|The Shins|2004|Garden State|1137208172|2004|film|2
@@ -357,29 +427,18 @@ Loser Like Me|Glee Cast|2009|Glee|15041943|2009|serie|2
 For Good|Kristin Chenoweth|2003|Wicked|2123758|2003|musical|2
 So This Is Love|Ilene Woods|1950|Cinderella|13796253|1950|disney|2
 Bitter Sweet Symphony|The Verve|1999|Cruel Intentions|398570642|1999|film|2
-Sweet Victory|David Glen Eisley|1999|SpongeBob SquarePants|627215412|1999|serie|2
 Just Around the Riverbend|Judy Kuhn|1995|Pocahontas|122832110|1995|disney|2
 Le temps des cathédrales|Bruno Pelletier|1998|Notre-Dame de Paris|226740|1998|musical|2
-Lux Aeterna|Clint Mansell|2000|Requiem for a Dream|5416678|2000|film|2
-Willkommen|Joel Grey|1966|Cabaret|729599322|1966|musical|2
 Paul's Dream|Hans Zimmer|2021|Dune|1458338372|2021|film|2
 Bring Him Home|Colm Wilkinson|1980|Les Misérables|1188168|1980|musical|2
-I Could Have Danced All Night|Julie Andrews|1956|My Fair Lady|853909|1956|musical|2
 Stars|Roger Allam|1980|Les Misérables|1188156|1980|musical|2
 Succession|Nicholas Britell|2018|Succession|890421312|2018|serie|2
 Rotten to the Core|Dove Cameron|2015|Descendants|103804602|2015|disney|2
-I See You|Leona Lewis|2009|Avatar|4828165|2009|film|2
-A Dream Is a Wish Your Heart Makes|Ilene Woods|1950|Cinderella|101769819|1950|disney|2
 Wouldn't It Be Loverly|Julie Andrews|1956|My Fair Lady|853912|1956|musical|2
 Can’t Catch Me Now|Olivia Rodrigo|2023|The Hunger Games: The Ballad of Songbirds & Snakes|2523359991|2023|film|2
 Will You Be There|Michael Jackson|1993|Free Willy|15593569|1993|film|2
 I Don't Want to Wait|Paula Cole|1998|Dawson's Creek|3667834|1998|serie|2
-Lay All Your Love On Me|Dominic Cooper|2008|Mamma Mia!|1578995|2008|film|2
-Lovefool|The Cardigans|1996|Romeo + Juliet|910474|1996|film|2
-We Know The Way|Opetaia Foa'i|2016|Moana|136340810|2016|disney|2
-Theme From Shaft|Isaac Hayes|1971|Shaft|4639913|1971|film|2
 Everybody's Talkin'|Harry Nilsson|1969|Midnight Cowboy|417842972|1969|film|2
-Die Another Day|Madonna|2002|Die Another Day|783963|2002|film|2
 And I Am Telling You I'm Not Going|Jennifer Holliday|1981|Dreamgirls|1110776|1981|musical|2
 Once Upon a Dream|Lana Del Rey|2014|Maleficent|74461781|2014|film|2
 Electricity|Elton John|2005|Billy Elliot|1999271107|2005|musical|2
@@ -389,10 +448,8 @@ Blood Theme|Daniel Licht|2006|Dexter|1101417492|2006|serie|2
 Where You Lead|Carole King|2000|Gilmore Girls|119819712|2000|serie|2
 Baby Mine|Betty Noyes|1941|Dumbo|83874765|1941|disney|2
 Shiny|Jemaine Clement|2016|Moana|136340816|2016|disney|2
-Be Our Guest|Angela Lansbury|1991|Beauty and the Beast|7087380|1991|disney|2
 Razzle Dazzle|James Naughton|1975|Chicago|970498|1975|musical|2
 All Is Found|Evan Rachel Wood|2019|Frozen II|803932572|2019|film|2
-Way Back then|jung jaeil|2021|Squid Game|1744505937|2021|serie|2
 You've Got Time|Regina Spektor|2013|Orange Is the New Black|68529043|2013|serie|2
 All I Ask of You (Reprise)|Sarah Brightman|1986|The Phantom of the Opera|3582507981|1986|musical|2
 On the Street Where You Live|John Michael King|1956|My Fair Lady|850990|1956|musical|2
@@ -401,7 +458,6 @@ Oo-De-Lally|Roger Miller|1973|Robin Hood|390562821|1973|disney|2
 Get Me to the Church on Time|Stanley Holloway|1956|My Fair Lady|850988|1956|musical|2
 Reflection|Christina Aguilera|2020|Mulan|1061381302|2020|film|2
 Greenback Boogie|Ima Robot|2011|Suits|3157780971|2011|serie|2
-All That Jazz|Chita Rivera|1975|Chicago|1047533|1975|musical|2
 Friends on the Other Side|Keith David|2009|The Princess and the Frog|534375652|2009|disney|2
 Ain't No Love In Oklahoma|Luke Combs|2024|Twisters|2786135332|2024|film|2
 I Don't Know How To Love Him|Yvonne Elliman|1971|Jesus Christ Superstar|542469402|1971|musical|2
@@ -434,19 +490,15 @@ Why We Build the Wall|Patrick Page|2016|Hadestown|717413542|2016|musical|2
 Hello!|Andrew Rannells|2011|The Book of Mormon|393557142|2011|musical|2
 I Know Him So Well|Elaine Paige|1986|Chess|89977361|1986|musical|2
 You Sexy Thing|Hot Chocolate|1997|The Full Monty|3851861|1997|film|2
-Arabian Nights|Bruce Adler|1992|Aladdin|120917650|1992|disney|2
 The Heart Asks Pleasure First|Michael Nyman|1993|The Piano|3358366|1993|film|2
 Bathroom Dance|Hildur Guðnadóttir|2019|Joker|767121772|2019|film|2
 Vuelie|Christophe Beck|2013|Frozen|72427149|2013|disney|2
-Edelweiss|Theodore Bikel|1959|The Sound of Music|611296892|1959|musical|2
 This Life|Curtis Stigers|2008|Sons of Anarchy|923212342|2008|serie|2
 When Can I See You Again?|Owl City|2012|Wreck-It Ralph|61289638|2012|film|2
 Love|Nancy Adams|1973|Robin Hood|390563001|1973|disney|2
 Colonel Hathi's March (The Elephant Song)|J. Pat O'Malley|1967|The Jungle Book|130320336|1967|disney|2
 Superfly|Curtis Mayfield|1972|Super Fly|74658385|1972|film|2
-The World Is Not Enough|Garbage|1999|The World Is Not Enough|1761526417|1999|film|2
 He's A Tramp|Peggy Lee|1955|Lady and the Tramp|928316922|1955|disney|2
-Blade Runner (End Titles)|Vangelis|1982|Blade Runner|691115|1982|film|2
 Day-O (The Banana Boat Song) (Act 1 Finale)|Leslie Kritzer|2018|Beetlejuice|690340072|2018|musical|2
 Why so Serious?|Hans Zimmer|2008|The Dark Knight|904628|2008|film|2
 Two Worlds|Phil Collins|1999|Tarzan|561875002|1999|disney|2
@@ -458,7 +510,6 @@ Falling Slowly|Glen Hansard|2007|Once|15439785|2007|film|2
 The Ballad of the Witches' Road|Kathryn Hahn|2024|Agatha All Along|2997870971|2024|serie|2
 The Grid|Daft Punk|2010|Tron: Legacy|1173629822|2010|disney|2
 Rebecca|Susan Rigvava-Dumas|2006|Rebecca|453214342|2006|musical|2
-My Favorite Things|Mary Martin|1959|The Sound of Music|822659612|1959|musical|2
 Down in New Orleans|Dr. John|2009|The Princess and the Frog|534375632|2009|disney|2
 The Worst Pies in London|Angela Lansbury|1979|Sweeney Todd: The Demon Barber of Fleet Street|119732842|1979|musical|2
 Non-Stop|Leslie Odom Jr.|2015|Hamilton|107832312|2015|musical|2
@@ -466,14 +517,11 @@ The Siamese Cat Song/What's Going on Down There|Peggy Lee|1955|Lady and the Tram
 Renaissance|Cristobal Tapia de Veer|2021|The White Lotus|2030184287|2021|serie|2
 Les Poissons|René Auberjonois|1989|The Little Mermaid|145187398|1989|disney|2
 Another Way to Die|Jack White|2008|Quantum of Solace|2466273|2008|film|2
-Remember Me (Dúo)|Miguel|2017|Coco|430264312|2017|disney|2
 St. Elmos Fire (Man in Motion)|John Parr|1985|St. Elmo's Fire|6410074|1985|film|2
 Bad Things|Jace Everett|2008|True Blood|71324168|2005|serie|2
 I Believe|Andrew Rannells|2011|The Book of Mormon|393557252|2011|musical|2
-When You Wish Upon a Star|Cliff Edwards|1940|Pinocchio|677778432|1940|disney|2
 If I Had a Heart|Fever Ray|2013|Vikings|1855670247|2013|serie|2
 The Game Has Changed|Daft Punk|2010|Tron: Legacy|1173629902|2010|disney|2
-Go the Distance|Michael Bolton|1997|Hercules|70856771|1997|disney|2
 The Glory Days|Michael Giacchino|2004|The Incredibles|24185241|2004|disney|2
 Whistle While You Work|Adriana Caselotti|1937|Snow White and the Seven Dwarfs|528341971|1937|disney|2
 Good Morning Starshine|Oliver|1967|Hair|984761222|1967|musical|2
@@ -483,7 +531,6 @@ Touch The Sky|Julie Fowlis|2012|Brave|35087811|2012|disney|2
 The Incredits|Michael Giacchino|2004|The Incredibles|24185421|2004|disney|2
 Build Me Up Buttercup|The Foundations|1998|There's Something About Mary|3813135572|1998|film|2
 Heaven On Their Minds|Murray Head|1971|Jesus Christ Superstar|1490342042|1971|musical|2
-The Living Daylights|a-ha|1987|The Living Daylights|4094807|1987|film|2
 Down to Earth|Peter Gabriel|2008|WALL-E|602440142|2008|disney|2
 Climb Ev'ry Mountain|Patricia Neway|1959|The Sound of Music|822659812|1959|musical|2
 I Can See Clearly Now|Jimmy Cliff|1993|Cool Runnings|830196|1993|disney|2
@@ -491,11 +538,9 @@ Jump in the Line|Harry Belafonte|1988|Beetlejuice|959903|1988|film|2
 The Batman|Michael Giacchino|2022|The Batman|1676658747|2022|film|2
 Whistle Stop|Roger Miller|1973|Robin Hood|677778622|1973|disney|2
 Dumbledore's Farewell|Nicholas Hooper|2009|Harry Potter and the Half-Blood Prince|647298102|2009|film|2
-Futurama Main Theme|Christopher Tyng|1999|Futurama|913656212|1999|serie|2
 Summer 78 (1)|Yann Tiersen|2003|Good Bye, Lenin!|3090542|2003|film|2
 Gethsemane (I Only Want To Say)|Ian Gillan|1971|Jesus Christ Superstar|1490342162|1971|musical|2
 I'm Still Here (Jim's Theme)|John Rzeznik|2002|Treasure Planet|1762551507|2002|film|2
-The Climb|Miley Cyrus|2009|Hannah Montana: The Movie|3068073|2009|disney|2
 Rubber Duckie|Ernie|1969|Sesame Street|525166392|1969|serie|2
 As If We Never Said Goodbye|Glenn Close|1993|Sunset Boulevard|3606018502|1993|musical|2
 True To Your Heart|98º|1998|Mulan|1377537532|1998|disney|2
@@ -507,73 +552,46 @@ Scales and Arpeggios|Liz English|1970|The Aristocats|105413952|1970|disney|2
 Any Dream Will Do|Jason Donovan|1968|Joseph and the Amazing Technicolor Dreamcoat|3582491671|1968|musical|2
 Raindrops Keep Fallin' On My Head|B. J. Thomas|1969|Butch Cassidy and the Sundance Kid|108312866|1969|film|2
 I Am A Man Of Constant Sorrow|The Soggy Bottom Boys|2000|O Brother, Where Art Thou?|529928521|2000|film|2
-Tomorrow Never Dies|Sheryl Crow|1997|Tomorrow Never Dies|13659976|1997|film|2
-From Russia with Love|Matt Monro|1963|From Russia with Love|3110896|1963|film|2
 I Think I Love You|The Partridge Family|1970|The Partridge Family|13188360|1970|serie|2
-Twin Peaks Theme|Angelo Badalamenti|1990|Twin Peaks|401894872|1990|serie|2
 As Time Goes By|Dooley Wilson|1942|Casablanca|647944932|1942|film|2
 Gaston (Reprise)|Jesse Corti|1991|Beauty and the Beast|7087379|1991|disney|2
-Colors of the Wind|Judy Kuhn|1995|Pocahontas|122832120|1995|film|2
-Love and Marriage|Frank Sinatra|1987|Married... with Children|97327612|1955|serie|2
 We Belong Together|Randy Newman|2010|Toy Story 3|6769019|2010|disney|2
 Anyone Else But You|The Moldy Peaches|2007|Juno|140740479|2007|film|2
-Bella Notte|George Givot|1955|Lady and the Tramp|24473241|1955|film|2
-A Hard Day's Night|The Beatles|1964|A Hard Day's Night|116348602|1964|film|2
 Trust In Me (The Python's Song)|Sterling Holloway|1967|The Jungle Book|130320350|1967|disney|2
 Vegas|Doja Cat|2022|Elvis|1738347617|2022|film|2
 Never Knew I Needed|Ne-Yo|2009|The Princess and the Frog|534375612|2009|disney|2
 Nothing Is Lost (You Give Me Strength)|The Weeknd|2022|Avatar: The Way of Water|2069246347|2022|film|2
 My Little Pony Theme Song|Twilight Sparkle|2010|My Little Pony: Friendship Is Magic|1932293537|2010|serie|2
-Once Upon a Dream|Mary Costa|1959|Sleeping Beauty|13796248|1959|film|2
-Cabaret|Jill Haworth|1966|Cabaret|71888736|1966|musical|2
 Ma Belle Evangeline|Jim Cummings|2009|The Princess and the Frog|534375682|2009|disney|2
 I Don't Wanna Fight|Tina Turner|1993|What's Love Got to Do with It|3120265|1993|film|2
-If I Were a Rich Man|Zero Mostel|1964|Fiddler on the Roof|15433481|1964|musical|2
-Kiss the Girl|Samuel E. Wright|1989|The Little Mermaid|1761528767|1989|disney|2
 She Used to Be Mine|Jessie Mueller|2015|Waitress|125552004|2015|musical|2
-Happy Days|Pratt & McClain|1974|Happy Days|758527|1974|serie|2
 Belle|Paige O'Hara|1991|Beauty and the Beast|457300092|1991|disney|2
 Proud Corazón|Anthony Gonzalez|2017|Coco|424600102|2017|disney|2
 Circle of Life/Nants' Ingonyama|Lindiwe Mkhize|2019|The Lion King|709612432|2019|disney|2
 Mr. Mistoffelees|Andrew Lloyd Webber|1981|Cats|3582501681|1981|musical|2
-Main Title (I Had A Farm In Africa)|John Barry|1985|Out of Africa|60725001|1985|film|2
-If I Didn't Have You|Billy Crystal|2001|Monsters, Inc.|128946464|2001|disney|2
 One Jump Ahead (Reprise)|Brad Kane|1992|Aladdin|1913209847|1992|disney|2
 Little Wonders|Rob Thomas|2007|Meet the Robinsons|1761751757|2007|disney|2
 No Way Out|Phil Collins|2003|Brother Bear|1762561407|2003|film|2
 That Thing You Do!|The Wonders|1996|That Thing You Do!|1032839|1996|film|2
 The Ballad of Sweeney Todd|Len Cariou|1979|Sweeney Todd: The Demon Barber of Fleet Street|4117406|1979|musical|2
-Woke Up This Morning|Alabama 3|1999|The Sopranos|1763184957|1997|serie|2
 I Wanna Be Loved By You|Marilyn Monroe|1959|Some Like It Hot|5531993|1959|film|2
-You Only Live Twice|Nancy Sinatra|1967|You Only Live Twice|796294472|1967|film|2
 Thomas O'Malley Cat|Phil Harris|1970|The Aristocats|105413962|1970|disney|2
 Why Should I Worry|Billy Joel|1988|Oliver & Company|71946385|1988|disney|2
-Captain Future (Main Theme)|Christian Bruhn|1978|Captain Future|91230610|1978|serie|2
 Someone's Waiting for You|Shelby Flint|1977|The Rescuers|677778632|1977|disney|2
-Licence To Kill|Gladys Knight|1989|Licence to Kill|2434771|1989|film|2
-Main Title|Maurice Jarre|1962|Lawrence of Arabia|2095901847|1962|film|2
 I2I|Tevin Campbell|1995|A Goofy Movie|1761801617|1995|disney|2
-Das Lied der Schlümpfe|Vader Abraham|1981|Die Schlümpfe|526614342|1981|serie|2
 Out Of Reach|Gabrielle|2001|Bridget Jones's Diary|72132436|2001|film|2
-What's This?|Danny Elfman|1993|The Nightmare Before Christmas|2466001205|1993|disney|2
 After Dark|Tito & Tarantula|1996|From Dusk Till Dawn|1760796567|1996|film|2
 Another Suitcase in Another Hall|Barbara Dickson|1978|Evita|100465980|1978|musical|2
 Sexy|Kate Rockwell|2017|Mean Girls|499199062|2017|musical|2
 A Beautiful Mine|RJD2|2007|Mad Men|1885522|2006|serie|2
-A Spoonful of Sugar|Julie Andrews|1964|Mary Poppins|677778572|1964|disney|2
 Zu Asche, Zu Staub (Psycho Nikoros)|Severija|2017|Babylon Berlin|3768836672|2017|serie|2
-The Music Of The Night|Michael Crawford|1986|The Phantom of the Opera|3786454682|1986|musical|2
 Hair|The Cowsills|1967|Hair|1762930947|1967|musical|2
-Starlight Express|Andrew Lloyd Webber|1984|Starlight Express|3024705361|1984|musical|2
 Always Look On The Bright Side Of Life|Michael McGrath|2004|Spamalot|2440642|2004|musical|2
 This Is the Moment|Anthony Warlow|1990|Jekyll & Hyde|129815056|1990|musical|2
-Ich gehör nur mir|Pia Douwes|1992|Elisabeth|452930062|1992|musical|2
 What I Did for Love|Priscilla Lopez|1975|A Chorus Line|107819402|1975|musical|2
 The American Dream|Jonathan Pryce|1989|Miss Saigon|4634643|1989|musical|2
 Main Title Theme - Westworld|Ramin Djawadi|2016|Westworld|647367982|2016|serie|2
-Tomorrow|Andrea McArdle|1977|Annie|853685|1977|musical|2
 Boulevard of Broken Dreams|Green Day|2009|American Idiot|5931803|2009|musical|2
-It's The Hard-Knock Life|Andrea McArdle|1977|Annie|88611361|1977|musical|2
 You Will Be Found|Ben Platt|2015|Dear Evan Hansen|141338449|2017|musical|2
 Der letzte Tanz|Uwe Kröger|1992|Elisabeth|452925732|1992|musical|2
 Suddenly Seymour|Ellen Greene, Lee Wilkof|1982|Little Shop of Horrors|4602000|1982|musical|2
@@ -630,7 +648,6 @@ Theme from A Summer Place|Percy Faith & His Orchestra|1959|A Summer Place|106552
 Never on Sunday|Melina Mercouri|1960|Never on Sunday|2904300361||film|2
 Wooden Heart|Elvis Presley|1960|G.I. Blues|7675101||film|2
 (Meet) The Flintstones|The BC-52's|1994|The Flintstones|1667977522||serie|2
-America|Rita Moreno|1961|West Side Story|1035374||film|2
 Can't Help Falling in Love|Elvis Presley|1961|Blue Hawaii|551383||film|2
 The Longest Day|Mitch Miller & His Orchestra & Chorus|1962|The Longest Day|852900||film|2
 Baby Elephant Walk|Henry Mancini & His Orchestra|1962|Hatari!|597555||film|2
@@ -639,7 +656,6 @@ Return to Sender|Elvis Presley|1962|Girls! Girls! Girls!|7675107||film|2
 The Great Escape|Geoff Love & His Orchestra|1963|The Great Escape|1287495652||film|2
 Bossa Nova Baby|Elvis Presley|1963|Fun in Acapulco|1007822612||film|2
 Summer Holiday|Cliff Richard|1963|Summer Holiday|3124116||film|2
-A Fistful of Dollars|Ennio Morricone|1964|A Fistful of Dollars|135875786||film|2
 Viva Las Vegas|Elvis Presley|1964|Viva Las Vegas|15435388||film|2
 The Munsters|Jack Marshall|1964|The Munsters|3234151||serie|2
 Thunderbirds|Barry Gray|1965|Thunderbirds|3508607621||serie|2
@@ -647,7 +663,6 @@ Linus and Lucy|Vince Guaraldi Trio|1965|A Charlie Brown Christmas|134403694||ser
 Un homme et une femme|Francis Lai|1966|A Man and a Woman|49634641||film|2
 Alfie|Cilla Black|1966|Alfie|3245404||film|2
 Born Free|Matt Monro|1966|Born Free|1705423537||film|2
-Raumpatrouille|Peter Thomas Sound Orchester|1966|Raumpatrouille|4829209||serie|2
 Georgy Girl|The Seekers|1966|Georgy Girl|3170675||film|2
 You're a Mean One, Mr. Grinch|Thurl Ravenscroft|1966|How the Grinch Stole Christmas!|1761197537||serie|2
 (Theme From) The Monkees|The Monkees|1966|The Monkees|5093914||serie|2
@@ -664,7 +679,6 @@ Chitty Chitty Bang Bang|Dick Van Dyke and The Vantastix|1968|Chitty Chitty Bang 
 All You Need Is Love|The Beatles|1968|Yellow Submarine|116348626||film|2
 The Liberty Bell|The Band of the Grenadier Guards|1969|Monty Python's Flying Circus|4223728||serie|2
 Self Preservation Society|Quincy Jones|1969|The Italian Job|95253918||film|2
-Scooby Doo, Where Are You|The Shake Ups|1969|Scooby-Doo, Where Are You!|684022482||serie|2
 Wand'rin' Star|Lee Marvin|1969|Paint Your Wagon|108849576||film|2
 Let It Be|The Beatles|1970|Let It Be|116348656||film|2
 Burning Bridges|Mike Curb Congregation|1970|Kelly's Heroes|1808316057||film|2
@@ -683,7 +697,6 @@ Enter the Dragon|Lalo Schifrin|1973|Enter the Dragon|6342958||film|2
 The Way We Were|Barbra Streisand|1973|The Way We Were|626294||film|2
 The Immigrant|Nino Rota|1974|The Godfather Part II|1097369||film|2
 Emmanuelle|Pierre Bachelet|1974|Emmanuelle|1060053||film|2
-Derrick|Orchester Les Humphries|1974|Derrick|766692||serie|2
 The Rockford Files|Mike Post|1974|The Rockford Files|756668||serie|2
 The Man with the Golden Gun|Lulu|1974|The Man with the Golden Gun|355914641||film|2
 Little House on the Prairie|David Rose Orchestra|1974|Little House on the Prairie|38378411||serie|2
@@ -703,7 +716,6 @@ Car Wash|Rose Royce|1976|Car Wash|1969150||film|2
 Welcome Back|John Sebastian|1976|Welcome Back, Kotter|2551762||serie|2
 Close Encounters of the Third Kind|John Williams|1977|Close Encounters of the Third Kind|1033609||film|2
 Suspiria|Goblin|1977|Suspiria|6827850||film|2
-The Love Boat|Jack Jones|1977|The Love Boat|3065628041||serie|2
 East Bound and Down|Jerry Reed|1977|Smokey and the Bandit|611718372||film|2
 Mélissa|Francis Lai|1977|Bilitis|1148795882||film|2
 Cavatina|Stanley Myers|1978|The Deer Hunter|925298512||film|2
@@ -715,7 +727,6 @@ Bright Eyes|Art Garfunkel|1978|Watership Down|55175991||film|2
 Bulldozer|Oliver Onions|1978|They Call Him Bulldozer|61554152||film|2
 Convoy|C.W. McCall|1978|Convoy|638483642||film|2
 Rainbow Connection|The Muppets|1979|The Muppet Movie|14457242||film|2
-Moonraker|Shirley Bassey|1979|Moonraker|5533432||film|2
 In the City|Joe Walsh|1979|The Warriors|1109691||film|2
 The Real Me|The Who|1979|Quadrophenia|3309222561||film|2
 Rock 'n' Roll High School|Ramones|1979|Rock 'n' Roll High School|14635513||film|2
@@ -728,7 +739,6 @@ Endless Love|Lionel Richie & Diana Ross|1981|Endless Love|1347341222||film|2
 Hill Street Blues|Mike Post|1981|Hill Street Blues|756636||serie|2
 Believe It or Not|Joey Scarbury|1981|The Greatest American Hero|752911||serie|2
 O Fortuna|The Royal Symphonic Band of the Belgian Guides|1981|Excalibur|965576602||film|2
-Chi Mai|Ennio Morricone|1981|The Professional|836537392||film|2
 Anvil of Crom|Basil Poledouris|1982|Conan the Barbarian|1169143302||film|2
 It's a Long Road|Dominik Hauser|1982|First Blood|15080219||film|2
 Another Brick in the Wall, Pt. 2|Pink Floyd|1982|Pink Floyd – The Wall|116914094||film|2
@@ -807,11 +817,9 @@ Hummell Gets the Rockets|Nick Glennie-Smith|1996|The Rock|1758543017||film|2
 I Believe in You and Me|Whitney Houston|1996|The Preacher's Wife|962092||film|2
 Because You Loved Me|Céline Dion|1996|Up Close & Personal|14552288||film|2
 The Diva Dance|Eric Serra|1997|The Fifth Element|707345202||film|2
-Buffy the Vampire Slayer|Geek Music|1997|Buffy the Vampire Slayer|509476412||serie|2
 The End Is the Beginning Is the End|The Smashing Pumpkins|1997|Batman & Robin|84842179||film|2
 Confusion|New Order|1998|Blade|706093||film|2
 Grow Old With You|Adam Sandler|1998|The Wedding Singer|14628671||film|2
-Duel of the Fates|John Williams|1999|Star Wars: Episode I – The Phantom Menace|493895402||film|2
 Any Other Name|Thomas Newman|1999|American Beauty|561867102||film|2
 Beautiful Stranger|Madonna|1999|Austin Powers: The Spy Who Shagged Me|5510722||film|2
 Where Are You Christmas?|Faith Hill|2000|How the Grinch Stole Christmas|1763078747||film|2
@@ -820,7 +828,6 @@ Yumeji's Theme|Shigeru Umebayashi|2000|In the Mood for Love|66906841||film|2
 Dora the Explorer|Dora The Explorer|2000|Dora the Explorer|15391883||serie|2
 Try Again|Aaliyah|2000|Romeo Must Die|3380594501||film|2
 There You'll Be|Faith Hill|2001|Pearl Harbor|3598718||film|2
-Here We Go|Moonbaby|2001|Totally Spies!|2683029722||serie|2
 Gollum's Song|Emiliana Torrini|2002|The Lord of the Rings: The Two Towers|783658||film|2
 Across the Stars|John Williams|2002|Star Wars: Episode II – Attack of the Clones|493885752||film|2
 Nocturne in C-Sharp Minor|Janusz Olejniczak|2002|The Pianist|482639142||film|2
@@ -830,20 +837,15 @@ It's a Jungle Out There|Randy Newman|2002|Monk|386708791||serie|2
 Only Hope|Mandy Moore|2002|A Walk to Remember|13175620||film|2
 Ballad of Serenity|Sonny Rhodes|2002|Firefly|383885301||serie|2
 A Moment Like This|Kelly Clarkson|2002|American Idol|15589770||serie|2
-Two and a Half Men|Grant Geissman|2003|Two and a Half Men|10884235||serie|2
 Just Like Honey|The Jesus And Mary Chain|2003|Lost in Translation|2186999827||film|2
 School of Rock|School of Rock Cast|2003|School of Rock|2826054302||film|2
 Shake Ya Tailfeather|Murphy Lee|2003|Bad Boys II|429125332||film|2
 Ultimate|Lindsay Lohan|2003|Freaky Friday|2842797212||film|2
-Desperate Housewives|Danny Elfman|2004|Desperate Housewives|4242620||serie|2
 Vindicated|Dashboard Confessional|2004|Spider-Man 2|1898967577||film|2
 Remember|Josh Groban|2004|Troy|3598717||film|2
 Everybody's Got to Learn Sometime|Beck|2004|Eternal Sunshine of the Spotless Mind|1963922297||film|2
 Goofy Goober Rock|Just Kids|2004|The SpongeBob SquarePants Movie|2017676187||film|2
 Found a Way|Drake Bell|2004|Drake & Josh|914388672||serie|2
-Vois sur ton chemin|Bruno Coulais|2004|Les Choristes|2170355777||film|2
-Prison Break|Ramin Djawadi|2005|Prison Break|936579482||serie|2
-The Office|The Office Band|2005|The Office|11967189||serie|2
 Battle of the Heroes|John Williams|2005|Star Wars: Episode III – Revenge of the Sith|493883792||film|2
 Ring of Fire|Joaquin Phoenix|2005|Walk the Line|80859464||film|2
 Hope|Twista|2005|Coach Carter|1595114121||film|2
@@ -893,13 +895,11 @@ Unforgettable|Sia|2016|Finding Dory|126847165||film|2
 Stay With Me|찬열 (CHANYEOL) & 펀치 (Punch)|2016|Goblin|1767406217||serie|2
 Sledgehammer|Rihanna|2016|Star Trek Beyond|127495921||film|2
 Good Life|G-Eazy|2017|The Fate of the Furious|144396576||film|2
-I Don't Wanna Live Forever|ZAYN|2017|Fifty Shades Darker|141827605||film|2
 Major Tom|Peter Schilling|2017|Atomic Blonde|14683660||film|2
 Mighty Little Man|Steve Burns|2017|Young Sheldon|395783772||serie|2
 The Rubberband Man|The Spinners|2018|Avengers: Infinity War|686335||film|2
 Zero|Imagine Dragons|2018|Ralph Breaks the Internet|579893172||film|2
 Back to Life|Hailee Steinfeld|2018|Bumblebee|576425662||film|2
-Toss a Coin to Your Witcher|Sonya Belousova|2019|The Witcher|854475212||serie|2
 California Dreamin'|José Feliciano|2019|Once Upon a Time in Hollywood|717247962||film|2
 Just a Girl|No Doubt|2019|Captain Marvel|24246271||film|2
 Carry On|Rita Ora|2019|Pokémon Detective Pikachu|663258512||film|2
